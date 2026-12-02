@@ -1,0 +1,70 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: dff setup waveforms
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+qb                                    0.522448
+x1.ts2_0/y                                 1.8
+q                                      1.79203
+x1.ts1_0/y                                 1.8
+d                                            0
+qb2                                   0.522447
+x2.ts2_0/y                                 1.8
+q2                                     1.79203
+x2.ts1_0/y                                 1.8
+d2                                           0
+qb3                                   0.522448
+x3.ts2_0/y                                 1.8
+q3                                     1.79206
+x3.ts1_0/y                                 1.8
+d3                                           0
+vd3#branch                                   0
+vd2#branch                                   0
+vd#branch                                    0
+vclk#branch                                  0
+vdd#branch                        -3.90298e-05
+
+ Reference value :  9.38280e-10
+ Reference value :  1.88828e-09
+ Reference value :  2.79250e-09
+ Reference value :  3.79850e-09
+ Reference value :  4.76450e-09
+ Reference value :  5.73950e-09
+ Reference value :  6.68150e-09
+ Reference value :  7.64850e-09
+No. of Data Rows : 8044
+binary raw file "tb_dff_setupwave.raw"
+Note: Simulation executed from .control section 
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

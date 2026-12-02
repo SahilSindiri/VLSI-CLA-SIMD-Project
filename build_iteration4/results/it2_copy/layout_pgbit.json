@@ -1,0 +1,1 @@
+{"cells": 5, "w": 140, "h": 302, "clusters": [["pgbit", 0, 0, 140, 302]], "nets": 7, "place": [["inv", "ia", 0, 0], ["inv", "ib", 30, 0], ["aoi22", "x", 60, 0], ["nand2", "n", 0, 170], ["inv", "i", 40, 170]], "rows": [[0, 140, 0], [0, 70, 170]], "wire_segments": {"metal1": 0, "metal2": 86, "metal3": 25, "metal4": 0}}

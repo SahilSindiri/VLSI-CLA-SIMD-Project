@@ -1,0 +1,56 @@
+.subckt cla4 at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd gnd
+Xpz clk ck vdd gnd pulse
+Xpg at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 ck g0 g1 g2 g3 k0 k1 k2 k3 pt0 pt1 pt2 pt3 pf0 pf1 pf2 pf3
++ vdd gnd pg4
+Xcl pt0 pt1 pt2 pt3 g0 g1 g2 g3 k0 k1 k2 k3 c0t c0f ck c1t c2t c3t c4t c1f c2f c3f c4f vdd gnd cla
+Xsm pt0 pt1 pt2 pt3 pf0 pf1 pf2 pf3 c0t c1t c2t c3t c0f c1f c2f c3f ck s0 s1 s2 s3 vdd gnd sum4
+.ends
+
+.subckt add4l at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd gnd
+Xad at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd gnd cla4
+Xld0 s0 lo0 vdd gnd ldinv
+Xld1 s1 lo1 vdd gnd ldinv
+Xld2 s2 lo2 vdd gnd ldinv
+Xld3 s3 lo3 vdd gnd ldinv
+.ends
+
+domino adder pre
+.include TSMC_180nm.txt
+.include add4l.cir
+Vdd vdd 0 1.8
+Xadd at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd 0 add4l
+Vclk clk 0 PULSE(0 1.8 1000p 50p 50p 950p 2000p)
+Vat0 at0 0 PWL(0p 0 3250p 0 3300p 1.8 19250p 1.8 19300p 0 21250p 0 21300p 1.8 23250p 1.8
++ 23300p 0)
+Vat1 at1 0 PWL(0p 0 5250p 0 5300p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8 13250p 1.8
++ 13300p 0 15250p 0 15300p 1.8 23250p 1.8 23300p 0)
+Vat2 at2 0 PWL(0p 0 5250p 0 5300p 1.8 13250p 1.8 13300p 0 17250p 0 17300p 1.8 21250p 1.8
++ 21300p 0)
+Vat3 at3 0 PWL(0p 0 5250p 0 5300p 1.8 7250p 1.8 7300p 0 11250p 0 11300p 1.8 15250p 1.8
++ 15300p 0 17250p 0 17300p 1.8 19250p 1.8 19300p 0 21250p 0 21300p 1.8)
+Vaf0 af0 0 PWL(0p 1.8 3250p 1.8 3300p 0 19250p 0 19300p 1.8 21250p 1.8 21300p 0 23250p 0
++ 23300p 1.8)
+Vaf1 af1 0 PWL(0p 1.8 5250p 1.8 5300p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0 13250p 0
++ 13300p 1.8 15250p 1.8 15300p 0 23250p 0 23300p 1.8)
+Vaf2 af2 0 PWL(0p 1.8 5250p 1.8 5300p 0 13250p 0 13300p 1.8 17250p 1.8 17300p 0 21250p 0
++ 21300p 1.8)
+Vaf3 af3 0 PWL(0p 1.8 5250p 1.8 5300p 0 7250p 0 7300p 1.8 11250p 1.8 11300p 0 15250p 0
++ 15300p 1.8 17250p 1.8 17300p 0 19250p 0 19300p 1.8 21250p 1.8 21300p 0)
+Vbt0 bt0 0 PWL(0p 0 3250p 0 3300p 1.8 7250p 1.8 7300p 0 11250p 0 11300p 1.8 13250p 1.8
++ 13300p 0 19250p 0 19300p 1.8 23250p 1.8 23300p 0)
+Vbt1 bt1 0 PWL(0p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0 11250p 0 11300p 1.8 15250p 1.8
++ 15300p 0)
+Vbt2 bt2 0 PWL(0p 0 11250p 0 11300p 1.8 17250p 1.8 17300p 0 21250p 0 21300p 1.8 23250p 1.8
++ 23300p 0)
+Vbt3 bt3 0 PWL(0p 0 7250p 0 7300p 1.8 13250p 1.8 13300p 0 15250p 0 15300p 1.8 17250p 1.8
++ 17300p 0 19250p 0 19300p 1.8)
+Vbf0 bf0 0 PWL(0p 1.8 3250p 1.8 3300p 0 7250p 0 7300p 1.8 11250p 1.8 11300p 0 13250p 0
++ 13300p 1.8 19250p 1.8 19300p 0 23250p 0 23300p 1.8)
+Vbf1 bf1 0 PWL(0p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8 11250p 1.8 11300p 0 15250p 0
++ 15300p 1.8)
+Vbf2 bf2 0 PWL(0p 1.8 11250p 1.8 11300p 0 17250p 0 17300p 1.8 21250p 1.8 21300p 0 23250p 0
++ 23300p 1.8)
+Vbf3 bf3 0 PWL(0p 1.8 7250p 1.8 7300p 0 13250p 0 13300p 1.8 15250p 1.8 15300p 0 17250p 0
++ 17300p 1.8 19250p 1.8 19300p 0)
+Vc0t c0t 0 PWL(0p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0 11250p 0 11300p 1.8 15250p 1.8
++ 15300p 0 17250p 0 17300p 1.8 19250p 1.8 19300p 0 21250p 0 21300p 1.8 23250p 1.8 23300p 0)

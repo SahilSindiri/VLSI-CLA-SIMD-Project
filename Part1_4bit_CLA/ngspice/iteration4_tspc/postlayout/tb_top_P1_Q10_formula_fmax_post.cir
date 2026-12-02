@@ -1,0 +1,80 @@
+top_P1_Q10_formula_fmax_post registered CLA adder
+.include TSMC_180nm.txt
+.include top4_ext.cir
+Vdd vdd 0 1.8
+Xtop a0 a1 a2 a3 b0 b1 b2 b3 cin clk sq0 sq1 sq2 sq3 cq4 vdd 0 top4
+Vclk clk 0 PULSE(0 1.8 450p 50p 50p 400p 900p)
+Va0 a0 0 PWL(0p 0 900p 0 950p 1.8 7200p 1.8 7250p 0 8100p 0 8150p 1.8 9900p 1.8 9950p 0)
+Va1 a1 0 PWL(0p 0 2700p 0 2750p 1.8 5400p 1.8 5450p 0 6300p 0 6350p 1.8 9000p 1.8 9050p 0)
+Va2 a2 0 PWL(0p 0 1800p 0 1850p 1.8 5400p 1.8 5450p 0 8100p 0 8150p 1.8 9000p 1.8 9050p 0)
+Va3 a3 0 PWL(0p 0 900p 0 950p 1.8 4500p 1.8 4550p 0 5400p 0 5450p 1.8 6300p 1.8 6350p 0
++ 7200p 0 7250p 1.8 9000p 1.8 9050p 0)
+Vb0 b0 0 PWL(0p 0 1800p 0 1850p 1.8 2700p 1.8 2750p 0 5400p 0 5450p 1.8 6300p 1.8 6350p 0
++ 7200p 0 7250p 1.8 9000p 1.8 9050p 0)
+Vb1 b1 0 PWL(0p 0 1800p 0 1850p 1.8 2700p 1.8 2750p 0 8100p 0 8150p 1.8 9900p 1.8 9950p 0)
+Vb2 b2 0 PWL(0p 0 6300p 0 6350p 1.8 9900p 1.8 9950p 0)
+Vb3 b3 0 PWL(0p 0 1800p 0 1850p 1.8 2700p 1.8 2750p 0 4500p 0 4550p 1.8 7200p 1.8 7250p 0
++ 8100p 0 8150p 1.8 9900p 1.8 9950p 0)
+Vcin cin 0 PWL(0p 0 1800p 0 1850p 1.8 3600p 1.8 3650p 0 4500p 0 4550p 1.8 5400p 1.8 5450p 0
++ 6300p 0 6350p 1.8 7200p 1.8 7250p 0 8100p 0 8150p 1.8 9000p 1.8 9050p 0)
+Csq0 sq0 0 5f
+Csq1 sq1 0 5f
+Csq2 sq2 0 5f
+Csq3 sq3 0 5f
+Ccq4 cq4 0 5f
+.tran 1p 10800p
+.meas tran sq0_0 FIND v(sq0) AT=2178p
+.meas tran sq1_0 FIND v(sq1) AT=2178p
+.meas tran sq2_0 FIND v(sq2) AT=2178p
+.meas tran sq3_0 FIND v(sq3) AT=2178p
+.meas tran cq4_0 FIND v(cq4) AT=2178p
+.meas tran sq0_1 FIND v(sq0) AT=3078p
+.meas tran sq1_1 FIND v(sq1) AT=3078p
+.meas tran sq2_1 FIND v(sq2) AT=3078p
+.meas tran sq3_1 FIND v(sq3) AT=3078p
+.meas tran cq4_1 FIND v(cq4) AT=3078p
+.meas tran sq0_2 FIND v(sq0) AT=3978p
+.meas tran sq1_2 FIND v(sq1) AT=3978p
+.meas tran sq2_2 FIND v(sq2) AT=3978p
+.meas tran sq3_2 FIND v(sq3) AT=3978p
+.meas tran cq4_2 FIND v(cq4) AT=3978p
+.meas tran sq0_3 FIND v(sq0) AT=4878p
+.meas tran sq1_3 FIND v(sq1) AT=4878p
+.meas tran sq2_3 FIND v(sq2) AT=4878p
+.meas tran sq3_3 FIND v(sq3) AT=4878p
+.meas tran cq4_3 FIND v(cq4) AT=4878p
+.meas tran sq0_4 FIND v(sq0) AT=5778p
+.meas tran sq1_4 FIND v(sq1) AT=5778p
+.meas tran sq2_4 FIND v(sq2) AT=5778p
+.meas tran sq3_4 FIND v(sq3) AT=5778p
+.meas tran cq4_4 FIND v(cq4) AT=5778p
+.meas tran sq0_5 FIND v(sq0) AT=6678p
+.meas tran sq1_5 FIND v(sq1) AT=6678p
+.meas tran sq2_5 FIND v(sq2) AT=6678p
+.meas tran sq3_5 FIND v(sq3) AT=6678p
+.meas tran cq4_5 FIND v(cq4) AT=6678p
+.meas tran sq0_6 FIND v(sq0) AT=7578p
+.meas tran sq1_6 FIND v(sq1) AT=7578p
+.meas tran sq2_6 FIND v(sq2) AT=7578p
+.meas tran sq3_6 FIND v(sq3) AT=7578p
+.meas tran cq4_6 FIND v(cq4) AT=7578p
+.meas tran sq0_7 FIND v(sq0) AT=8478p
+.meas tran sq1_7 FIND v(sq1) AT=8478p
+.meas tran sq2_7 FIND v(sq2) AT=8478p
+.meas tran sq3_7 FIND v(sq3) AT=8478p
+.meas tran cq4_7 FIND v(cq4) AT=8478p
+.meas tran sq0_8 FIND v(sq0) AT=9378p
+.meas tran sq1_8 FIND v(sq1) AT=9378p
+.meas tran sq2_8 FIND v(sq2) AT=9378p
+.meas tran sq3_8 FIND v(sq3) AT=9378p
+.meas tran cq4_8 FIND v(cq4) AT=9378p
+.meas tran sq0_9 FIND v(sq0) AT=10278p
+.meas tran sq1_9 FIND v(sq1) AT=10278p
+.meas tran sq2_9 FIND v(sq2) AT=10278p
+.meas tran sq3_9 FIND v(sq3) AT=10278p
+.meas tran cq4_9 FIND v(cq4) AT=10278p
+.control
+run
+write tb_top_P1_Q10_formula_fmax_post.raw
+.endc
+.end

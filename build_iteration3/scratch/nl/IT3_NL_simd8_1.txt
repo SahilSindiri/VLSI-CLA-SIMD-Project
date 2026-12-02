@@ -1,0 +1,4 @@
+Xld5 s5 lo5 vdd gnd ldinv
+Xld6 s6 lo6 vdd gnd ldinv
+Xld7 s7 lo7 vdd gnd ldinv
+.ends

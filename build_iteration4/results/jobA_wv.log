@@ -1,0 +1,4 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q9_worstvec_pre.png 1400 974
+worstvec pre {'fwd_s0': 3.1314e-10, 'rev_s0': 3.9577999999999923e-10, 'rev_s1': 3.5668999999999993e-10, 'fwd_s2': 4.825100000000002e-10, 'rev_s2': 3.809599999999999e-10, 'fwd_s3': 6.946600000000002e-10, 'fwd_c4': 2.801999999999999e-10, 'rev_c4': 1.7668999999999931e-10, 'tpd_max': 6.946600000000002e-10, 'worst': 'fwd_s3'}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q9_worstvec_post.png 1400 974
+worstvec post {'fwd_s0': 3.5419999999999987e-10, 'rev_s0': 4.683799999999992e-10, 'rev_s1': 4.134099999999993e-10, 'rev_s2': 4.617299999999994e-10, 'fwd_s3': 7.7229e-10, 'fwd_c4': 2.697600000000001e-10, 'rev_c4': 1.7905999999999959e-10, 'tpd_max': 7.7229e-10, 'worst': 'fwd_s3'}

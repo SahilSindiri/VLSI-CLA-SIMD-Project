@@ -1,0 +1,2 @@
+tech load SCN6M_DEEP.09.tech27
+after 1000 {after idle {catch {select top cell; expand; select clear; view; box 0 0 0 0}}}

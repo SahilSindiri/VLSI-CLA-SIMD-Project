@@ -1,0 +1,119 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: dff functional test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+d                                            0
+x1.xs1.ps1                                 1.8
+clk                                          0
+x1.x                                       1.8
+x1.y                                       1.8
+x1.xs2.ns1                             1.41627
+qb                                    0.523149
+x1.xs3.ns1                            0.523149
+q                                      1.79195
+vd#branch                                    0
+vclk#branch                                  0
+vdd#branch                         -1.3181e-05
+
+ Reference value :  1.07828e-09
+ Reference value :  2.71250e-09
+ Reference value :  4.67250e-09
+ Reference value :  6.62850e-09
+ Reference value :  8.73350e-09
+ Reference value :  1.07125e-08
+ Reference value :  1.25501e-08
+ Reference value :  1.40475e-08
+ Reference value :  1.58725e-08
+ Reference value :  1.75025e-08
+ Reference value :  1.93205e-08
+ Reference value :  2.10705e-08
+ Reference value :  2.28295e-08
+ Reference value :  2.38675e-08
+ Reference value :  2.58365e-08
+ Reference value :  2.78615e-08
+ Reference value :  2.99115e-08
+ Reference value :  3.19755e-08
+ Reference value :  3.41245e-08
+No. of Data Rows : 36146
+
+  Measurements for Transient Analysis
+
+tcq_lh              =  1.108182e-10 targ=  6.135818e-09 trig=  6.025000e-09
+tcq_hl              =  1.299152e-10 targ=  1.015492e-08 trig=  1.002500e-08
+
+binary raw file "tb_dff.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+d                                            0
+x1.xs1.ps1                                 1.8
+clk                                          0
+x1.x                                       1.8
+x1.y                                       1.8
+x1.xs2.ns1                             1.41627
+qb                                    0.523149
+x1.xs3.ns1                            0.523149
+q                                      1.79195
+vd#branch                                    0
+vclk#branch                                  0
+vdd#branch                         -1.3181e-05
+
+ Reference value :  2.12280e-10
+ Reference value :  2.48650e-09
+ Reference value :  4.64650e-09
+ Reference value :  6.81750e-09
+ Reference value :  8.97850e-09
+ Reference value :  1.10625e-08
+ Reference value :  1.32705e-08
+ Reference value :  1.54685e-08
+ Reference value :  1.74935e-08
+ Reference value :  1.91345e-08
+ Reference value :  2.08035e-08
+ Reference value :  2.31215e-08
+ Reference value :  2.50645e-08
+ Reference value :  2.70255e-08
+ Reference value :  2.88775e-08
+ Reference value :  3.08895e-08
+ Reference value :  3.29725e-08
+ Reference value :  3.51715e-08
+No. of Data Rows : 36146
+
+  Measurements for Transient Analysis
+
+tcq_lh              =  1.108182e-10 targ=  6.135818e-09 trig=  6.025000e-09
+tcq_hl              =  1.299152e-10 targ=  1.015492e-08 trig=  1.002500e-08
+
+
+Total analysis time (seconds) = 4.21573
+
+Total elapsed time (seconds) = 4.235 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available = 3862.332 MB.
+Maximum ngspice program size =   83.652 MB.
+Current ngspice program size =   18.727 MB.
+
+Shared ngspice pages =   11.426 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   63.445 MB.
+

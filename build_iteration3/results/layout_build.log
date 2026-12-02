@@ -1,0 +1,8 @@
+  add4l: attempt 1 failed ['ad_pf1'], retrying
+add4l: cells=101 clusters=15 1570L x 1212L (141.3 x 109.1 um) nets=87 wire segments {'metal1': 340, 'metal2': 2933, 'metal3': 2806, 'metal4': 442} ['DRCCOUNT add4l 0']
+  top4: attempt 1 failed ['ad_pf1'], retrying
+  top4: attempt 2 failed ['clk'], retrying
+  top4: attempt 3 failed ['ad_pf1'], retrying
+top4: cells=185 clusters=29 1570L x 2322L (141.3 x 209.0 um) nets=153 wire segments {'metal1': 421, 'metal2': 5622, 'metal3': 4619, 'metal4': 914} ['DRCCOUNT top4 0']
+simd8: cells=224 clusters=34 2020L x 2492L (181.8 x 224.3 um) nets=175 wire segments {'metal1': 1395, 'metal2': 7576, 'metal3': 9017, 'metal4': 1839} ['DRCCOUNT simd8 0']
+base8: cells=219 clusters=33 2020L x 2492L (181.8 x 224.3 um) nets=169 wire segments {'metal1': 1336, 'metal2': 7351, 'metal3': 9035, 'metal4': 1909} ['DRCCOUNT base8 0']

@@ -1,0 +1,7 @@
+   fmax sweep pre: T=2000 ps -> PASS
+   fmax sweep pre: T=800 ps -> FAIL
+   fmax sweep pre: T=1400 ps -> PASS
+   fmax sweep pre: T=1100 ps -> PASS
+   fmax sweep pre: T=950 ps -> FAIL
+   fmax sweep pre: T=1030 ps -> PASS
+   fmax sweep pre: T=990 ps -> PASS

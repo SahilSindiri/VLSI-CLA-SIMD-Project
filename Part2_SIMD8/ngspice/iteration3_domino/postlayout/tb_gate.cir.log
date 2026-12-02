@@ -1,0 +1,125 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: dual-rail carry gating cell
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xg.nor2_0/y                                1.8
+c4f                                          0
+mode                                         0
+xg.inv_0/y                                 1.8
+cin1t                              7.42466e-09
+xg.inv_1/a1                                1.8
+cin1f                              7.42429e-09
+c4t                                          0
+vmode#branch                                 0
+vc4f#branch                                  0
+vc4t#branch                                  0
+vdd#branch                        -7.16752e-11
+
+ Reference value :  1.16250e-09
+ Reference value :  2.38350e-09
+ Reference value :  3.62850e-09
+ Reference value :  4.83750e-09
+ Reference value :  6.17250e-09
+ Reference value :  7.59150e-09
+No. of Data Rows : 8050
+
+  Measurements for Transient Analysis
+
+tplh_t              =  9.925426e-11 targ=  1.124254e-09 trig=  1.025000e-09
+tplh_f              =  1.168352e-10 targ=  3.141835e-09 trig=  3.025000e-09
+tphl_t              =  1.096194e-10 targ=  2.134619e-09 trig=  2.025000e-09
+vmax_t_mode1        =  4.924735e-03 at=  6.060500e-09
+vmin_f_mode1        =  1.795493e+00 at=  7.061500e-09
+
+binary raw file "tb_gate.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xg.nor2_0/y                                1.8
+c4f                                          0
+mode                                         0
+xg.inv_0/y                                 1.8
+cin1t                              7.42466e-09
+xg.inv_1/a1                                1.8
+cin1f                              7.42429e-09
+c4t                                          0
+vmode#branch                                 0
+vc4f#branch                                  0
+vc4t#branch                                  0
+vdd#branch                        -7.16752e-11
+
+ Reference value :  1.01350e-09
+ Reference value :  2.47350e-09
+ Reference value :  3.97550e-09
+ Reference value :  5.46450e-09
+ Reference value :  6.94450e-09
+No. of Data Rows : 8050
+
+  Measurements for Transient Analysis
+
+tplh_t              =  9.925426e-11 targ=  1.124254e-09 trig=  1.025000e-09
+tplh_f              =  1.168352e-10 targ=  3.141835e-09 trig=  3.025000e-09
+tphl_t              =  1.096194e-10 targ=  2.134619e-09 trig=  2.025000e-09
+vmax_t_mode1        =  4.924735e-03 at=  6.060500e-09
+vmin_f_mode1        =  1.795493e+00 at=  7.061500e-09
+
+
+Total analysis time (seconds) = 1.56177
+
+Total elapsed time (seconds) = 1.572 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available = 1205.445 MB.
+Maximum ngspice program size =   81.250 MB.
+Current ngspice program size =   16.480 MB.
+
+Shared ngspice pages =   11.457 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   61.043 MB.
+
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.

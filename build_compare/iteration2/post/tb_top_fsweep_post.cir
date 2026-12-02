@@ -1,0 +1,267 @@
+top_fsweep_post registered domino CLA adder
+.include TSMC_180nm.txt
+.include top4_ext.cir
+Vdd vdd 0 1.8
+Xtop a0 a1 a2 a3 b0 b1 b2 b3 cin clk sq0 sq1 sq2 sq3 cq4 vdd 0 top4
+Vclk clk 0 PULSE(0 1.8 515p 50p 50p 465p 1030p)
+Va0 a0 0 PWL(0p 0 1030p 0 1080p 1.8 3090p 1.8 3140p 0 4120p 0 4170p 1.8 8240p 1.8 8290p 0
++ 9270p 0 9320p 1.8 10300p 1.8 10350p 0 11330p 0 11380p 1.8 14420p 1.8 14470p 0 18540p 0
++ 18590p 1.8 20600p 1.8 20650p 0 21630p 0 21680p 1.8 22660p 1.8 22710p 0 24720p 0
++ 24770p 1.8 26780p 1.8 26830p 0 31930p 0 31980p 1.8 35020p 1.8 35070p 0 36050p 0
++ 36100p 1.8 37080p 1.8 37130p 0 38110p 0 38160p 1.8)
+Va1 a1 0 PWL(0p 0 1030p 0 1080p 1.8 3090p 1.8 3140p 0 4120p 0 4170p 1.8 7210p 1.8 7260p 0
++ 8240p 0 8290p 1.8 10300p 1.8 10350p 0 11330p 0 11380p 1.8 15450p 1.8 15500p 0 17510p 0
++ 17560p 1.8 18540p 1.8 18590p 0 19570p 0 19620p 1.8 20600p 1.8 20650p 0 21630p 0
++ 21680p 1.8 22660p 1.8 22710p 0 27810p 0 27860p 1.8 28840p 1.8 28890p 0 29870p 0
++ 29920p 1.8 31930p 1.8 31980p 0 33990p 0 34040p 1.8 35020p 1.8 35070p 0 36050p 0
++ 36100p 1.8 37080p 1.8 37130p 0 41200p 0 41250p 1.8)
+Va2 a2 0 PWL(0p 0 1030p 0 1080p 1.8 3090p 1.8 3140p 0 4120p 0 4170p 1.8 8240p 1.8 8290p 0
++ 9270p 0 9320p 1.8 10300p 1.8 10350p 0 11330p 0 11380p 1.8 17510p 1.8 17560p 0 19570p 0
++ 19620p 1.8 21630p 1.8 21680p 0 22660p 0 22710p 1.8 23690p 1.8 23740p 0 24720p 0
++ 24770p 1.8 26780p 1.8 26830p 0 31930p 0 31980p 1.8 32960p 1.8 33010p 0 35020p 0
++ 35070p 1.8 37080p 1.8 37130p 0)
+Va3 a3 0 PWL(0p 0 1030p 0 1080p 1.8 3090p 1.8 3140p 0 4120p 0 4170p 1.8 7210p 1.8 7260p 0
++ 8240p 0 8290p 1.8 10300p 1.8 10350p 0 12360p 0 12410p 1.8 14420p 1.8 14470p 0 15450p 0
++ 15500p 1.8 16480p 1.8 16530p 0 18540p 0 18590p 1.8 22660p 1.8 22710p 0 23690p 0
++ 23740p 1.8 26780p 1.8 26830p 0 27810p 0 27860p 1.8 29870p 1.8 29920p 0 31930p 0
++ 31980p 1.8 33990p 1.8 34040p 0 35020p 0 35070p 1.8 36050p 1.8 36100p 0 39140p 0
++ 39190p 1.8 40170p 1.8 40220p 0 41200p 0 41250p 1.8)
+Vb0 b0 0 PWL(0p 0 3090p 0 3140p 1.8 4120p 1.8 4170p 0 5150p 0 5200p 1.8 6180p 1.8 6230p 0
++ 8240p 0 8290p 1.8 9270p 1.8 9320p 0 10300p 0 10350p 1.8 11330p 1.8 11380p 0 14420p 0
++ 14470p 1.8 15450p 1.8 15500p 0 17510p 0 17560p 1.8 18540p 1.8 18590p 0 21630p 0
++ 21680p 1.8 24720p 1.8 24770p 0 25750p 0 25800p 1.8 26780p 1.8 26830p 0 27810p 0
++ 27860p 1.8 31930p 1.8 31980p 0 32960p 0 33010p 1.8 35020p 1.8 35070p 0 36050p 0
++ 36100p 1.8 37080p 1.8 37130p 0)
+Vb1 b1 0 PWL(0p 0 3090p 0 3140p 1.8 4120p 1.8 4170p 0 5150p 0 5200p 1.8 6180p 1.8 6230p 0
++ 7210p 0 7260p 1.8 8240p 1.8 8290p 0 10300p 0 10350p 1.8 11330p 1.8 11380p 0 12360p 0
++ 12410p 1.8 13390p 1.8 13440p 0 14420p 0 14470p 1.8 15450p 1.8 15500p 0 20600p 0
++ 20650p 1.8 23690p 1.8 23740p 0 25750p 0 25800p 1.8 26780p 1.8 26830p 0 27810p 0
++ 27860p 1.8 28840p 1.8 28890p 0 29870p 0 29920p 1.8 31930p 1.8 31980p 0 35020p 0
++ 35070p 1.8 36050p 1.8 36100p 0 37080p 0 37130p 1.8 39140p 1.8 39190p 0 40170p 0
++ 40220p 1.8 41200p 1.8 41250p 0)
+Vb2 b2 0 PWL(0p 0 3090p 0 3140p 1.8 4120p 1.8 4170p 0 5150p 0 5200p 1.8 6180p 1.8 6230p 0
++ 8240p 0 8290p 1.8 9270p 1.8 9320p 0 10300p 0 10350p 1.8 12360p 1.8 12410p 0 14420p 0
++ 14470p 1.8 18540p 1.8 18590p 0 19570p 0 19620p 1.8 21630p 1.8 21680p 0 22660p 0
++ 22710p 1.8 26780p 1.8 26830p 0 29870p 0 29920p 1.8 30900p 1.8 30950p 0 31930p 0
++ 31980p 1.8 33990p 1.8 34040p 0 38110p 0 38160p 1.8 39140p 1.8 39190p 0 41200p 0
++ 41250p 1.8)
+Vb3 b3 0 PWL(0p 0 3090p 0 3140p 1.8 4120p 1.8 4170p 0 5150p 0 5200p 1.8 6180p 1.8 6230p 0
++ 7210p 0 7260p 1.8 8240p 1.8 8290p 0 10300p 0 10350p 1.8 11330p 1.8 11380p 0 13390p 0
++ 13440p 1.8 15450p 1.8 15500p 0 16480p 0 16530p 1.8 17510p 1.8 17560p 0 19570p 0
++ 19620p 1.8 21630p 1.8 21680p 0 22660p 0 22710p 1.8 25750p 1.8 25800p 0 26780p 0
++ 26830p 1.8 27810p 1.8 27860p 0 28840p 0 28890p 1.8 31930p 1.8 31980p 0 32960p 0
++ 33010p 1.8 33990p 1.8 34040p 0 35020p 0 35070p 1.8 36050p 1.8 36100p 0 39140p 0
++ 39190p 1.8 41200p 1.8 41250p 0)
+Vcin cin 0 PWL(0p 0 2060p 0 2110p 1.8 3090p 1.8 3140p 0 4120p 0 4170p 1.8 6180p 1.8 6230p 0
++ 7210p 0 7260p 1.8 8240p 1.8 8290p 0 9270p 0 9320p 1.8 10300p 1.8 10350p 0 11330p 0
++ 11380p 1.8 12360p 1.8 12410p 0 14420p 0 14470p 1.8 15450p 1.8 15500p 0 18540p 0
++ 18590p 1.8 20600p 1.8 20650p 0 23690p 0 23740p 1.8 26780p 1.8 26830p 0 29870p 0
++ 29920p 1.8 30900p 1.8 30950p 0 32960p 0 33010p 1.8 33990p 1.8 34040p 0 35020p 0
++ 35070p 1.8 37080p 1.8 37130p 0 38110p 0 38160p 1.8 39140p 1.8 39190p 0 40170p 0
++ 40220p 1.8)
+Csq0 sq0 0 5f
+Csq1 sq1 0 5f
+Csq2 sq2 0 5f
+Csq3 sq3 0 5f
+Ccq4 cq4 0 5f
+.tran 2p 42230p
+.meas tran sq0_0 FIND v(sq0) AT=2492.6p
+.meas tran sq1_0 FIND v(sq1) AT=2492.6p
+.meas tran sq2_0 FIND v(sq2) AT=2492.6p
+.meas tran sq3_0 FIND v(sq3) AT=2492.6p
+.meas tran cq4_0 FIND v(cq4) AT=2492.6p
+.meas tran sq0_1 FIND v(sq0) AT=3522.6p
+.meas tran sq1_1 FIND v(sq1) AT=3522.6p
+.meas tran sq2_1 FIND v(sq2) AT=3522.6p
+.meas tran sq3_1 FIND v(sq3) AT=3522.6p
+.meas tran cq4_1 FIND v(cq4) AT=3522.6p
+.meas tran sq0_2 FIND v(sq0) AT=4552.6p
+.meas tran sq1_2 FIND v(sq1) AT=4552.6p
+.meas tran sq2_2 FIND v(sq2) AT=4552.6p
+.meas tran sq3_2 FIND v(sq3) AT=4552.6p
+.meas tran cq4_2 FIND v(cq4) AT=4552.6p
+.meas tran sq0_3 FIND v(sq0) AT=5582.6p
+.meas tran sq1_3 FIND v(sq1) AT=5582.6p
+.meas tran sq2_3 FIND v(sq2) AT=5582.6p
+.meas tran sq3_3 FIND v(sq3) AT=5582.6p
+.meas tran cq4_3 FIND v(cq4) AT=5582.6p
+.meas tran sq0_4 FIND v(sq0) AT=6612.6p
+.meas tran sq1_4 FIND v(sq1) AT=6612.6p
+.meas tran sq2_4 FIND v(sq2) AT=6612.6p
+.meas tran sq3_4 FIND v(sq3) AT=6612.6p
+.meas tran cq4_4 FIND v(cq4) AT=6612.6p
+.meas tran sq0_5 FIND v(sq0) AT=7642.6p
+.meas tran sq1_5 FIND v(sq1) AT=7642.6p
+.meas tran sq2_5 FIND v(sq2) AT=7642.6p
+.meas tran sq3_5 FIND v(sq3) AT=7642.6p
+.meas tran cq4_5 FIND v(cq4) AT=7642.6p
+.meas tran sq0_6 FIND v(sq0) AT=8672.6p
+.meas tran sq1_6 FIND v(sq1) AT=8672.6p
+.meas tran sq2_6 FIND v(sq2) AT=8672.6p
+.meas tran sq3_6 FIND v(sq3) AT=8672.6p
+.meas tran cq4_6 FIND v(cq4) AT=8672.6p
+.meas tran sq0_7 FIND v(sq0) AT=9702.6p
+.meas tran sq1_7 FIND v(sq1) AT=9702.6p
+.meas tran sq2_7 FIND v(sq2) AT=9702.6p
+.meas tran sq3_7 FIND v(sq3) AT=9702.6p
+.meas tran cq4_7 FIND v(cq4) AT=9702.6p
+.meas tran sq0_8 FIND v(sq0) AT=10732.6p
+.meas tran sq1_8 FIND v(sq1) AT=10732.6p
+.meas tran sq2_8 FIND v(sq2) AT=10732.6p
+.meas tran sq3_8 FIND v(sq3) AT=10732.6p
+.meas tran cq4_8 FIND v(cq4) AT=10732.6p
+.meas tran sq0_9 FIND v(sq0) AT=11762.6p
+.meas tran sq1_9 FIND v(sq1) AT=11762.6p
+.meas tran sq2_9 FIND v(sq2) AT=11762.6p
+.meas tran sq3_9 FIND v(sq3) AT=11762.6p
+.meas tran cq4_9 FIND v(cq4) AT=11762.6p
+.meas tran sq0_10 FIND v(sq0) AT=12792.6p
+.meas tran sq1_10 FIND v(sq1) AT=12792.6p
+.meas tran sq2_10 FIND v(sq2) AT=12792.6p
+.meas tran sq3_10 FIND v(sq3) AT=12792.6p
+.meas tran cq4_10 FIND v(cq4) AT=12792.6p
+.meas tran sq0_11 FIND v(sq0) AT=13822.6p
+.meas tran sq1_11 FIND v(sq1) AT=13822.6p
+.meas tran sq2_11 FIND v(sq2) AT=13822.6p
+.meas tran sq3_11 FIND v(sq3) AT=13822.6p
+.meas tran cq4_11 FIND v(cq4) AT=13822.6p
+.meas tran sq0_12 FIND v(sq0) AT=14852.6p
+.meas tran sq1_12 FIND v(sq1) AT=14852.6p
+.meas tran sq2_12 FIND v(sq2) AT=14852.6p
+.meas tran sq3_12 FIND v(sq3) AT=14852.6p
+.meas tran cq4_12 FIND v(cq4) AT=14852.6p
+.meas tran sq0_13 FIND v(sq0) AT=15882.6p
+.meas tran sq1_13 FIND v(sq1) AT=15882.6p
+.meas tran sq2_13 FIND v(sq2) AT=15882.6p
+.meas tran sq3_13 FIND v(sq3) AT=15882.6p
+.meas tran cq4_13 FIND v(cq4) AT=15882.6p
+.meas tran sq0_14 FIND v(sq0) AT=16912.6p
+.meas tran sq1_14 FIND v(sq1) AT=16912.6p
+.meas tran sq2_14 FIND v(sq2) AT=16912.6p
+.meas tran sq3_14 FIND v(sq3) AT=16912.6p
+.meas tran cq4_14 FIND v(cq4) AT=16912.6p
+.meas tran sq0_15 FIND v(sq0) AT=17942.6p
+.meas tran sq1_15 FIND v(sq1) AT=17942.6p
+.meas tran sq2_15 FIND v(sq2) AT=17942.6p
+.meas tran sq3_15 FIND v(sq3) AT=17942.6p
+.meas tran cq4_15 FIND v(cq4) AT=17942.6p
+.meas tran sq0_16 FIND v(sq0) AT=18972.6p
+.meas tran sq1_16 FIND v(sq1) AT=18972.6p
+.meas tran sq2_16 FIND v(sq2) AT=18972.6p
+.meas tran sq3_16 FIND v(sq3) AT=18972.6p
+.meas tran cq4_16 FIND v(cq4) AT=18972.6p
+.meas tran sq0_17 FIND v(sq0) AT=20002.6p
+.meas tran sq1_17 FIND v(sq1) AT=20002.6p
+.meas tran sq2_17 FIND v(sq2) AT=20002.6p
+.meas tran sq3_17 FIND v(sq3) AT=20002.6p
+.meas tran cq4_17 FIND v(cq4) AT=20002.6p
+.meas tran sq0_18 FIND v(sq0) AT=21032.6p
+.meas tran sq1_18 FIND v(sq1) AT=21032.6p
+.meas tran sq2_18 FIND v(sq2) AT=21032.6p
+.meas tran sq3_18 FIND v(sq3) AT=21032.6p
+.meas tran cq4_18 FIND v(cq4) AT=21032.6p
+.meas tran sq0_19 FIND v(sq0) AT=22062.6p
+.meas tran sq1_19 FIND v(sq1) AT=22062.6p
+.meas tran sq2_19 FIND v(sq2) AT=22062.6p
+.meas tran sq3_19 FIND v(sq3) AT=22062.6p
+.meas tran cq4_19 FIND v(cq4) AT=22062.6p
+.meas tran sq0_20 FIND v(sq0) AT=23092.6p
+.meas tran sq1_20 FIND v(sq1) AT=23092.6p
+.meas tran sq2_20 FIND v(sq2) AT=23092.6p
+.meas tran sq3_20 FIND v(sq3) AT=23092.6p
+.meas tran cq4_20 FIND v(cq4) AT=23092.6p
+.meas tran sq0_21 FIND v(sq0) AT=24122.6p
+.meas tran sq1_21 FIND v(sq1) AT=24122.6p
+.meas tran sq2_21 FIND v(sq2) AT=24122.6p
+.meas tran sq3_21 FIND v(sq3) AT=24122.6p
+.meas tran cq4_21 FIND v(cq4) AT=24122.6p
+.meas tran sq0_22 FIND v(sq0) AT=25152.6p
+.meas tran sq1_22 FIND v(sq1) AT=25152.6p
+.meas tran sq2_22 FIND v(sq2) AT=25152.6p
+.meas tran sq3_22 FIND v(sq3) AT=25152.6p
+.meas tran cq4_22 FIND v(cq4) AT=25152.6p
+.meas tran sq0_23 FIND v(sq0) AT=26182.6p
+.meas tran sq1_23 FIND v(sq1) AT=26182.6p
+.meas tran sq2_23 FIND v(sq2) AT=26182.6p
+.meas tran sq3_23 FIND v(sq3) AT=26182.6p
+.meas tran cq4_23 FIND v(cq4) AT=26182.6p
+.meas tran sq0_24 FIND v(sq0) AT=27212.6p
+.meas tran sq1_24 FIND v(sq1) AT=27212.6p
+.meas tran sq2_24 FIND v(sq2) AT=27212.6p
+.meas tran sq3_24 FIND v(sq3) AT=27212.6p
+.meas tran cq4_24 FIND v(cq4) AT=27212.6p
+.meas tran sq0_25 FIND v(sq0) AT=28242.6p
+.meas tran sq1_25 FIND v(sq1) AT=28242.6p
+.meas tran sq2_25 FIND v(sq2) AT=28242.6p
+.meas tran sq3_25 FIND v(sq3) AT=28242.6p
+.meas tran cq4_25 FIND v(cq4) AT=28242.6p
+.meas tran sq0_26 FIND v(sq0) AT=29272.6p
+.meas tran sq1_26 FIND v(sq1) AT=29272.6p
+.meas tran sq2_26 FIND v(sq2) AT=29272.6p
+.meas tran sq3_26 FIND v(sq3) AT=29272.6p
+.meas tran cq4_26 FIND v(cq4) AT=29272.6p
+.meas tran sq0_27 FIND v(sq0) AT=30302.6p
+.meas tran sq1_27 FIND v(sq1) AT=30302.6p
+.meas tran sq2_27 FIND v(sq2) AT=30302.6p
+.meas tran sq3_27 FIND v(sq3) AT=30302.6p
+.meas tran cq4_27 FIND v(cq4) AT=30302.6p
+.meas tran sq0_28 FIND v(sq0) AT=31332.6p
+.meas tran sq1_28 FIND v(sq1) AT=31332.6p
+.meas tran sq2_28 FIND v(sq2) AT=31332.6p
+.meas tran sq3_28 FIND v(sq3) AT=31332.6p
+.meas tran cq4_28 FIND v(cq4) AT=31332.6p
+.meas tran sq0_29 FIND v(sq0) AT=32362.6p
+.meas tran sq1_29 FIND v(sq1) AT=32362.6p
+.meas tran sq2_29 FIND v(sq2) AT=32362.6p
+.meas tran sq3_29 FIND v(sq3) AT=32362.6p
+.meas tran cq4_29 FIND v(cq4) AT=32362.6p
+.meas tran sq0_30 FIND v(sq0) AT=33392.6p
+.meas tran sq1_30 FIND v(sq1) AT=33392.6p
+.meas tran sq2_30 FIND v(sq2) AT=33392.6p
+.meas tran sq3_30 FIND v(sq3) AT=33392.6p
+.meas tran cq4_30 FIND v(cq4) AT=33392.6p
+.meas tran sq0_31 FIND v(sq0) AT=34422.6p
+.meas tran sq1_31 FIND v(sq1) AT=34422.6p
+.meas tran sq2_31 FIND v(sq2) AT=34422.6p
+.meas tran sq3_31 FIND v(sq3) AT=34422.6p
+.meas tran cq4_31 FIND v(cq4) AT=34422.6p
+.meas tran sq0_32 FIND v(sq0) AT=35452.6p
+.meas tran sq1_32 FIND v(sq1) AT=35452.6p
+.meas tran sq2_32 FIND v(sq2) AT=35452.6p
+.meas tran sq3_32 FIND v(sq3) AT=35452.6p
+.meas tran cq4_32 FIND v(cq4) AT=35452.6p
+.meas tran sq0_33 FIND v(sq0) AT=36482.6p
+.meas tran sq1_33 FIND v(sq1) AT=36482.6p
+.meas tran sq2_33 FIND v(sq2) AT=36482.6p
+.meas tran sq3_33 FIND v(sq3) AT=36482.6p
+.meas tran cq4_33 FIND v(cq4) AT=36482.6p
+.meas tran sq0_34 FIND v(sq0) AT=37512.6p
+.meas tran sq1_34 FIND v(sq1) AT=37512.6p
+.meas tran sq2_34 FIND v(sq2) AT=37512.6p
+.meas tran sq3_34 FIND v(sq3) AT=37512.6p
+.meas tran cq4_34 FIND v(cq4) AT=37512.6p
+.meas tran sq0_35 FIND v(sq0) AT=38542.6p
+.meas tran sq1_35 FIND v(sq1) AT=38542.6p
+.meas tran sq2_35 FIND v(sq2) AT=38542.6p
+.meas tran sq3_35 FIND v(sq3) AT=38542.6p
+.meas tran cq4_35 FIND v(cq4) AT=38542.6p
+.meas tran sq0_36 FIND v(sq0) AT=39572.6p
+.meas tran sq1_36 FIND v(sq1) AT=39572.6p
+.meas tran sq2_36 FIND v(sq2) AT=39572.6p
+.meas tran sq3_36 FIND v(sq3) AT=39572.6p
+.meas tran cq4_36 FIND v(cq4) AT=39572.6p
+.meas tran sq0_37 FIND v(sq0) AT=40602.6p
+.meas tran sq1_37 FIND v(sq1) AT=40602.6p
+.meas tran sq2_37 FIND v(sq2) AT=40602.6p
+.meas tran sq3_37 FIND v(sq3) AT=40602.6p
+.meas tran cq4_37 FIND v(cq4) AT=40602.6p
+.meas tran sq0_38 FIND v(sq0) AT=41632.6p
+.meas tran sq1_38 FIND v(sq1) AT=41632.6p
+.meas tran sq2_38 FIND v(sq2) AT=41632.6p
+.meas tran sq3_38 FIND v(sq3) AT=41632.6p
+.meas tran cq4_38 FIND v(cq4) AT=41632.6p
+.control
+run
+write tb_top_fsweep_post.raw
+.endc
+.end

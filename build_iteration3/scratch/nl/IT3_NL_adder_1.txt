@@ -1,0 +1,56 @@
+Vc0f c0f 0 PWL(0p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8 11250p 1.8 11300p 0 15250p 0
++ 15300p 1.8 17250p 1.8 17300p 0 19250p 0 19300p 1.8 21250p 1.8 21300p 0 23250p 0
++ 23300p 1.8)
+.tran 1p 25200p
+.meas tran s0_0 FIND v(s0) AT=2960p
+.meas tran s1_0 FIND v(s1) AT=2960p
+.meas tran s2_0 FIND v(s2) AT=2960p
+.meas tran s3_0 FIND v(s3) AT=2960p
+.meas tran c4t_0 FIND v(c4t) AT=2960p
+.meas tran s0_1 FIND v(s0) AT=4960p
+.meas tran s1_1 FIND v(s1) AT=4960p
+.meas tran s2_1 FIND v(s2) AT=4960p
+.meas tran s3_1 FIND v(s3) AT=4960p
+.meas tran c4t_1 FIND v(c4t) AT=4960p
+.meas tran s0_2 FIND v(s0) AT=6960p
+.meas tran s1_2 FIND v(s1) AT=6960p
+.meas tran s2_2 FIND v(s2) AT=6960p
+.meas tran s3_2 FIND v(s3) AT=6960p
+.meas tran c4t_2 FIND v(c4t) AT=6960p
+.meas tran s0_3 FIND v(s0) AT=8960p
+.meas tran s1_3 FIND v(s1) AT=8960p
+.meas tran s2_3 FIND v(s2) AT=8960p
+.meas tran s3_3 FIND v(s3) AT=8960p
+.meas tran c4t_3 FIND v(c4t) AT=8960p
+.meas tran s0_4 FIND v(s0) AT=10960p
+.meas tran s1_4 FIND v(s1) AT=10960p
+.meas tran s2_4 FIND v(s2) AT=10960p
+.meas tran s3_4 FIND v(s3) AT=10960p
+.meas tran c4t_4 FIND v(c4t) AT=10960p
+.meas tran s0_5 FIND v(s0) AT=12960p
+.meas tran s1_5 FIND v(s1) AT=12960p
+.meas tran s2_5 FIND v(s2) AT=12960p
+.meas tran s3_5 FIND v(s3) AT=12960p
+.meas tran c4t_5 FIND v(c4t) AT=12960p
+.meas tran s0_6 FIND v(s0) AT=14960p
+.meas tran s1_6 FIND v(s1) AT=14960p
+.meas tran s2_6 FIND v(s2) AT=14960p
+.meas tran s3_6 FIND v(s3) AT=14960p
+.meas tran c4t_6 FIND v(c4t) AT=14960p
+.meas tran s0_7 FIND v(s0) AT=16960p
+.meas tran s1_7 FIND v(s1) AT=16960p
+.meas tran s2_7 FIND v(s2) AT=16960p
+.meas tran s3_7 FIND v(s3) AT=16960p
+.meas tran c4t_7 FIND v(c4t) AT=16960p
+.meas tran s0_8 FIND v(s0) AT=18960p
+.meas tran s1_8 FIND v(s1) AT=18960p
+.meas tran s2_8 FIND v(s2) AT=18960p
+.meas tran s3_8 FIND v(s3) AT=18960p
+.meas tran c4t_8 FIND v(c4t) AT=18960p
+.meas tran s0_9 FIND v(s0) AT=20960p
+.meas tran s1_9 FIND v(s1) AT=20960p
+.meas tran s2_9 FIND v(s2) AT=20960p
+.meas tran s3_9 FIND v(s3) AT=20960p
+.meas tran c4t_9 FIND v(c4t) AT=20960p
+.meas tran s0_10 FIND v(s0) AT=22960p
+.meas tran s1_10 FIND v(s1) AT=22960p

@@ -1,0 +1,80 @@
+magic
+tech scmos
+timestamp 1796191076
+<< checkpaint >>
+rect -67 200 257 202
+rect -79 -67 257 200
+rect -79 -69 71 -67
+<< nwell >>
+rect 0 78 190 135
+<< metal1 >>
+rect -7 132 4 133
+rect -7 128 190 132
+rect -12 126 190 128
+rect -12 3 190 6
+rect -7 0 190 3
+rect -7 -2 4 0
+<< m2contact >>
+rect -12 128 -7 133
+rect -12 -2 -7 3
+<< metal2 >>
+rect 9 69 12 72
+rect 29 69 32 78
+rect 39 63 42 72
+rect 59 69 62 78
+rect 69 63 72 72
+rect 79 63 82 72
+rect 99 69 102 78
+rect 109 63 112 72
+rect 119 63 122 72
+rect 139 63 142 72
+rect 159 63 162 72
+rect 179 69 182 72
+<< m3contact >>
+rect 28 78 33 83
+rect 58 78 63 83
+rect 98 78 103 83
+rect 38 58 43 63
+rect 68 58 73 63
+rect 78 58 83 63
+rect 108 58 113 63
+rect 118 58 123 63
+rect 138 58 143 63
+rect 158 58 163 63
+<< metal3 >>
+rect 33 79 58 82
+rect 63 79 98 82
+rect 43 59 68 62
+rect 83 59 108 62
+rect 123 59 138 62
+rect 143 59 158 62
+use inv2  inv2_0
+timestamp 1796191076
+transform 1 0 130 0 1 0
+box 0 0 57 135
+use ts3  ts3_0
+timestamp 1796191076
+transform 1 0 90 0 1 0
+box 0 0 37 135
+use ts2  ts2_0
+timestamp 1796191076
+transform 1 0 50 0 1 0
+box 0 0 37 135
+use ts1  ts1_0
+timestamp 1796191076
+transform 1 0 0 0 1 0
+box 0 0 47 135
+<< labels >>
+rlabel metal2 10 70 10 70 0 d
+port 1 nsew
+rlabel metal2 30 70 30 70 0 clk
+port 2 nsew
+rlabel metal2 180 70 180 70 0 q
+port 3 nsew
+rlabel metal2 120 70 120 70 0 qb
+port 4 nsew
+rlabel m2contact -10 130 -10 130 0 vdd
+port 5 nsew
+rlabel m2contact -10 0 -10 0 0 gnd
+port 6 nsew
+<< end >>

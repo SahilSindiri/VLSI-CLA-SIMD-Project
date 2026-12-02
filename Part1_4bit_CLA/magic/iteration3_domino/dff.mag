@@ -1,0 +1,115 @@
+magic
+tech scmos
+timestamp 1796034230
+<< checkpaint >>
+rect -67 370 187 372
+rect -79 209 187 370
+rect -88 202 187 209
+rect -88 -67 197 202
+rect -88 -68 71 -67
+rect -79 -69 71 -68
+<< nwell >>
+rect 0 248 120 305
+rect 0 78 130 135
+<< metal1 >>
+rect -7 302 4 303
+rect -7 298 120 302
+rect -12 296 120 298
+rect -12 173 120 176
+rect -7 170 120 173
+rect -7 168 4 170
+rect -7 132 4 133
+rect -7 128 130 132
+rect -12 126 130 128
+rect -12 3 130 6
+rect -7 0 130 3
+rect -7 -2 4 0
+<< m2contact >>
+rect -12 298 -7 303
+rect -12 168 -7 173
+rect -12 128 -7 133
+rect -12 -2 -7 3
+<< metal2 >>
+rect -11 182 -8 298
+rect 9 239 12 248
+rect 19 239 22 242
+rect -11 179 2 182
+rect -11 142 -8 168
+rect -21 139 -8 142
+rect -21 2 -18 139
+rect -1 132 2 179
+rect -7 129 2 132
+rect 29 92 32 242
+rect 49 233 52 242
+rect 9 89 32 92
+rect 9 53 12 89
+rect 59 82 62 242
+rect 69 239 92 242
+rect 59 79 68 82
+rect 99 82 102 248
+rect 109 233 112 242
+rect 99 79 122 82
+rect 19 69 22 78
+rect 69 72 72 78
+rect 29 69 52 72
+rect 59 63 62 72
+rect 69 69 92 72
+rect 99 53 102 72
+rect 109 63 112 72
+rect 119 69 122 79
+rect -21 -1 -12 2
+<< m3contact >>
+rect 8 248 13 253
+rect 98 248 103 253
+rect 48 228 53 233
+rect 18 78 23 83
+rect 68 78 73 83
+rect 108 228 113 233
+rect 58 58 63 63
+rect 108 58 113 63
+rect 8 48 13 53
+rect 98 48 103 53
+<< metal3 >>
+rect 13 249 98 252
+rect 53 229 108 232
+rect 23 79 68 82
+rect 63 59 108 62
+rect 13 49 98 52
+use nand2  nand2_4
+timestamp 1796034219
+transform 1 0 80 0 1 170
+box 0 0 37 135
+use nand2  nand2_3
+timestamp 1796034219
+transform 1 0 40 0 1 170
+box 0 0 37 135
+use nand2  nand2_2
+timestamp 1796034219
+transform 1 0 0 0 1 170
+box 0 0 37 135
+use nand3  nand3_0
+timestamp 1796034219
+transform 1 0 80 0 1 0
+box 0 0 47 135
+use nand2  nand2_1
+timestamp 1796034219
+transform 1 0 40 0 1 0
+box 0 0 37 135
+use nand2  nand2_0
+timestamp 1796034219
+transform 1 0 0 0 1 0
+box 0 0 37 135
+<< labels >>
+rlabel metal2 20 240 20 240 0 d
+port 1 nsew
+rlabel metal2 60 70 60 70 0 clk
+port 2 nsew
+rlabel metal2 70 240 70 240 0 q
+port 3 nsew
+rlabel metal2 50 240 50 240 0 qb
+port 4 nsew
+rlabel m2contact -10 130 -10 130 0 vdd
+port 5 nsew
+rlabel m2contact -10 0 -10 0 0 gnd
+port 6 nsew
+<< end >>

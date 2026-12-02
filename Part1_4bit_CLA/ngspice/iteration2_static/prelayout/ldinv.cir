@@ -1,0 +1,10 @@
+* ldinv subcircuit netlist - included by the tb_*.cir testbenches, not run on its own
+.subckt invl A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN1 gnd A1 Y gnd CMOSN W=0.9u L=0.18u AS=0.405p AD=0.405p PS=2.7u PD=2.7u
+.ends
+
+.subckt ldinv a y vdd gnd
+Xl a y vdd gnd invl
+.ends
+

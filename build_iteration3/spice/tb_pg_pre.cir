@@ -1,0 +1,346 @@
+domino PG pre
+.include TSMC_180nm.txt
+.include pg4.cir
+Vdd vdd 0 1.8
+Xpg at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 ck g0 g1 g2 g3 k0 k1 k2 k3 pt0 pt1 pt2 pt3 pf0 pf1 pf2 pf3 vdd 0 pg4
+Vck ck 0 PULSE(0 1.8 400p 50p 50p 1500p 2000p)
+Vat0 at0 0 PWL(0p 0 2100p 0 2150p 1.8 4100p 1.8 4150p 0 6100p 0 6150p 1.8 10100p 1.8
++ 10150p 0 12100p 0 12150p 1.8 14100p 1.8 14150p 0)
+Vat1 at1 0 PWL(0p 0 2100p 0 2150p 1.8 4100p 1.8 4150p 0 6100p 0 6150p 1.8 8100p 1.8 8150p 0
++ 10100p 0 10150p 1.8 14100p 1.8 14150p 0)
+Vat2 at2 0 PWL(0p 0 2100p 0 2150p 1.8 4100p 1.8 4150p 0 6100p 0 6150p 1.8 10100p 1.8
++ 10150p 0 14100p 0 14150p 1.8 16100p 1.8 16150p 0)
+Vat3 at3 0 PWL(0p 0 2100p 0 2150p 1.8 4100p 1.8 4150p 0 6100p 0 6150p 1.8 8100p 1.8 8150p 0
++ 10100p 0 10150p 1.8 12100p 1.8 12150p 0 14100p 0 14150p 1.8 16100p 1.8 16150p 0)
+Vaf0 af0 0 PWL(0p 1.8 2100p 1.8 2150p 0 4100p 0 4150p 1.8 6100p 1.8 6150p 0 10100p 0
++ 10150p 1.8 12100p 1.8 12150p 0 14100p 0 14150p 1.8)
+Vaf1 af1 0 PWL(0p 1.8 2100p 1.8 2150p 0 4100p 0 4150p 1.8 6100p 1.8 6150p 0 8100p 0
++ 8150p 1.8 10100p 1.8 10150p 0 14100p 0 14150p 1.8)
+Vaf2 af2 0 PWL(0p 1.8 2100p 1.8 2150p 0 4100p 0 4150p 1.8 6100p 1.8 6150p 0 10100p 0
++ 10150p 1.8 14100p 1.8 14150p 0 16100p 0 16150p 1.8)
+Vaf3 af3 0 PWL(0p 1.8 2100p 1.8 2150p 0 4100p 0 4150p 1.8 6100p 1.8 6150p 0 8100p 0
++ 8150p 1.8 10100p 1.8 10150p 0 12100p 0 12150p 1.8 14100p 1.8 14150p 0 16100p 0 16150p 1.8)
+Vbt0 bt0 0 PWL(0p 0 4100p 0 4150p 1.8 8100p 1.8 8150p 0 14100p 0 14150p 1.8 16100p 1.8
++ 16150p 0)
+Vbt1 bt1 0 PWL(0p 0 4100p 0 4150p 1.8 14100p 1.8 14150p 0)
+Vbt2 bt2 0 PWL(0p 0 4100p 0 4150p 1.8 8100p 1.8 8150p 0 12100p 0 12150p 1.8 14100p 1.8
++ 14150p 0)
+Vbt3 bt3 0 PWL(0p 0 4100p 0 4150p 1.8 12100p 1.8 12150p 0 14100p 0 14150p 1.8 16100p 1.8
++ 16150p 0)
+Vbf0 bf0 0 PWL(0p 1.8 4100p 1.8 4150p 0 8100p 0 8150p 1.8 14100p 1.8 14150p 0 16100p 0
++ 16150p 1.8)
+Vbf1 bf1 0 PWL(0p 1.8 4100p 1.8 4150p 0 14100p 0 14150p 1.8)
+Vbf2 bf2 0 PWL(0p 1.8 4100p 1.8 4150p 0 8100p 0 8150p 1.8 12100p 1.8 12150p 0 14100p 0
++ 14150p 1.8)
+Vbf3 bf3 0 PWL(0p 1.8 4100p 1.8 4150p 0 12100p 0 12150p 1.8 14100p 1.8 14150p 0 16100p 0
++ 16150p 1.8)
+Cg0 g0 0 5f
+Cg1 g1 0 5f
+Cg2 g2 0 5f
+Cg3 g3 0 5f
+Ck0 k0 0 5f
+Ck1 k1 0 5f
+Ck2 k2 0 5f
+Ck3 k3 0 5f
+Cpt0 pt0 0 5f
+Cpt1 pt1 0 5f
+Cpt2 pt2 0 5f
+Cpt3 pt3 0 5f
+Cpf0 pf0 0 5f
+Cpf1 pf1 0 5f
+Cpf2 pf2 0 5f
+Cpf3 pf3 0 5f
+.tran 1p 18000p
+.meas tran g0_0 FIND v(g0) AT=1900p
+.meas tran g1_0 FIND v(g1) AT=1900p
+.meas tran g2_0 FIND v(g2) AT=1900p
+.meas tran g3_0 FIND v(g3) AT=1900p
+.meas tran k0_0 FIND v(k0) AT=1900p
+.meas tran k1_0 FIND v(k1) AT=1900p
+.meas tran k2_0 FIND v(k2) AT=1900p
+.meas tran k3_0 FIND v(k3) AT=1900p
+.meas tran pt0_0 FIND v(pt0) AT=1900p
+.meas tran pt1_0 FIND v(pt1) AT=1900p
+.meas tran pt2_0 FIND v(pt2) AT=1900p
+.meas tran pt3_0 FIND v(pt3) AT=1900p
+.meas tran pf0_0 FIND v(pf0) AT=1900p
+.meas tran pf1_0 FIND v(pf1) AT=1900p
+.meas tran pf2_0 FIND v(pf2) AT=1900p
+.meas tran pf3_0 FIND v(pf3) AT=1900p
+.meas tran g0_1 FIND v(g0) AT=3900p
+.meas tran g1_1 FIND v(g1) AT=3900p
+.meas tran g2_1 FIND v(g2) AT=3900p
+.meas tran g3_1 FIND v(g3) AT=3900p
+.meas tran k0_1 FIND v(k0) AT=3900p
+.meas tran k1_1 FIND v(k1) AT=3900p
+.meas tran k2_1 FIND v(k2) AT=3900p
+.meas tran k3_1 FIND v(k3) AT=3900p
+.meas tran pt0_1 FIND v(pt0) AT=3900p
+.meas tran pt1_1 FIND v(pt1) AT=3900p
+.meas tran pt2_1 FIND v(pt2) AT=3900p
+.meas tran pt3_1 FIND v(pt3) AT=3900p
+.meas tran pf0_1 FIND v(pf0) AT=3900p
+.meas tran pf1_1 FIND v(pf1) AT=3900p
+.meas tran pf2_1 FIND v(pf2) AT=3900p
+.meas tran pf3_1 FIND v(pf3) AT=3900p
+.meas tran g0_2 FIND v(g0) AT=5900p
+.meas tran g1_2 FIND v(g1) AT=5900p
+.meas tran g2_2 FIND v(g2) AT=5900p
+.meas tran g3_2 FIND v(g3) AT=5900p
+.meas tran k0_2 FIND v(k0) AT=5900p
+.meas tran k1_2 FIND v(k1) AT=5900p
+.meas tran k2_2 FIND v(k2) AT=5900p
+.meas tran k3_2 FIND v(k3) AT=5900p
+.meas tran pt0_2 FIND v(pt0) AT=5900p
+.meas tran pt1_2 FIND v(pt1) AT=5900p
+.meas tran pt2_2 FIND v(pt2) AT=5900p
+.meas tran pt3_2 FIND v(pt3) AT=5900p
+.meas tran pf0_2 FIND v(pf0) AT=5900p
+.meas tran pf1_2 FIND v(pf1) AT=5900p
+.meas tran pf2_2 FIND v(pf2) AT=5900p
+.meas tran pf3_2 FIND v(pf3) AT=5900p
+.meas tran g0_3 FIND v(g0) AT=7900p
+.meas tran g1_3 FIND v(g1) AT=7900p
+.meas tran g2_3 FIND v(g2) AT=7900p
+.meas tran g3_3 FIND v(g3) AT=7900p
+.meas tran k0_3 FIND v(k0) AT=7900p
+.meas tran k1_3 FIND v(k1) AT=7900p
+.meas tran k2_3 FIND v(k2) AT=7900p
+.meas tran k3_3 FIND v(k3) AT=7900p
+.meas tran pt0_3 FIND v(pt0) AT=7900p
+.meas tran pt1_3 FIND v(pt1) AT=7900p
+.meas tran pt2_3 FIND v(pt2) AT=7900p
+.meas tran pt3_3 FIND v(pt3) AT=7900p
+.meas tran pf0_3 FIND v(pf0) AT=7900p
+.meas tran pf1_3 FIND v(pf1) AT=7900p
+.meas tran pf2_3 FIND v(pf2) AT=7900p
+.meas tran pf3_3 FIND v(pf3) AT=7900p
+.meas tran g0_4 FIND v(g0) AT=9900p
+.meas tran g1_4 FIND v(g1) AT=9900p
+.meas tran g2_4 FIND v(g2) AT=9900p
+.meas tran g3_4 FIND v(g3) AT=9900p
+.meas tran k0_4 FIND v(k0) AT=9900p
+.meas tran k1_4 FIND v(k1) AT=9900p
+.meas tran k2_4 FIND v(k2) AT=9900p
+.meas tran k3_4 FIND v(k3) AT=9900p
+.meas tran pt0_4 FIND v(pt0) AT=9900p
+.meas tran pt1_4 FIND v(pt1) AT=9900p
+.meas tran pt2_4 FIND v(pt2) AT=9900p
+.meas tran pt3_4 FIND v(pt3) AT=9900p
+.meas tran pf0_4 FIND v(pf0) AT=9900p
+.meas tran pf1_4 FIND v(pf1) AT=9900p
+.meas tran pf2_4 FIND v(pf2) AT=9900p
+.meas tran pf3_4 FIND v(pf3) AT=9900p
+.meas tran g0_5 FIND v(g0) AT=11900p
+.meas tran g1_5 FIND v(g1) AT=11900p
+.meas tran g2_5 FIND v(g2) AT=11900p
+.meas tran g3_5 FIND v(g3) AT=11900p
+.meas tran k0_5 FIND v(k0) AT=11900p
+.meas tran k1_5 FIND v(k1) AT=11900p
+.meas tran k2_5 FIND v(k2) AT=11900p
+.meas tran k3_5 FIND v(k3) AT=11900p
+.meas tran pt0_5 FIND v(pt0) AT=11900p
+.meas tran pt1_5 FIND v(pt1) AT=11900p
+.meas tran pt2_5 FIND v(pt2) AT=11900p
+.meas tran pt3_5 FIND v(pt3) AT=11900p
+.meas tran pf0_5 FIND v(pf0) AT=11900p
+.meas tran pf1_5 FIND v(pf1) AT=11900p
+.meas tran pf2_5 FIND v(pf2) AT=11900p
+.meas tran pf3_5 FIND v(pf3) AT=11900p
+.meas tran g0_6 FIND v(g0) AT=13900p
+.meas tran g1_6 FIND v(g1) AT=13900p
+.meas tran g2_6 FIND v(g2) AT=13900p
+.meas tran g3_6 FIND v(g3) AT=13900p
+.meas tran k0_6 FIND v(k0) AT=13900p
+.meas tran k1_6 FIND v(k1) AT=13900p
+.meas tran k2_6 FIND v(k2) AT=13900p
+.meas tran k3_6 FIND v(k3) AT=13900p
+.meas tran pt0_6 FIND v(pt0) AT=13900p
+.meas tran pt1_6 FIND v(pt1) AT=13900p
+.meas tran pt2_6 FIND v(pt2) AT=13900p
+.meas tran pt3_6 FIND v(pt3) AT=13900p
+.meas tran pf0_6 FIND v(pf0) AT=13900p
+.meas tran pf1_6 FIND v(pf1) AT=13900p
+.meas tran pf2_6 FIND v(pf2) AT=13900p
+.meas tran pf3_6 FIND v(pf3) AT=13900p
+.meas tran g0_7 FIND v(g0) AT=15900p
+.meas tran g1_7 FIND v(g1) AT=15900p
+.meas tran g2_7 FIND v(g2) AT=15900p
+.meas tran g3_7 FIND v(g3) AT=15900p
+.meas tran k0_7 FIND v(k0) AT=15900p
+.meas tran k1_7 FIND v(k1) AT=15900p
+.meas tran k2_7 FIND v(k2) AT=15900p
+.meas tran k3_7 FIND v(k3) AT=15900p
+.meas tran pt0_7 FIND v(pt0) AT=15900p
+.meas tran pt1_7 FIND v(pt1) AT=15900p
+.meas tran pt2_7 FIND v(pt2) AT=15900p
+.meas tran pt3_7 FIND v(pt3) AT=15900p
+.meas tran pf0_7 FIND v(pf0) AT=15900p
+.meas tran pf1_7 FIND v(pf1) AT=15900p
+.meas tran pf2_7 FIND v(pf2) AT=15900p
+.meas tran pf3_7 FIND v(pf3) AT=15900p
+.meas tran g0_8 FIND v(g0) AT=17900p
+.meas tran g1_8 FIND v(g1) AT=17900p
+.meas tran g2_8 FIND v(g2) AT=17900p
+.meas tran g3_8 FIND v(g3) AT=17900p
+.meas tran k0_8 FIND v(k0) AT=17900p
+.meas tran k1_8 FIND v(k1) AT=17900p
+.meas tran k2_8 FIND v(k2) AT=17900p
+.meas tran k3_8 FIND v(k3) AT=17900p
+.meas tran pt0_8 FIND v(pt0) AT=17900p
+.meas tran pt1_8 FIND v(pt1) AT=17900p
+.meas tran pt2_8 FIND v(pt2) AT=17900p
+.meas tran pt3_8 FIND v(pt3) AT=17900p
+.meas tran pf0_8 FIND v(pf0) AT=17900p
+.meas tran pf1_8 FIND v(pf1) AT=17900p
+.meas tran pf2_8 FIND v(pf2) AT=17900p
+.meas tran pf3_8 FIND v(pf3) AT=17900p
+.meas tran dl_g0_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(g0) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_g1_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(g1) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_g2_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(g2) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_g3_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(g3) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_k0_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(k0) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_k1_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(k1) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_k2_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(k2) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_k3_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(k3) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pt0_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pt0) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pt1_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pt1) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pt2_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pt2) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pt3_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pt3) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pf0_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pf0) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pf1_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pf1) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pf2_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pf2) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_pf3_0 TRIG v(ck) VAL=0.9 RISE=1 TD=225p TARG v(pf3) VAL=0.9 RISE=1 TD=375p
+.meas tran dl_g0_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(g0) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_g1_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(g1) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_g2_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(g2) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_g3_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(g3) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_k0_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(k0) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_k1_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(k1) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_k2_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(k2) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_k3_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(k3) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pt0_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pt0) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pt1_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pt1) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pt2_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pt2) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pt3_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pt3) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pf0_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pf0) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pf1_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pf1) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pf2_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pf2) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_pf3_1 TRIG v(ck) VAL=0.9 RISE=1 TD=2225p TARG v(pf3) VAL=0.9 RISE=1 TD=2375p
+.meas tran dl_g0_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(g0) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_g1_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(g1) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_g2_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(g2) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_g3_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(g3) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_k0_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(k0) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_k1_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(k1) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_k2_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(k2) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_k3_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(k3) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pt0_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pt0) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pt1_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pt1) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pt2_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pt2) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pt3_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pt3) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pf0_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pf0) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pf1_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pf1) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pf2_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pf2) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_pf3_2 TRIG v(ck) VAL=0.9 RISE=1 TD=4225p TARG v(pf3) VAL=0.9 RISE=1 TD=4375p
+.meas tran dl_g0_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(g0) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_g1_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(g1) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_g2_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(g2) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_g3_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(g3) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_k0_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(k0) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_k1_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(k1) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_k2_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(k2) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_k3_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(k3) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pt0_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pt0) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pt1_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pt1) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pt2_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pt2) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pt3_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pt3) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pf0_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pf0) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pf1_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pf1) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pf2_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pf2) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_pf3_3 TRIG v(ck) VAL=0.9 RISE=1 TD=6225p TARG v(pf3) VAL=0.9 RISE=1 TD=6375p
+.meas tran dl_g0_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(g0) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_g1_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(g1) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_g2_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(g2) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_g3_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(g3) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_k0_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(k0) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_k1_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(k1) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_k2_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(k2) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_k3_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(k3) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pt0_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pt0) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pt1_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pt1) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pt2_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pt2) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pt3_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pt3) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pf0_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pf0) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pf1_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pf1) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pf2_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pf2) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_pf3_4 TRIG v(ck) VAL=0.9 RISE=1 TD=8225p TARG v(pf3) VAL=0.9 RISE=1 TD=8375p
+.meas tran dl_g0_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(g0) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_g1_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(g1) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_g2_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(g2) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_g3_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(g3) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_k0_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(k0) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_k1_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(k1) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_k2_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(k2) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_k3_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(k3) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pt0_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pt0) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pt1_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pt1) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pt2_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pt2) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pt3_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pt3) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pf0_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pf0) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pf1_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pf1) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pf2_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pf2) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_pf3_5 TRIG v(ck) VAL=0.9 RISE=1 TD=10225p TARG v(pf3) VAL=0.9 RISE=1 TD=10375p
+.meas tran dl_g0_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(g0) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_g1_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(g1) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_g2_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(g2) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_g3_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(g3) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_k0_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(k0) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_k1_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(k1) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_k2_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(k2) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_k3_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(k3) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pt0_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pt0) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pt1_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pt1) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pt2_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pt2) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pt3_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pt3) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pf0_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pf0) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pf1_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pf1) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pf2_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pf2) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_pf3_6 TRIG v(ck) VAL=0.9 RISE=1 TD=12225p TARG v(pf3) VAL=0.9 RISE=1 TD=12375p
+.meas tran dl_g0_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(g0) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_g1_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(g1) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_g2_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(g2) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_g3_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(g3) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_k0_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(k0) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_k1_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(k1) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_k2_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(k2) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_k3_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(k3) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pt0_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pt0) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pt1_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pt1) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pt2_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pt2) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pt3_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pt3) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pf0_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pf0) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pf1_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pf1) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pf2_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pf2) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_pf3_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(pf3) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_g0_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(g0) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_g1_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(g1) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_g2_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(g2) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_g3_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(g3) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_k0_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(k0) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_k1_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(k1) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_k2_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(k2) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_k3_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(k3) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pt0_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pt0) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pt1_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pt1) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pt2_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pt2) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pt3_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pt3) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pf0_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pf0) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pf1_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pf1) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pf2_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pf2) VAL=0.9 RISE=1 TD=16375p
+.meas tran dl_pf3_8 TRIG v(ck) VAL=0.9 RISE=1 TD=16225p TARG v(pf3) VAL=0.9 RISE=1 TD=16375p
+.control
+run
+write tb_pg_pre.raw
+.endc
+.end

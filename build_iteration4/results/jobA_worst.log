@@ -1,0 +1,14 @@
+pre transitions: 236
+    709.8 ps  (9, 0, 0) -> (13, 11, 1)  slowest s3
+    694.7 ps  (2, 11, 0) -> (10, 14, 1)  slowest s3
+    691.5 ps  (9, 2, 0) -> (7, 3, 0)  slowest s3
+    683.8 ps  (1, 0, 0) -> (7, 1, 1)  slowest s3
+    681.2 ps  (9, 6, 1) -> (5, 0, 1)  slowest s3
+    664.7 ps  (12, 7, 0) -> (15, 11, 0)  slowest s3
+post transitions: 236
+    783.9 ps  (9, 0, 0) -> (13, 11, 1)  slowest s3
+    772.5 ps  (9, 2, 0) -> (7, 3, 0)  slowest s3
+    766.0 ps  (2, 11, 0) -> (10, 14, 1)  slowest s3
+    761.7 ps  (1, 0, 0) -> (7, 1, 1)  slowest s3
+    754.2 ps  (9, 6, 1) -> (5, 0, 1)  slowest s3
+    743.1 ps  (13, 8, 0) -> (1, 7, 0)  slowest s3

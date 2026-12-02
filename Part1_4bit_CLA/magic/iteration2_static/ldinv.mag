@@ -1,0 +1,36 @@
+magic
+tech scmos
+timestamp 1794477730
+<< checkpaint >>
+rect -67 200 97 202
+rect -79 -67 97 200
+rect -79 -69 71 -67
+<< nwell >>
+rect 0 78 30 135
+<< metal1 >>
+rect -7 132 4 133
+rect -7 128 30 132
+rect -12 126 30 128
+rect -12 3 30 6
+rect -7 0 30 3
+rect -7 -2 4 0
+<< m2contact >>
+rect -12 128 -7 133
+rect -12 -2 -7 3
+<< metal2 >>
+rect 9 69 12 72
+rect 19 69 22 72
+use invl  invl_0
+timestamp 1794477596
+transform 1 0 0 0 1 0
+box 0 0 27 135
+<< labels >>
+rlabel metal2 10 70 10 70 0 a
+port 1 nsew
+rlabel metal2 20 70 20 70 0 y
+port 2 nsew
+rlabel m2contact -10 130 -10 130 0 vdd
+port 3 nsew
+rlabel m2contact -10 0 -10 0 0 gnd
+port 4 nsew
+<< end >>

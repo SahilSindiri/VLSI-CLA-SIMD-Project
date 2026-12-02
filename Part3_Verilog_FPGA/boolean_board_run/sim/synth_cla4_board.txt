@@ -1,0 +1,27 @@
+
+4. Printing statistics.
+
+=== top_cla4_scope_direct ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       87 wires
+      154 wire bits
+       19 public wires
+       73 public wire bits
+       11 ports
+       44 port bits
+      108 cells
+       10   $scopeinfo
+        1   BUFG
+        4   CARRY4
+       14   FDCE
+       17   FDRE
+       21   IBUF
+        1   INV
+       10   LUT2
+        2   LUT3
+        1   LUT4
+        4   LUT5
+       23   OBUF
+

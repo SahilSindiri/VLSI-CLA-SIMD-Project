@@ -1,0 +1,56 @@
+Vbf2 bf2 0 PWL(0p 1.8 4100p 1.8 4150p 0 8100p 0 8150p 1.8 12100p 1.8 12150p 0 14100p 0
++ 14150p 1.8)
+Vbf3 bf3 0 PWL(0p 1.8 4100p 1.8 4150p 0 12100p 0 12150p 1.8 14100p 1.8 14150p 0 16100p 0
++ 16150p 1.8)
+Cg0 g0 0 5f
+Cg1 g1 0 5f
+Cg2 g2 0 5f
+Cg3 g3 0 5f
+Ck0 k0 0 5f
+Ck1 k1 0 5f
+Ck2 k2 0 5f
+Ck3 k3 0 5f
+Cpt0 pt0 0 5f
+Cpt1 pt1 0 5f
+Cpt2 pt2 0 5f
+Cpt3 pt3 0 5f
+Cpf0 pf0 0 5f
+Cpf1 pf1 0 5f
+Cpf2 pf2 0 5f
+Cpf3 pf3 0 5f
+.tran 1p 18000p
+.meas tran g0_0 FIND v(g0) AT=1900p
+.meas tran g1_0 FIND v(g1) AT=1900p
+.meas tran g2_0 FIND v(g2) AT=1900p
+.meas tran g3_0 FIND v(g3) AT=1900p
+.meas tran k0_0 FIND v(k0) AT=1900p
+.meas tran k1_0 FIND v(k1) AT=1900p
+.meas tran k2_0 FIND v(k2) AT=1900p
+.meas tran k3_0 FIND v(k3) AT=1900p
+.meas tran pt0_0 FIND v(pt0) AT=1900p
+.meas tran pt1_0 FIND v(pt1) AT=1900p
+.meas tran pt2_0 FIND v(pt2) AT=1900p
+.meas tran pt3_0 FIND v(pt3) AT=1900p
+.meas tran pf0_0 FIND v(pf0) AT=1900p
+.meas tran pf1_0 FIND v(pf1) AT=1900p
+.meas tran pf2_0 FIND v(pf2) AT=1900p
+.meas tran pf3_0 FIND v(pf3) AT=1900p
+.meas tran g0_1 FIND v(g0) AT=3900p
+.meas tran g1_1 FIND v(g1) AT=3900p
+.meas tran g2_1 FIND v(g2) AT=3900p
+.meas tran g3_1 FIND v(g3) AT=3900p
+.meas tran k0_1 FIND v(k0) AT=3900p
+.meas tran k1_1 FIND v(k1) AT=3900p
+.meas tran k2_1 FIND v(k2) AT=3900p
+.meas tran k3_1 FIND v(k3) AT=3900p
+.meas tran pt0_1 FIND v(pt0) AT=3900p
+.meas tran pt1_1 FIND v(pt1) AT=3900p
+.meas tran pt2_1 FIND v(pt2) AT=3900p
+.meas tran pt3_1 FIND v(pt3) AT=3900p
+.meas tran pf0_1 FIND v(pf0) AT=3900p
+.meas tran pf1_1 FIND v(pf1) AT=3900p
+.meas tran pf2_1 FIND v(pf2) AT=3900p
+.meas tran pf3_1 FIND v(pf3) AT=3900p
+.meas tran g0_2 FIND v(g0) AT=5900p
+.meas tran g1_2 FIND v(g1) AT=5900p
+.meas tran g2_2 FIND v(g2) AT=5900p

@@ -1,0 +1,64 @@
+******
+** ngspice-45.2 : Circuit level simulation program
+** Compiled with KLU Direct Linear Solver
+** The U. C. Berkeley CAD Group
+** Copyright 1985-1994, Regents of the University of California.
+** Copyright 2001-2025, The ngspice team.
+** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html
+** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html
+** Creation Date: Fri Sep 12 11:58:13 UTC 2025
+******
+
+Note: No compatibility mode selected!
+
+
+Circuit: viewer
+
+load tb_dff_setupwave.raw
+Loading raw data file ("tb_dff_setupwave.raw") ...
+done.
+Title:  dff setup waveforms
+Name: Transient Analysis
+Date: Wed Dec  2 11:33:03  2026
+
+Here are the vectors currently active:
+
+Title: dff setup waveforms
+Name: tran1 (Transient Analysis)
+Date: Wed Dec  2 11:33:03  2026
+
+    i(vclk)             : current, real, 8044 long
+    i(vd)               : current, real, 8044 long
+    i(vd2)              : current, real, 8044 long
+    i(vd3)              : current, real, 8044 long
+    i(vdd)              : current, real, 8044 long
+    time                : time, real, 8044 long [default scale]
+    v(clk)              : voltage, real, 8044 long
+    v(d)                : voltage, real, 8044 long
+    v(d2)               : voltage, real, 8044 long
+    v(d3)               : voltage, real, 8044 long
+    v(q)                : voltage, real, 8044 long
+    v(q2)               : voltage, real, 8044 long
+    v(q3)               : voltage, real, 8044 long
+    v(qb)               : voltage, real, 8044 long
+    v(qb2)              : voltage, real, 8044 long
+    v(qb3)              : voltage, real, 8044 long
+    v(vdd)              : voltage, real, 8044 long
+    v(x1.x)             : voltage, real, 8044 long
+    v(x1.xs1.ps1)       : voltage, real, 8044 long
+    v(x1.xs2.ns1)       : voltage, real, 8044 long
+    v(x1.xs3.ns1)       : voltage, real, 8044 long
+    v(x1.y)             : voltage, real, 8044 long
+    v(x2.x)             : voltage, real, 8044 long
+    v(x2.xs1.ps1)       : voltage, real, 8044 long
+    v(x2.xs2.ns1)       : voltage, real, 8044 long
+    v(x2.xs3.ns1)       : voltage, real, 8044 long
+    v(x2.y)             : voltage, real, 8044 long
+    v(x3.x)             : voltage, real, 8044 long
+    v(x3.xs1.ps1)       : voltage, real, 8044 long
+    v(x3.xs2.ns1)       : voltage, real, 8044 long
+    v(x3.xs3.ns1)       : voltage, real, 8044 long
+    v(x3.y)             : voltage, real, 8044 long
+ngspice 112 -> set curplottitle=SahilSindiri_2025102065_IT4_P1_Q4_DFF_setup_w<itle=SahilSindiri_2025102065_IT4_P1_Q4_DFF_setup_wa                         ve_pre
+ngspice 113 -> plot v(clk)+12 v(d)+10 v(q)+8 v(d2)+6 v(q2)+4 v(d3)+2 v(q3) xl<12 v(d)+10 v(q)+8 v(d2)+6 v(q2)+4 v(d3)+2 v(q3) xli                         mit 5.5n 7n
+ngspice 114 -> 

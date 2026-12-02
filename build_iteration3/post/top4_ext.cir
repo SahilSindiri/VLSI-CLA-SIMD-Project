@@ -1,0 +1,3082 @@
+.subckt top4 a0 a1 a2 a3 b0 b1 b2 b3 cin clk sq0 sq1 sq2 sq3 cq4 vdd gnd
+M1000 dao22_3/a_54_18# rab1 ad_pg_b1_fx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1001 dao22_3/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=138.024p ps=673.2u
+M1002 ad_pg_b1_fx ra1 dao22_3/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1003 dao22_3/a_14_18# rbb1 dao22_3/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 ad_pg_b1_fx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=231.466p ps=1126.44u
+M1005 dao22_3/a_24_18# rb1 dao22_3/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 nand2_6/a_14_18# fb0_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1007 vdd clk fb0_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1008 fb0_n2 fb0_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 fb0_n2 clk nand2_6/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1010 nand2_18/a_14_18# rbb1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1011 vdd fb1_n2 rb1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1012 rb1 rbb1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 rb1 fb1_n2 nand2_18/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1014 nand2_29/a_14_18# ra2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1015 vdd fa2_n3 rab2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1016 rab2 ra2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 rab2 fa2_n3 nand2_29/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1018 dao22_4/a_54_18# rab2 ad_pg_b2_tx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1019 dao22_4/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1020 ad_pg_b2_tx ra2 dao22_4/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1021 dao22_4/a_14_18# rb2 dao22_4/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 ad_pg_b2_tx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1023 dao22_4/a_24_18# rbb2 dao22_4/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1024 ad_pg_b0_gx ad_g0 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1025 nand2_7/a_14_18# fb0_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1026 vdd b0 fb0_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1027 fb0_n4 fb0_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 fb0_n4 b0 nand2_7/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1029 dao22_10/a_54_18# ad_c2t ad_sm_x2x Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1030 dao22_10/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1031 ad_sm_x2x ad_c2f dao22_10/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1032 dao22_10/a_14_18# ad_pf2 dao22_10/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1033 ad_sm_x2x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1034 dao22_10/a_24_18# ad_pt2 dao22_10/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1035 nand2_19/a_14_18# rb1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1036 vdd fb1_n3 rbb1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1037 rbb1 rb1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1038 rbb1 fb1_n3 nand2_19/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1039 dao22_5/a_54_18# rab2 ad_pg_b2_fx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1040 dao22_5/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1041 ad_pg_b2_fx ra2 dao22_5/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1042 dao22_5/a_14_18# rbb2 dao22_5/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1043 ad_pg_b2_fx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1044 dao22_5/a_24_18# rb2 dao22_5/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1045 nand2_8/a_14_18# rbb0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1046 vdd fb0_n2 rb0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1047 rb0 rbb0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1048 rb0 fb0_n2 nand2_8/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1049 ad_pg_b0_kx ad_k0 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1050 dao22_11/a_54_18# ad_c3t ad_sm_x3x Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1051 dao22_11/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1052 ad_sm_x3x ad_c3f dao22_11/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1053 dao22_11/a_14_18# ad_pf3 dao22_11/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1054 ad_sm_x3x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1055 dao22_11/a_24_18# ad_pt3 dao22_11/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1056 dao22_6/a_54_18# rab3 ad_pg_b3_tx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1057 dao22_6/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1058 ad_pg_b3_tx ra3 dao22_6/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1059 dao22_6/a_14_18# rb3 dao22_6/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1060 ad_pg_b3_tx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1061 dao22_6/a_24_18# rbb3 dao22_6/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1062 ad_pg_b0_tx ad_pt0 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1063 nand2_9/a_14_18# rb0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1064 vdd fb0_n3 rbb0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1065 rbb0 rb0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1066 rbb0 fb0_n3 nand2_9/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1067 dao22_7/a_54_18# rab3 ad_pg_b3_fx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1068 dao22_7/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1069 ad_pg_b3_fx ra3 dao22_7/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1070 dao22_7/a_14_18# rbb3 dao22_7/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1071 ad_pg_b3_fx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1072 dao22_7/a_24_18# rb3 dao22_7/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1073 ad_pg_b0_fx ad_pf0 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1074 nand3_10/a_14_18# fs1_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1075 fs1_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1076 vdd fs1_n4 fs1_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1077 fs1_n3 clk nand3_10/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1078 fs1_n3 fs1_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1079 nand3_10/a_24_18# fs1_n4 nand3_10/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1080 dao22_8/a_54_18# rc0 ad_sm_x0x Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1081 dao22_8/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1082 ad_sm_x0x rcb0 dao22_8/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1083 dao22_8/a_14_18# ad_pf0 dao22_8/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1084 ad_sm_x0x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1085 dao22_8/a_24_18# ad_pt0 dao22_8/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1086 ad_pg_b1_gx ad_g1 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1087 nand3_11/a_14_18# fs2_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1088 fs2_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1089 vdd fs2_n4 fs2_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1090 fs2_n3 clk nand3_11/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1091 fs2_n3 fs2_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1092 nand3_11/a_24_18# fs2_n4 nand3_11/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1093 dao22_9/a_54_18# ad_c1t ad_sm_x1x Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1094 dao22_9/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1095 ad_sm_x1x ad_c1f dao22_9/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1096 dao22_9/a_14_18# ad_pf1 dao22_9/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1097 ad_sm_x1x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1098 dao22_9/a_24_18# ad_pt1 dao22_9/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1099 ad_pg_b1_kx ad_k1 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1100 nand3_12/a_14_18# fs3_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1101 fs3_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1102 vdd fs3_n4 fs3_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1103 fs3_n3 clk nand3_12/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1104 fs3_n3 fs3_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1105 nand3_12/a_24_18# fs3_n4 nand3_12/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1106 ad_g0 ad_pg_b0_gx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1107 ad_g0 ad_pg_b0_gx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1108 ad_pg_b1_tx ad_pt1 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1109 dand2_0/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1110 ad_pg_b0_gx ra0 dand2_0/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1111 ad_pg_b0_gx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1112 dand2_0/a_24_18# rb0 dand2_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1113 nand3_13/a_14_18# fc_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1114 fc_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1115 vdd fc_n4 fc_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1116 fc_n3 clk nand3_13/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1117 fc_n3 fc_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1118 nand3_13/a_24_18# fc_n4 nand3_13/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1119 ad_k0 ad_pg_b0_kx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1120 ad_k0 ad_pg_b0_kx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1121 ad_pg_b1_fx ad_pf1 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1122 dand2_1/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1123 ad_pg_b0_kx rab0 dand2_1/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1124 ad_pg_b0_kx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1125 dand2_1/a_24_18# rbb0 dand2_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1126 ad_pf0 ad_pg_b0_fx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1127 ad_pf0 ad_pg_b0_fx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1128 dand2_2/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1129 ad_pg_b1_gx ra1 dand2_2/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1130 ad_pg_b1_gx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1131 dand2_2/a_24_18# rb1 dand2_2/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1132 ad_pg_b2_gx ad_g2 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1133 ad_g1 ad_pg_b1_gx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1134 ad_g1 ad_pg_b1_gx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1135 dand2_3/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1136 ad_pg_b1_kx rab1 dand2_3/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1137 ad_pg_b1_kx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1138 dand2_3/a_24_18# rbb1 dand2_3/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1139 ad_pg_b2_kx ad_k2 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1140 nand3_0/a_14_18# fa0_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1141 fa0_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1142 vdd fa0_n4 fa0_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1143 fa0_n3 clk nand3_0/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1144 fa0_n3 fa0_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1145 nand3_0/a_24_18# fa0_n4 nand3_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1146 ad_k1 ad_pg_b1_kx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1147 ad_k1 ad_pg_b1_kx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1148 s0 ad_sm_x0x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1149 s0 ad_sm_x0x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1150 ad_cl_t3x ad_c3t vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1151 dand2_4/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1152 ad_pg_b2_gx ra2 dand2_4/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1153 ad_pg_b2_gx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1154 dand2_4/a_24_18# rb2 dand2_4/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1155 dc4_0/a_14_18# ad_g2 dc4_0/a_44_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=4.6656p pd=17.28u as=1.5552p ps=5.76u
+M1156 dc4_0/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1157 dc4_0/a_124_18# ad_pt1 dc4_0/a_114_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=1.5552p ps=5.76u
+M1158 dc4_0/a_164_18# ad_pt1 dc4_0/a_154_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=1.5552p ps=5.76u
+M1159 ad_cl_t4x ad_pt3 dc4_0/a_74_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=8.1648p pd=20.52u as=1.5552p ps=5.76u
+M1160 dc4_0/a_44_18# ad_pt3 ad_cl_t4x Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1161 dc4_0/a_154_18# ad_pt0 dc4_0/a_144_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1162 dc4_0/a_114_18# ad_pt2 dc4_0/a_104_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1163 dc4_0/a_74_18# ad_pt2 dc4_0/a_64_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1164 ad_cl_t4x ad_pt3 dc4_0/a_174_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1165 dc4_0/a_144_18# rc0 dc4_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1166 dc4_0/a_104_18# ad_pt3 ad_cl_t4x Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1167 dc4_0/a_64_18# ad_g1 dc4_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1168 ad_cl_t4x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1169 ad_cl_t4x ad_g3 dc4_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1170 dc4_0/a_14_18# ad_g0 dc4_0/a_124_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1171 dc4_0/a_174_18# ad_pt2 dc4_0/a_164_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1172 ad_pf1 ad_pg_b1_fx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1173 ad_pf1 ad_pg_b1_fx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1174 nand3_1/a_14_18# fb0_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1175 fb0_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1176 vdd fb0_n4 fb0_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1177 fb0_n3 clk nand3_1/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1178 fb0_n3 fb0_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1179 nand3_1/a_24_18# fb0_n4 nand3_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1180 ad_cl_f3x ad_c3f vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1181 ad_pg_b2_tx ad_pt2 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1182 dand2_5/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1183 ad_pg_b2_kx rab2 dand2_5/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1184 ad_pg_b2_kx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1185 dand2_5/a_24_18# rbb2 dand2_5/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1186 s1 ad_sm_x1x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1187 s1 ad_sm_x1x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1188 nand2c_0/a_14_18# ad_pz_d6 gnd Gnd CMOSN w=3.6u l=0.18u
++  ad=2.592p pd=8.64u as=0p ps=0u
+M1189 vdd clk ad_pz_pb vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=2.0736p ps=7.2u
+M1190 ad_pz_pb ad_pz_d6 vdd vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1191 ad_pz_pb clk nand2c_0/a_14_18# Gnd CMOSN w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1192 ad_k3 ad_pg_b3_kx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1193 ad_k3 ad_pg_b3_kx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1194 nand3_2/a_14_18# fa1_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1195 fa1_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1196 vdd fa1_n4 fa1_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1197 fa1_n3 clk nand3_2/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1198 fa1_n3 fa1_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1199 nand3_2/a_24_18# fa1_n4 nand3_2/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1200 dc4_1/a_14_18# ad_k2 dc4_1/a_44_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=4.6656p pd=17.28u as=1.5552p ps=5.76u
+M1201 dc4_1/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1202 dc4_1/a_124_18# ad_pt1 dc4_1/a_114_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=1.5552p ps=5.76u
+M1203 dc4_1/a_164_18# ad_pt1 dc4_1/a_154_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=1.5552p ps=5.76u
+M1204 ad_cl_f4x ad_pt3 dc4_1/a_74_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=8.1648p pd=20.52u as=1.5552p ps=5.76u
+M1205 dc4_1/a_44_18# ad_pt3 ad_cl_f4x Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1206 dc4_1/a_154_18# ad_pt0 dc4_1/a_144_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1207 dc4_1/a_114_18# ad_pt2 dc4_1/a_104_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1208 dc4_1/a_74_18# ad_pt2 dc4_1/a_64_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1209 ad_cl_f4x ad_pt3 dc4_1/a_174_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1210 dc4_1/a_144_18# rcb0 dc4_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1211 dc4_1/a_104_18# ad_pt3 ad_cl_f4x Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1212 dc4_1/a_64_18# ad_k1 dc4_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1213 ad_cl_f4x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1214 ad_cl_f4x ad_k3 dc4_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1215 dc4_1/a_14_18# ad_k0 dc4_1/a_124_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1216 dc4_1/a_174_18# ad_pt2 dc4_1/a_164_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1217 ad_g2 ad_pg_b2_gx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1218 ad_g2 ad_pg_b2_gx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1219 s2 ad_sm_x2x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1220 s2 ad_sm_x2x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1221 ad_cl_t4x c4 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1222 ad_pf3 ad_pg_b3_fx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1223 ad_pf3 ad_pg_b3_fx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1224 ad_pg_b2_fx ad_pf2 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1225 dand2_6/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1226 ad_pg_b3_gx ra3 dand2_6/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1227 ad_pg_b3_gx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1228 dand2_6/a_24_18# rb3 dand2_6/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1229 nand3_3/a_14_18# fb1_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1230 fb1_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1231 vdd fb1_n4 fb1_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1232 fb1_n3 clk nand3_3/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1233 fb1_n3 fb1_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1234 nand3_3/a_24_18# fb1_n4 nand3_3/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1235 ad_k2 ad_pg_b2_kx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1236 ad_k2 ad_pg_b2_kx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1237 ad_cl_f4x c4f vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1238 ad_pg_b3_gx ad_g3 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1239 dand2_7/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1240 ad_pg_b3_kx rab3 dand2_7/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1241 ad_pg_b3_kx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1242 dand2_7/a_24_18# rbb3 dand2_7/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1243 s3 ad_sm_x3x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1244 s3 ad_sm_x3x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1245 ad_c1t ad_cl_t1x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1246 ad_c1t ad_cl_t1x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1247 dc2_0/a_14_18# ad_g0 dc2_0/a_44_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=2.0736p pd=8.64u as=1.0368p ps=4.32u
+M1248 dc2_0/a_14_18# ad_ck gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1249 ad_cl_t2x ad_pt1 dc2_0/a_74_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=3.1104p pd=10.08u as=1.0368p ps=4.32u
+M1250 dc2_0/a_44_18# ad_pt1 ad_cl_t2x Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1251 dc2_0/a_74_18# ad_pt0 dc2_0/a_64_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1252 dc2_0/a_64_18# rc0 dc2_0/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1253 ad_cl_t2x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1254 ad_cl_t2x ad_g1 dc2_0/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1255 ad_pf2 ad_pg_b2_fx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1256 ad_pf2 ad_pg_b2_fx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1257 nand3_4/a_14_18# fci_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1258 fci_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1259 vdd fci_n4 fci_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1260 fci_n3 clk nand3_4/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1261 fci_n3 fci_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1262 nand3_4/a_24_18# fci_n4 nand3_4/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1263 ad_sm_x0x s0 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1264 ad_c1f ad_cl_f1x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1265 ad_c1f ad_cl_f1x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1266 ad_pg_b3_kx ad_k3 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1267 nand3_5/a_14_18# fa2_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1268 fa2_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1269 vdd fa2_n4 fa2_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1270 fa2_n3 clk nand3_5/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1271 fa2_n3 fa2_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1272 nand3_5/a_24_18# fa2_n4 nand3_5/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1273 ad_sm_x1x s1 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1274 dc2_1/a_14_18# ad_k0 dc2_1/a_44_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=2.0736p pd=8.64u as=1.0368p ps=4.32u
+M1275 dc2_1/a_14_18# ad_ck gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1276 ad_cl_f2x ad_pt1 dc2_1/a_74_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=3.1104p pd=10.08u as=1.0368p ps=4.32u
+M1277 dc2_1/a_44_18# ad_pt1 ad_cl_f2x Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1278 dc2_1/a_74_18# ad_pt0 dc2_1/a_64_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1279 dc2_1/a_64_18# rcb0 dc2_1/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1280 ad_cl_f2x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1281 ad_cl_f2x ad_k1 dc2_1/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1282 ad_pg_b3_tx ad_pt3 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1283 ad_g3 ad_pg_b3_gx gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1284 ad_g3 ad_pg_b3_gx vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1285 ad_c2t ad_cl_t2x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1286 ad_c2t ad_cl_t2x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1287 ad_pt0 ad_pg_b0_tx vdd vdd CMOSP w=2.88u l=0.18u
++  ad=5.7024p pd=15.48u as=0p ps=0u
+M1288 vdd ad_pg_b0_tx ad_pt0 vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1289 ad_pt0 ad_pg_b0_tx gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=3.564p pd=11.16u as=0p ps=0u
+M1290 gnd ad_pg_b0_tx ad_pt0 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1291 nand3_6/a_14_18# fb2_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1292 fb2_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1293 vdd fb2_n4 fb2_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1294 fb2_n3 clk nand3_6/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1295 fb2_n3 fb2_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1296 nand3_6/a_24_18# fb2_n4 nand3_6/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1297 ad_sm_x2x s2 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1298 ad_c2f ad_cl_f2x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1299 ad_c2f ad_cl_f2x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1300 ad_pg_b3_fx ad_pf3 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1301 ad_pt1 ad_pg_b1_tx vdd vdd CMOSP w=2.88u l=0.18u
++  ad=5.7024p pd=15.48u as=0p ps=0u
+M1302 vdd ad_pg_b1_tx ad_pt1 vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1303 ad_pt1 ad_pg_b1_tx gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=3.564p pd=11.16u as=0p ps=0u
+M1304 gnd ad_pg_b1_tx ad_pt1 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1305 nand3_7/a_14_18# fa3_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1306 fa3_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1307 vdd fa3_n4 fa3_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1308 fa3_n3 clk nand3_7/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1309 fa3_n3 fa3_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1310 nand3_7/a_24_18# fa3_n4 nand3_7/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1311 ad_sm_x3x s3 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1312 ad_cl_t1x ad_c1t vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1313 ad_c3t ad_cl_t3x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1314 ad_c3t ad_cl_t3x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1315 ad_pt2 ad_pg_b2_tx vdd vdd CMOSP w=2.88u l=0.18u
++  ad=5.7024p pd=15.48u as=0p ps=0u
+M1316 vdd ad_pg_b2_tx ad_pt2 vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1317 ad_pt2 ad_pg_b2_tx gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=3.564p pd=11.16u as=0p ps=0u
+M1318 gnd ad_pg_b2_tx ad_pt2 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1319 nand3_8/a_14_18# fb3_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1320 fb3_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1321 vdd fb3_n4 fb3_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1322 fb3_n3 clk nand3_8/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1323 fb3_n3 fb3_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1324 nand3_8/a_24_18# fb3_n4 nand3_8/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1325 ad_c3f ad_cl_f3x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1326 ad_c3f ad_cl_f3x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1327 ad_cl_f1x ad_c1f vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1328 nand3_9/a_14_18# fs0_n2 gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1329 fs0_n3 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=0p ps=0u
+M1330 vdd fs0_n4 fs0_n3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1331 fs0_n3 clk nand3_9/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1332 fs0_n3 fs0_n2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1333 nand3_9/a_24_18# fs0_n4 nand3_9/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1334 ad_pt3 ad_pg_b3_tx vdd vdd CMOSP w=2.88u l=0.18u
++  ad=5.7024p pd=15.48u as=0p ps=0u
+M1335 vdd ad_pg_b3_tx ad_pt3 vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1336 ad_pt3 ad_pg_b3_tx gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=3.564p pd=11.16u as=0p ps=0u
+M1337 gnd ad_pg_b3_tx ad_pt3 Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1338 c4 ad_cl_t4x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1339 c4 ad_cl_t4x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1340 ad_cl_t2x ad_c2t vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1341 ad_cl_f2x ad_c2f vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1342 c4f ad_cl_f4x gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1343 c4f ad_cl_f4x vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1344 ad_pz_d0 clk gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1345 ad_pz_d0 clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1346 ad_pz_d1 ad_pz_d0 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1347 ad_pz_d1 ad_pz_d0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1348 nand2_60/a_14_18# fs3_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1349 vdd fs3_n2 fs3_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1350 fs3_n1 fs3_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1351 fs3_n1 fs3_n2 nand2_60/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1352 ad_pz_d2 ad_pz_d1 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1353 ad_pz_d2 ad_pz_d1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1354 nand2_61/a_14_18# fs3_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1355 vdd clk fs3_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1356 fs3_n2 fs3_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1357 fs3_n2 clk nand2_61/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1358 nand2_50/a_14_18# fs1_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1359 vdd fs1_n2 fs1_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1360 fs1_n1 fs1_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1361 fs1_n1 fs1_n2 nand2_50/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1362 ad_pz_d3 ad_pz_d2 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1363 ad_pz_d3 ad_pz_d2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1364 nand2_62/a_14_18# fs3_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1365 vdd s3 fs3_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1366 fs3_n4 fs3_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1367 fs3_n4 s3 nand2_62/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1368 nand2_51/a_14_18# fs1_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1369 vdd clk fs1_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1370 fs1_n2 fs1_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1371 fs1_n2 clk nand2_51/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1372 nand2_40/a_14_18# fb3_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1373 vdd fb3_n2 fb3_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1374 fb3_n1 fb3_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1375 fb3_n1 fb3_n2 nand2_40/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1376 ad_pz_d4 ad_pz_d3 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1377 ad_pz_d4 ad_pz_d3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1378 ad_pz_pbb ad_pz_pb vdd vdd CMOSP w=2.88u l=0.18u
++  ad=11.4048p pd=30.96u as=0p ps=0u
+M1379 vdd ad_pz_pb ad_pz_pbb vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1380 ad_pz_pbb ad_pz_pb gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=7.128p pd=22.32u as=0p ps=0u
+M1381 gnd ad_pz_pb ad_pz_pbb Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1382 nand2_63/a_14_18# sqb3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1383 vdd fs3_n2 sq3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1384 sq3 sqb3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1385 sq3 fs3_n2 nand2_63/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1386 nand2_52/a_14_18# fs1_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1387 vdd s1 fs1_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1388 fs1_n4 fs1_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1389 fs1_n4 s1 nand2_52/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1390 nand2_30/a_14_18# fb2_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1391 vdd fb2_n2 fb2_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1392 fb2_n1 fb2_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1393 fb2_n1 fb2_n2 nand2_30/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1394 nand2_41/a_14_18# fb3_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1395 vdd clk fb3_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1396 fb3_n2 fb3_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1397 fb3_n2 clk nand2_41/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1398 ad_pz_d5 ad_pz_d4 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1399 ad_pz_d5 ad_pz_d4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1400 nand2_64/a_14_18# sq3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1401 vdd fs3_n3 sqb3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1402 sqb3 sq3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1403 sqb3 fs3_n3 nand2_64/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1404 nand2_53/a_14_18# sqb1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1405 vdd fs1_n2 sq1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1406 sq1 sqb1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1407 sq1 fs1_n2 nand2_53/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1408 nand2_20/a_14_18# fci_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1409 vdd fci_n2 fci_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1410 fci_n1 fci_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1411 fci_n1 fci_n2 nand2_20/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1412 nand2_31/a_14_18# fb2_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1413 vdd clk fb2_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1414 fb2_n2 fb2_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1415 fb2_n2 clk nand2_31/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1416 nand2_42/a_14_18# fb3_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1417 vdd b3 fb3_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1418 fb3_n4 fb3_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1419 fb3_n4 b3 nand2_42/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1420 ad_pz_pbb ad_pz_pb vdd vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1421 vdd ad_pz_pb ad_pz_pbb vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1422 ad_pz_pbb ad_pz_pb gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1423 gnd ad_pz_pb ad_pz_pbb Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1424 ad_pz_d6 ad_pz_d5 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1425 ad_pz_d6 ad_pz_d5 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1426 ad_ck ad_pz_pbb vdd vdd CMOSP w=2.88u l=0.18u
++  ad=17.1072p pd=46.44u as=0p ps=0u
+M1427 vdd ad_pz_pbb ad_ck vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1428 ad_ck ad_pz_pbb gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=10.692p pd=33.48u as=0p ps=0u
+M1429 gnd ad_pz_pbb ad_ck Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1430 nand2_54/a_14_18# sq1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1431 vdd fs1_n3 sqb1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1432 sqb1 sq1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1433 sqb1 fs1_n3 nand2_54/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1434 nand2_65/a_14_18# fc_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1435 vdd fc_n2 fc_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1436 fc_n1 fc_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1437 fc_n1 fc_n2 nand2_65/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1438 nand2_10/a_14_18# fa1_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1439 vdd fa1_n2 fa1_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1440 fa1_n1 fa1_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1441 fa1_n1 fa1_n2 nand2_10/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1442 nand2_21/a_14_18# fci_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1443 vdd clk fci_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1444 fci_n2 fci_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1445 fci_n2 clk nand2_21/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1446 nand2_32/a_14_18# fb2_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1447 vdd b2 fb2_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1448 fb2_n4 fb2_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1449 fb2_n4 b2 nand2_32/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1450 nand2_43/a_14_18# rbb3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1451 vdd fb3_n2 rb3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1452 rb3 rbb3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1453 rb3 fb3_n2 nand2_43/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1454 nand2_66/a_14_18# fc_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1455 vdd clk fc_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1456 fc_n2 fc_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1457 fc_n2 clk nand2_66/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1458 nand2_55/a_14_18# fs2_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1459 vdd fs2_n2 fs2_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1460 fs2_n1 fs2_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1461 fs2_n1 fs2_n2 nand2_55/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1462 nand2_11/a_14_18# fa1_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1463 vdd clk fa1_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1464 fa1_n2 fa1_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1465 fa1_n2 clk nand2_11/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1466 nand2_22/a_14_18# fci_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1467 vdd cin fci_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1468 fci_n4 fci_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1469 fci_n4 cin nand2_22/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1470 nand2_33/a_14_18# rbb2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1471 vdd fb2_n2 rb2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1472 rb2 rbb2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1473 rb2 fb2_n2 nand2_33/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1474 nand2_44/a_14_18# rb3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1475 vdd fb3_n3 rbb3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1476 rbb3 rb3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1477 rbb3 fb3_n3 nand2_44/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1478 ad_ck ad_pz_pbb vdd vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1479 vdd ad_pz_pbb ad_ck vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1480 ad_ck ad_pz_pbb gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1481 gnd ad_pz_pbb ad_ck Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1482 lo0 s0 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1483 lo0 s0 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1484 nand2_0/a_14_18# fa0_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1485 vdd fa0_n2 fa0_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1486 fa0_n1 fa0_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1487 fa0_n1 fa0_n2 nand2_0/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1488 ad_ck ad_pz_pbb vdd vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1489 vdd ad_pz_pbb ad_ck vdd CMOSP w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1490 ad_ck ad_pz_pbb gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1491 gnd ad_pz_pbb ad_ck Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1492 nand2_67/a_14_18# fc_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1493 vdd c4 fc_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1494 fc_n4 fc_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1495 fc_n4 c4 nand2_67/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1496 nand2_56/a_14_18# fs2_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1497 vdd clk fs2_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1498 fs2_n2 fs2_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1499 fs2_n2 clk nand2_56/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1500 nand2_45/a_14_18# fs0_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1501 vdd fs0_n2 fs0_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1502 fs0_n1 fs0_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1503 fs0_n1 fs0_n2 nand2_45/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1504 nand2_12/a_14_18# fa1_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1505 vdd a1 fa1_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1506 fa1_n4 fa1_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1507 fa1_n4 a1 nand2_12/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1508 nand2_23/a_14_18# rcb0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1509 vdd fci_n2 rc0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1510 rc0 rcb0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1511 rc0 fci_n2 nand2_23/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1512 nand2_34/a_14_18# rb2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1513 vdd fb2_n3 rbb2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1514 rbb2 rb2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1515 rbb2 fb2_n3 nand2_34/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1516 lo1 s1 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1517 lo1 s1 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1518 nand2_68/a_14_18# cqb4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1519 vdd fc_n2 cq4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1520 cq4 cqb4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1521 cq4 fc_n2 nand2_68/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1522 nand2_57/a_14_18# fs2_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1523 vdd s2 fs2_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1524 fs2_n4 fs2_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1525 fs2_n4 s2 nand2_57/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1526 nand2_46/a_14_18# fs0_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1527 vdd clk fs0_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1528 fs0_n2 fs0_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1529 fs0_n2 clk nand2_46/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1530 dc3_0/a_14_18# ad_g1 dc3_0/a_44_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=3.564p pd=14.76u as=1.296p ps=5.04u
+M1531 dc3_0/a_14_18# ad_ck gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1532 dc3_0/a_124_18# ad_pt0 dc3_0/a_114_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1533 ad_cl_t3x ad_pt2 dc3_0/a_74_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=5.832p pd=13.68u as=1.296p ps=5.04u
+M1534 dc3_0/a_44_18# ad_pt2 ad_cl_t3x Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1535 dc3_0/a_114_18# ad_pt1 dc3_0/a_104_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.296p ps=5.04u
+M1536 dc3_0/a_74_18# ad_pt1 dc3_0/a_64_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.296p ps=5.04u
+M1537 dc3_0/a_104_18# ad_pt2 ad_cl_t3x Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1538 dc3_0/a_64_18# ad_g0 dc3_0/a_14_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1539 ad_cl_t3x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1540 ad_cl_t3x ad_g2 dc3_0/a_14_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1541 dc3_0/a_14_18# rc0 dc3_0/a_124_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1542 nand2_1/a_14_18# fa0_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1543 vdd clk fa0_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1544 fa0_n2 fa0_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1545 fa0_n2 clk nand2_1/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1546 nand2_13/a_14_18# rab1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1547 vdd fa1_n2 ra1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1548 ra1 rab1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1549 ra1 fa1_n2 nand2_13/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1550 nand2_24/a_14_18# rc0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1551 vdd fci_n3 rcb0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1552 rcb0 rc0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1553 rcb0 fci_n3 nand2_24/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1554 nand2_35/a_14_18# fa3_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1555 vdd fa3_n2 fa3_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1556 fa3_n1 fa3_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1557 fa3_n1 fa3_n2 nand2_35/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1558 lo2 s2 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1559 lo2 s2 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1560 dc3_1/a_14_18# ad_k1 dc3_1/a_44_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=3.564p pd=14.76u as=1.296p ps=5.04u
+M1561 dc3_1/a_14_18# ad_ck gnd Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1562 dc3_1/a_124_18# ad_pt0 dc3_1/a_114_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=1.296p pd=5.04u as=1.296p ps=5.04u
+M1563 ad_cl_f3x ad_pt2 dc3_1/a_74_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=5.832p pd=13.68u as=1.296p ps=5.04u
+M1564 dc3_1/a_44_18# ad_pt2 ad_cl_f3x Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1565 dc3_1/a_114_18# ad_pt1 dc3_1/a_104_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.296p ps=5.04u
+M1566 dc3_1/a_74_18# ad_pt1 dc3_1/a_64_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=1.296p ps=5.04u
+M1567 dc3_1/a_104_18# ad_pt2 ad_cl_f3x Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1568 dc3_1/a_64_18# ad_k0 dc3_1/a_14_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1569 ad_cl_f3x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1570 ad_cl_f3x ad_k2 dc3_1/a_14_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1571 dc3_1/a_14_18# rcb0 dc3_1/a_124_18# Gnd CMOSN w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1572 nand2_2/a_14_18# fa0_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1573 vdd a0 fa0_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1574 fa0_n4 fa0_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1575 fa0_n4 a0 nand2_2/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1576 nand2_69/a_14_18# cq4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1577 vdd fc_n3 cqb4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1578 cqb4 cq4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1579 cqb4 fc_n3 nand2_69/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1580 nand2_58/a_14_18# sqb2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1581 vdd fs2_n2 sq2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1582 sq2 sqb2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1583 sq2 fs2_n2 nand2_58/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1584 nand2_47/a_14_18# fs0_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1585 vdd s0 fs0_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1586 fs0_n4 fs0_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1587 fs0_n4 s0 nand2_47/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1588 nand2_14/a_14_18# ra1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1589 vdd fa1_n3 rab1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1590 rab1 ra1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1591 rab1 fa1_n3 nand2_14/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1592 nand2_25/a_14_18# fa2_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1593 vdd fa2_n2 fa2_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1594 fa2_n1 fa2_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1595 fa2_n1 fa2_n2 nand2_25/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1596 nand2_36/a_14_18# fa3_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1597 vdd clk fa3_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1598 fa3_n2 fa3_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1599 fa3_n2 clk nand2_36/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1600 dao22_0/a_54_18# rab0 ad_pg_b0_tx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1601 dao22_0/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1602 ad_pg_b0_tx ra0 dao22_0/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1603 dao22_0/a_14_18# rb0 dao22_0/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1604 ad_pg_b0_tx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1605 dao22_0/a_24_18# rbb0 dao22_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1606 lo3 s3 gnd Gnd CMOSN w=0.9u l=0.18u
++  ad=0.486p pd=2.88u as=0p ps=0u
+M1607 lo3 s3 vdd vdd CMOSP w=1.8u l=0.18u
++  ad=0.972p pd=4.68u as=0p ps=0u
+M1608 nand2_3/a_14_18# rab0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1609 vdd fa0_n2 ra0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1610 ra0 rab0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1611 ra0 fa0_n2 nand2_3/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1612 nand2_59/a_14_18# sq2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1613 vdd fs2_n3 sqb2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1614 sqb2 sq2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1615 sqb2 fs2_n3 nand2_59/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1616 nand2_48/a_14_18# sqb0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1617 vdd fs0_n2 sq0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1618 sq0 sqb0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1619 sq0 fs0_n2 nand2_48/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1620 nand2_15/a_14_18# fb1_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1621 vdd fb1_n2 fb1_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1622 fb1_n1 fb1_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1623 fb1_n1 fb1_n2 nand2_15/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1624 nand2_26/a_14_18# fa2_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1625 vdd clk fa2_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1626 fa2_n2 fa2_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1627 fa2_n2 clk nand2_26/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1628 nand2_37/a_14_18# fa3_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1629 vdd a3 fa3_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1630 fa3_n4 fa3_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1631 fa3_n4 a3 nand2_37/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1632 dao22_1/a_54_18# rab0 ad_pg_b0_fx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1633 dao22_1/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1634 ad_pg_b0_fx ra0 dao22_1/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1635 dao22_1/a_14_18# rbb0 dao22_1/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1636 ad_pg_b0_fx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1637 dao22_1/a_24_18# rb0 dao22_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1638 nand2_4/a_14_18# ra0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1639 vdd fa0_n3 rab0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1640 rab0 ra0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1641 rab0 fa0_n3 nand2_4/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1642 nand2_49/a_14_18# sq0 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1643 vdd fs0_n3 sqb0 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1644 sqb0 sq0 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1645 sqb0 fs0_n3 nand2_49/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1646 dc1_0/a_14_18# rc0 dc1_0/a_44_18# Gnd CMOSN w=1.08u l=0.18u
++  ad=1.3608p pd=6.84u as=0.7776p ps=3.6u
+M1647 dc1_0/a_14_18# ad_ck gnd Gnd CMOSN w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1648 dc1_0/a_44_18# ad_pt0 ad_cl_t1x Gnd CMOSN w=1.08u l=0.18u
++  ad=0p pd=0u as=1.7496p ps=5.4u
+M1649 ad_cl_t1x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1650 ad_cl_t1x ad_g0 dc1_0/a_14_18# Gnd CMOSN w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1651 nand2_16/a_14_18# fb1_n1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1652 vdd clk fb1_n2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1653 fb1_n2 fb1_n1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1654 fb1_n2 clk nand2_16/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1655 nand2_27/a_14_18# fa2_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1656 vdd a2 fa2_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1657 fa2_n4 fa2_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1658 fa2_n4 a2 nand2_27/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1659 nand2_38/a_14_18# rab3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1660 vdd fa3_n2 ra3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1661 ra3 rab3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1662 ra3 fa3_n2 nand2_38/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1663 dao22_2/a_54_18# rab1 ad_pg_b1_tx Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1664 dao22_2/a_14_18# ad_ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1665 ad_pg_b1_tx ra1 dao22_2/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1666 dao22_2/a_14_18# rb1 dao22_2/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1667 ad_pg_b1_tx ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1668 dao22_2/a_24_18# rbb1 dao22_2/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1669 nand2_5/a_14_18# fb0_n4 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1670 vdd fb0_n2 fb0_n1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1671 fb0_n1 fb0_n4 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1672 fb0_n1 fb0_n2 nand2_5/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1673 dc1_1/a_14_18# rcb0 dc1_1/a_44_18# Gnd CMOSN w=1.08u l=0.18u
++  ad=1.3608p pd=6.84u as=0.7776p ps=3.6u
+M1674 dc1_1/a_14_18# ad_ck gnd Gnd CMOSN w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1675 dc1_1/a_44_18# ad_pt0 ad_cl_f1x Gnd CMOSN w=1.08u l=0.18u
++  ad=0p pd=0u as=1.7496p ps=5.4u
+M1676 ad_cl_f1x ad_ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1677 ad_cl_f1x ad_k0 dc1_1/a_14_18# Gnd CMOSN w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1678 nand2_17/a_14_18# fb1_n3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1679 vdd b1 fb1_n4 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1680 fb1_n4 fb1_n3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1681 fb1_n4 b1 nand2_17/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1682 nand2_28/a_14_18# rab2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1683 vdd fa2_n2 ra2 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1684 ra2 rab2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1685 ra2 fa2_n2 nand2_28/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1686 nand2_39/a_14_18# ra3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1687 vdd fa3_n3 rab3 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1688 rab3 ra3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1689 rab3 fa3_n3 nand2_39/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+C0 ad_pt2 dc4_1/a_154_18# 0.00fF
+C1 rb1 ra2 0.06fF
+C2 fs3_n2 vdd 1.18fF
+C3 dao22_8/a_14_18# rc0 0.10fF
+C4 ad_c3t ad_pf3 0.18fF
+C5 dc4_1/a_14_18# gnd 0.43fF
+C6 ad_pz_pb gnd 0.10fF
+C7 dand2_2/a_24_18# ra2 0.01fF
+C8 fb1_n4 b1 0.32fF
+C9 ad_pt2 dc3_0/a_104_18# 0.01fF
+C10 rb3 gnd 0.24fF
+C11 ad_pg_b2_gx rab2 0.02fF
+C12 rb0 nand3_6/a_14_18# 0.00fF
+C13 dc4_0/a_44_18# ad_pt2 0.01fF
+C14 ad_c3f vdd 1.15fF
+C15 ad_k1 rb2 0.05fF
+C16 ad_g1 ad_pg_b1_gx 0.40fF
+C17 fa0_n4 gnd 0.10fF
+C18 fa0_n2 fa0_n1 0.53fF
+C19 ad_k1 ad_ck 0.75fF
+C20 fa0_n2 nand2_3/a_14_18# 0.01fF
+C21 fa1_n3 vdd 1.12fF
+C22 fa3_n2 ra3 0.32fF
+C23 ad_k3 ad_pf3 0.05fF
+C24 ad_g0 ad_pt1 0.53fF
+C25 dc4_0/a_154_18# ad_pt2 0.01fF
+C26 gnd rcb0 0.22fF
+C27 dao22_3/a_14_18# rb1 0.35fF
+C28 s0 ad_c2f 0.09fF
+C29 fs0_n2 nand2_48/a_14_18# 0.01fF
+C30 fs2_n1 vdd 0.36fF
+C31 fa2_n4 vdd 1.32fF
+C32 fb2_n3 clk 0.38fF
+C33 rab0 ra0 0.45fF
+C34 ad_pg_b0_kx rab0 0.24fF
+C35 ad_g0 ad_c3t 0.00fF
+C36 ad_k2 ad_cl_f4x 0.12fF
+C37 dc4_0/a_14_18# gnd 0.43fF
+C38 fc_n3 cq4 0.24fF
+C39 lo1 vdd 0.18fF
+C40 fc_n2 clk 0.67fF
+C41 fb1_n4 fb1_n2 0.34fF
+C42 ad_k0 ad_k1 0.39fF
+C43 fs1_n2 sqb1 0.22fF
+C44 dc3_0/a_14_18# ad_cl_t3x 0.14fF
+C45 fs2_n4 clk 0.21fF
+C46 fc_n3 c4 0.22fF
+C47 ad_pf2 vdd 0.63fF
+C48 fci_n4 fci_n1 0.06fF
+C49 rbb2 fa3_n4 0.05fF
+C50 ad_c3f ad_pt2 0.00fF
+C51 gnd rab3 0.98fF
+C52 ad_pg_b3_kx vdd 0.39fF
+C53 rb1 ad_pg_b1_tx 0.09fF
+C54 ad_pt1 ra1 0.03fF
+C55 fs2_n3 s2 0.13fF
+C56 ad_pt0 ad_pt1 1.57fF
+C57 fs3_n3 clk 0.54fF
+C58 fb3_n4 rbb2 0.05fF
+C59 fs3_n4 gnd 0.16fF
+C60 gnd dc1_1/a_14_18# 0.28fF
+C61 ad_g0 ad_cl_f2x 0.11fF
+C62 ad_k2 ad_cl_t4x 0.06fF
+C63 fa1_n3 fa1_n2 0.08fF
+C64 ad_c1f gnd 0.21fF
+C65 rcb0 dc3_1/a_124_18# 0.00fF
+C66 rab1 vdd 2.12fF
+C67 ad_pz_pbb gnd 0.27fF
+C68 ad_g0 ad_c1t 0.06fF
+C69 ad_pt0 ad_c3t 0.25fF
+C70 fa3_n4 a3 0.32fF
+C71 ad_cl_t4x c4 1.23fF
+C72 fa2_n3 vdd 1.07fF
+C73 ad_pg_b2_tx rab2 0.08fF
+C74 ad_g1 ad_k1 0.07fF
+C75 fb2_n1 ra0 0.05fF
+C76 fb0_n1 vdd 0.36fF
+C77 rb3 rbb2 0.05fF
+C78 ad_k2 ad_cl_f3x 0.33fF
+C79 ad_pt3 vdd 3.97fF
+C80 ad_ck rbb3 0.29fF
+C81 ad_g3 ad_pt3 0.01fF
+C82 fc_n2 cq4 0.32fF
+C83 fs2_n2 gnd 0.10fF
+C84 ad_pt2 ad_pf2 0.06fF
+C85 dao22_11/a_54_18# ad_pf3 0.01fF
+C86 ad_pg_b2_kx vdd 0.39fF
+C87 ra2 vdd 1.24fF
+C88 fb0_n3 vdd 1.12fF
+C89 ad_pt0 ad_k3 0.06fF
+C90 rb0 fb0_n2 0.32fF
+C91 rbb2 rcb0 0.06fF
+C92 ad_sm_x1x ad_pf1 0.07fF
+C93 ad_g3 ra2 0.06fF
+C94 ad_pg_b2_kx ad_g3 0.22fF
+C95 ad_pz_d1 clk 0.17fF
+C96 c4 fc_n2 0.06fF
+C97 dao22_10/a_54_18# ad_pt1 0.00fF
+C98 clk fb0_n4 0.43fF
+C99 ad_pg_b0_gx rab0 0.07fF
+C100 ad_g0 rcb0 0.11fF
+C101 fs0_n2 fs0_n1 0.53fF
+C102 ad_pt0 ad_cl_f2x 0.16fF
+C103 gnd s1 0.48fF
+C104 dc3_1/a_14_18# ad_cl_f3x 0.14fF
+C105 cin vdd 0.06fF
+C106 dao22_5/a_14_18# rb2 0.35fF
+C107 fa3_n3 clk 0.38fF
+C108 ad_pt0 ad_c1t 0.05fF
+C109 fs3_n2 fs3_n1 0.41fF
+C110 rab1 b1 0.00fF
+C111 clk rab2 0.02fF
+C112 ad_k0 dc4_1/a_114_18# 0.00fF
+C113 fs0_n4 vdd 1.38fF
+C114 ad_g0 dc3_0/a_74_18# 0.01fF
+C115 fci_n2 clk 0.43fF
+C116 ad_g0 dc4_0/a_14_18# 0.10fF
+C117 ad_pz_d3 ad_pz_d4 0.18fF
+C118 ad_pf0 ad_c1t 0.05fF
+C119 ad_ck ad_pg_b3_gx 0.03fF
+C120 fa1_n2 rab1 0.22fF
+C121 rb0 dao22_0/a_14_18# 0.20fF
+C122 ad_pf2 rc0 0.12fF
+C123 ad_pt0 dc4_1/a_14_18# 0.08fF
+C124 ad_g2 ad_pf2 0.06fF
+C125 ad_pt2 ad_pt3 1.85fF
+C126 rbb2 rab3 0.21fF
+C127 ad_sm_x3x s1 0.44fF
+C128 ad_pt2 ra2 0.08fF
+C129 dand2_2/a_14_18# rab3 0.00fF
+C130 rc0 rab1 0.06fF
+C131 rcb0 ra1 0.06fF
+C132 dand2_4/a_24_18# rab3 0.00fF
+C133 ad_pt0 rcb0 1.16fF
+C134 rab1 fb1_n2 0.06fF
+C135 gnd fb0_n2 0.10fF
+C136 fs3_n2 s3 0.01fF
+C137 ad_c2f gnd 0.25fF
+C138 ad_g0 ad_c1f 0.02fF
+C139 ad_pf3 s1 0.00fF
+C140 fs1_n2 s1 0.00fF
+C141 ad_pg_b1_tx vdd 0.52fF
+C142 ad_pf0 rcb0 0.46fF
+C143 ad_pt3 rc0 0.13fF
+C144 dao22_10/a_14_18# ad_pt2 0.21fF
+C145 sqb2 sq2 0.09fF
+C146 ad_sm_x2x ad_c2t 0.07fF
+C147 rab0 rab2 0.05fF
+C148 dand2_1/a_14_18# ra2 0.01fF
+C149 ad_g2 ad_pt3 0.17fF
+C150 fs2_n3 fs2_n4 0.27fF
+C151 ad_pf1 ad_c3f 0.33fF
+C152 fs2_n3 sq2 0.24fF
+C153 s2 vdd 2.40fF
+C154 rc0 ra2 0.05fF
+C155 fs0_n3 vdd 1.22fF
+C156 fa2_n4 fa2_n2 0.34fF
+C157 ad_k2 rab2 0.05fF
+C158 ad_g2 ra2 0.06fF
+C159 ad_pt1 dc4_1/a_154_18# 0.03fF
+C160 ad_sm_x1x ad_pt1 0.12fF
+C161 gnd dao22_0/a_14_18# 0.36fF
+C162 ad_sm_x0x vdd 0.46fF
+C163 ra1 rab3 0.06fF
+C164 rab1 ra3 0.08fF
+C165 ad_k1 gnd 0.25fF
+C166 ad_ck rb2 0.36fF
+C167 dc2_1/a_14_18# ad_cl_f2x 0.11fF
+C168 dao22_4/a_14_18# ad_g2 0.05fF
+C169 fa3_n4 fa3_n2 0.34fF
+C170 dand2_3/a_14_18# rb2 0.00fF
+C171 ad_pt3 ra3 0.55fF
+C172 ad_pt0 ad_c1f 0.05fF
+C173 fb3_n3 clk 0.33fF
+C174 ad_pz_d2 ad_pz_d3 0.18fF
+C175 ad_cl_f4x vdd 0.88fF
+C176 dc4_1/a_44_18# ad_k3 0.00fF
+C177 b0 vdd 0.06fF
+C178 ra3 ra2 0.19fF
+C179 ad_pg_b2_kx ra3 0.17fF
+C180 fb3_n4 fb3_n2 0.34fF
+C181 ad_pf0 ad_c1f 0.11fF
+C182 ad_pf1 ad_pf2 0.20fF
+C183 ra0 vdd 1.78fF
+C184 ad_pg_b0_kx vdd 0.39fF
+C185 fc_n3 vdd 1.25fF
+C186 ad_k0 rb2 0.05fF
+C187 dao22_6/a_54_18# rb3 0.03fF
+C188 ad_k0 ad_ck 0.93fF
+C189 ad_pt2 s2 0.05fF
+C190 fb1_n3 gnd 0.10fF
+C191 ad_ck ad_cl_t2x 0.05fF
+C192 dc4_1/a_154_18# ad_k3 0.00fF
+C193 rbb1 rab1 1.53fF
+C194 ad_cl_t3x vdd 0.57fF
+C195 fa2_n3 fa2_n2 0.08fF
+C196 ad_ck s0 0.44fF
+C197 fb3_n2 rb3 0.35fF
+C198 clk rab0 0.26fF
+C199 ad_pt1 dc3_1/a_104_18# 0.00fF
+C200 ad_sm_x1x ad_c1t 0.12fF
+C201 fb3_n3 nand2_44/a_14_18# 0.01fF
+C202 ad_pt2 dc4_1/a_124_18# 0.00fF
+C203 rc0 ad_pg_b1_tx 0.11fF
+C204 ad_pz_d3 gnd 0.05fF
+C205 ad_cl_t4x vdd 0.63fF
+C206 ad_pg_b1_kx rab1 0.32fF
+C207 rb1 rab2 0.05fF
+C208 rbb1 ra2 0.06fF
+C209 ad_pg_b1_gx ra1 0.26fF
+C210 ad_k0 ad_cl_t2x 0.32fF
+C211 fa2_n2 ra2 0.32fF
+C212 dand2_0/a_14_18# ra2 0.00fF
+C213 ad_pt3 s3 0.00fF
+C214 ad_pf1 ad_pt3 0.13fF
+C215 ad_cl_t4x ad_g3 0.31fF
+C216 c4f ad_k3 0.05fF
+C217 dao22_8/a_14_18# rcb0 0.03fF
+C218 ad_pt2 ad_cl_f4x 0.28fF
+C219 ad_g1 rb2 0.05fF
+C220 ad_g1 ad_ck 0.43fF
+C221 ad_cl_f3x vdd 0.57fF
+C222 rbb1 cin 0.03fF
+C223 ad_pt2 dc3_0/a_64_18# 0.01fF
+C224 fb2_n3 vdd 1.07fF
+C225 dand2_4/a_14_18# ra2 0.02fF
+C226 rbb3 gnd 0.19fF
+C227 ad_sm_x0x rc0 0.09fF
+C228 dao22_6/a_14_18# ra3 0.06fF
+C229 dao22_6/a_54_18# rab3 0.00fF
+C230 ad_pg_b1_kx ra2 0.05fF
+C231 ad_c3t ad_c3f 0.06fF
+C232 fa0_n4 fa0_n2 0.34fF
+C233 fc_n2 vdd 1.13fF
+C234 fa3_n2 rab3 0.13fF
+C235 ad_pt2 ad_cl_t3x 0.61fF
+C236 ad_g0 ad_k1 0.06fF
+C237 dc4_0/a_124_18# ad_pt2 0.00fF
+C238 dao22_11/a_24_18# ad_pt2 0.01fF
+C239 ad_ck ad_pg_b0_tx 0.05fF
+C240 dand2_6/a_14_18# rb3 0.02fF
+C241 fs2_n4 vdd 1.43fF
+C242 sq2 vdd 0.36fF
+C243 fs1_n1 clk 0.22fF
+C244 clk ad_cl_f1x 0.06fF
+C245 ad_k0 ad_g1 0.41fF
+C246 lo0 vdd 0.18fF
+C247 fb2_n1 clk 0.22fF
+C248 ad_cl_t4x ad_pt2 0.43fF
+C249 ad_g1 ad_cl_t2x 0.33fF
+C250 dao22_5/a_14_18# gnd 0.36fF
+C251 ad_pg_b1_fx rb1 0.07fF
+C252 ad_pt1 ad_pf2 0.21fF
+C253 ad_pg_b0_gx vdd 0.39fF
+C254 rab0 dao22_1/a_24_18# 0.00fF
+C255 fc_n3 cqb4 0.59fF
+C256 fs3_n3 vdd 1.23fF
+C257 fs1_n2 nand2_53/a_14_18# 0.01fF
+C258 ad_pz_d6 clk 0.22fF
+C259 dao22_11/a_14_18# gnd 0.36fF
+C260 gnd dc1_0/a_14_18# 0.28fF
+C261 rb0 rb2 0.06fF
+C262 c4 cq4 0.05fF
+C263 ad_pt2 ad_cl_f3x 0.99fF
+C264 fs2_n3 clk 0.58fF
+C265 rc0 ad_cl_t3x 0.41fF
+C266 ad_pg_b2_gx vdd 0.39fF
+C267 rb0 ad_ck 0.50fF
+C268 rb1 clk 0.09fF
+C269 ad_k2 c4 0.12fF
+C270 ad_g2 ad_cl_t3x 0.43fF
+C271 rbb1 ad_pg_b1_tx 0.24fF
+C272 ad_pt1 rab1 0.05fF
+C273 ad_k1 ra1 0.06fF
+C274 ad_pt0 ad_k1 0.16fF
+C275 ad_cl_t4x rc0 0.10fF
+C276 ad_sm_x1x ad_c1f 0.28fF
+C277 ad_g2 ad_cl_t4x 0.06fF
+C278 ad_pg_b0_kx ra3 0.66fF
+C279 dao22_3/a_24_18# rab1 0.00fF
+C280 ad_pt1 ad_pt3 0.13fF
+C281 rb1 fb3_n3 0.05fF
+C282 dand2_6/a_14_18# rab3 0.00fF
+C283 rb0 ad_k0 0.05fF
+C284 ad_pt2 lo0 0.03fF
+C285 b3 rbb2 0.00fF
+C286 ad_pf1 s2 0.06fF
+C287 s2 s3 0.08fF
+C288 fb2_n4 ra0 0.01fF
+C289 ad_pz_d1 vdd 0.21fF
+C290 ad_pg_b3_kx ad_k3 0.32fF
+C291 ad_pf2 ad_cl_f2x 0.19fF
+C292 fb0_n4 vdd 1.38fF
+C293 rbb3 rbb2 0.73fF
+C294 ad_c3f rcb0 0.14fF
+C295 fc_n4 gnd 0.10fF
+C296 ad_c3t ad_pt3 0.08fF
+C297 ad_pz_d6 rab0 0.05fF
+C298 fa3_n3 vdd 1.14fF
+C299 dao22_11/a_14_18# ad_pf3 0.03fF
+C300 fc_n2 cqb4 0.22fF
+C301 rab2 vdd 1.48fF
+C302 fci_n2 vdd 1.01fF
+C303 rbb0 fb0_n2 0.13fF
+C304 ad_g3 rab2 0.06fF
+C305 fs0_n3 nand2_49/a_14_18# 0.01fF
+C306 rb2 gnd 0.59fF
+C307 dao22_10/a_14_18# ad_pt1 0.01fF
+C308 ad_sm_x1x s1 0.43fF
+C309 fa2_n2 ra0 0.02fF
+C310 dand2_1/a_24_18# rb2 0.00fF
+C311 ad_ck gnd 3.27fF
+C312 fs0_n4 fs0_n2 0.34fF
+C313 ad_k3 ad_pt3 0.10fF
+C314 fs3_n4 fs3_n2 0.41fF
+C315 ad_g0 dc3_0/a_44_18# 0.01fF
+C316 ad_k0 dc4_1/a_74_18# 0.01fF
+C317 ad_pg_b2_tx vdd 0.52fF
+C318 fci_n3 fci_n4 0.26fF
+C319 fa1_n2 nand2_13/a_14_18# 0.01fF
+C320 rbb0 dao22_0/a_14_18# 0.05fF
+C321 ad_pg_b2_fx rb2 0.07fF
+C322 ad_pf2 rcb0 0.12fF
+C323 ad_pg_b2_fx ad_ck 0.10fF
+C324 ad_pg_b2_tx ad_g3 0.06fF
+C325 ad_sm_x2x vdd 0.46fF
+C326 ad_g0 dc4_0/a_114_18# 0.01fF
+C327 fb2_n3 fb2_n4 0.26fF
+C328 ad_g2 ad_pg_b2_gx 0.42fF
+C329 ad_k0 gnd 0.53fF
+C330 rb3 rab1 0.05fF
+C331 rb0 ad_pg_b0_tx 0.13fF
+C332 ad_pg_b1_fx vdd 1.09fF
+C333 ad_pt2 rab2 0.08fF
+C334 nand3_5/a_14_18# ra0 0.01fF
+C335 s0 gnd 0.20fF
+C336 rcb0 rab1 0.08fF
+C337 ad_pt3 rb3 0.11fF
+C338 ad_pt1 ad_pg_b1_tx 0.69fF
+C339 ad_pz_pb ra2 0.05fF
+C340 gnd lo2 0.07fF
+C341 clk nand2_26/a_14_18# 0.01fF
+C342 fb2_n2 rb2 0.32fF
+C343 ad_pz_d4 gnd 0.05fF
+C344 clk vdd 6.20fF
+C345 fs3_n3 nand2_64/a_14_18# 0.01fF
+C346 ad_pg_b3_tx vdd 0.52fF
+C347 ad_pt3 rcb0 0.26fF
+C348 ad_pg_b2_gx ra3 0.17fF
+C349 fci_n4 gnd 0.10fF
+C350 fs0_n3 fs0_n2 0.00fF
+C351 ad_pg_b2_tx ad_pt2 0.73fF
+C352 fs2_n3 sqb2 0.44fF
+C353 ad_pg_b3_kx rab3 0.32fF
+C354 ad_pg_b3_fx vdd 1.09fF
+C355 rc0 rab2 0.05fF
+C356 rcb0 ra2 0.06fF
+C357 ad_c3f s1 0.00fF
+C358 ad_c2t vdd 1.15fF
+C359 fci_n2 rc0 0.32fF
+C360 fs2_n2 fs2_n1 0.41fF
+C361 ad_g1 gnd 0.33fF
+C362 ad_sm_x2x ad_pt2 0.13fF
+C363 ad_g2 rab2 0.15fF
+C364 ad_sm_x3x s0 0.15fF
+C365 fb3_n3 vdd 1.07fF
+C366 ad_pt1 dc4_1/a_124_18# 0.01fF
+C367 rab1 rab3 0.06fF
+C368 rbb2 rb2 0.38fF
+C369 ad_k0 dc3_1/a_124_18# 0.01fF
+C370 dand2_0/a_24_18# rb2 0.00fF
+C371 dao22_11/a_54_18# ad_pt3 0.00fF
+C372 ad_ck rbb2 0.38fF
+C373 ad_g0 rb2 0.05fF
+C374 clk fa3_n1 0.22fF
+C375 a0 vdd 0.06fF
+C376 ad_pt1 ad_cl_f4x 0.14fF
+C377 dand2_2/a_14_18# rb2 0.00fF
+C378 ad_pf1 lo0 0.54fF
+C379 ad_g0 ad_ck 1.00fF
+C380 s0 ad_pf3 0.10fF
+C381 ad_pt3 rab3 0.09fF
+C382 fs3_n3 s3 0.13fF
+C383 ad_pf3 lo2 0.05fF
+C384 fb3_n1 clk 0.22fF
+C385 ad_pg_b2_tx ad_g2 0.07fF
+C386 fa3_n3 ra3 0.22fF
+C387 s1 lo1 0.18fF
+C388 rab3 ra2 0.88fF
+C389 ad_pg_b2_kx rab3 0.05fF
+C390 ra3 rab2 0.19fF
+C391 rab0 vdd 0.78fF
+C392 fa0_n3 gnd 0.10fF
+C393 ad_pt1 ad_cl_t3x 0.27fF
+C394 dao22_6/a_14_18# rb3 0.16fF
+C395 cq4 vdd 0.36fF
+C396 fa1_n2 clk 0.48fF
+C397 ad_pg_b1_fx rc0 0.06fF
+C398 dc4_1/a_124_18# ad_k3 0.00fF
+C399 ad_k2 vdd 2.26fF
+C400 ad_pt2 ad_c2t 0.06fF
+C401 ad_g0 ad_k0 0.38fF
+C402 rb0 gnd 0.84fF
+C403 ad_sm_x0x ad_c1t 0.12fF
+C404 ad_g0 ad_cl_t2x 0.17fF
+C405 c4 vdd 2.04fF
+C406 ad_k2 ad_g3 0.19fF
+C407 ad_c3t ad_cl_t3x 1.10fF
+C408 ad_pt1 ad_cl_t4x 0.33fF
+C409 ad_pf2 dc2_0/a_44_18# 0.01fF
+C410 fa0_n1 clk 0.15fF
+C411 fb3_n2 rbb3 0.13fF
+C412 fb1_n3 fb1_n4 0.26fF
+C413 ad_cl_f4x ad_k3 0.38fF
+C414 rb2 ra1 0.29fF
+C415 rb0 dao22_1/a_14_18# 0.35fF
+C416 ad_pt1 dc3_1/a_64_18# 0.02fF
+C417 ad_ck ra1 0.07fF
+C418 fci_n3 gnd 0.10fF
+C419 ad_pt0 ad_ck 1.15fF
+C420 rc0 clk 0.06fF
+C421 ad_pt2 dc4_1/a_104_18# 0.02fF
+C422 nand2_62/a_14_18# s3 0.01fF
+C423 ad_pz_d2 gnd 0.05fF
+C424 rbb1 rab2 0.05fF
+C425 clk fb1_n2 0.48fF
+C426 ad_pz_d0 gnd 0.05fF
+C427 ad_pt1 ad_cl_f3x 0.18fF
+C428 ad_pf0 ad_ck 0.24fF
+C429 fa2_n2 rab2 0.13fF
+C430 ad_k1 ad_c3f 0.01fF
+C431 ad_pt3 s1 0.00fF
+C432 ad_c2t rc0 0.08fF
+C433 fs1_n1 vdd 0.36fF
+C434 nand3_10/a_24_18# vdd 0.02fF
+C435 dc4_1/a_14_18# ad_cl_f4x 0.16fF
+C436 ad_pf2 ad_c2f 0.06fF
+C437 ad_pt2 dc3_0/a_14_18# 0.12fF
+C438 ad_cl_f1x vdd 1.10fF
+C439 ad_k0 ra1 0.05fF
+C440 clk ad_cl_t1x 0.07fF
+C441 ad_sm_x0x rcb0 0.34fF
+C442 dao22_6/a_14_18# rab3 0.03fF
+C443 ad_k0 ad_pt0 0.42fF
+C444 ad_g0 ad_g1 0.99fF
+C445 fb2_n1 vdd 0.36fF
+C446 dao22_9/a_14_18# gnd 0.36fF
+C447 ad_k2 ad_pt2 0.26fF
+C448 ad_pg_b1_gx ra2 0.01fF
+C449 ad_pt0 ad_cl_t2x 0.16fF
+C450 dao22_4/a_54_18# rb2 0.03fF
+C451 fa3_n2 nand2_38/a_14_18# 0.01fF
+C452 ad_pz_d6 vdd 0.22fF
+C453 ad_pt2 c4 0.05fF
+C454 dao22_7/a_14_18# rab3 0.04fF
+C455 ad_k0 ad_pf0 0.05fF
+C456 dc4_0/a_104_18# ad_pt2 0.03fF
+C457 ad_pg_b3_tx ra3 0.80fF
+C458 rb0 fb2_n2 0.02fF
+C459 sqb2 vdd 0.36fF
+C460 fs1_n4 clk 0.31fF
+C461 ad_g0 ad_pg_b0_tx 0.07fF
+C462 fs3_n1 clk 0.19fF
+C463 fs2_n3 vdd 1.30fF
+C464 ad_cl_f4x rcb0 0.19fF
+C465 ad_pg_b3_fx ra3 0.48fF
+C466 fb2_n4 clk 0.43fF
+C467 rb1 vdd 3.08fF
+C468 ad_pg_b1_fx rbb1 0.12fF
+C469 gnd dao22_1/a_14_18# 0.36fF
+C470 ad_k1 ad_pf2 0.06fF
+C471 rc0 dc3_0/a_14_18# 0.05fF
+C472 ad_pt2 dc3_1/a_14_18# 0.10fF
+C473 ad_sm_x2x ad_pf1 0.17fF
+C474 cqb4 cq4 0.09fF
+C475 fs1_n3 clk 0.64fF
+C476 fb0_n2 fb0_n1 0.53fF
+C477 ad_pg_b1_fx ad_pf1 0.34fF
+C478 rb0 rbb2 0.05fF
+C479 rbb0 rb2 0.06fF
+C480 ad_pz_d4 ad_pz_d5 0.18fF
+C481 ad_g1 ra1 0.06fF
+C482 rcb0 ad_cl_t3x 0.04fF
+C483 c4 cqb4 0.14fF
+C484 rbb0 ad_ck 0.54fF
+C485 c4 rc0 0.18fF
+C486 ad_pt0 ad_g1 0.65fF
+C487 fb0_n3 fb0_n2 0.08fF
+C488 rb1 dao22_2/a_24_18# 0.01fF
+C489 ad_g0 rb0 0.06fF
+C490 clk fa2_n2 0.64fF
+C491 ad_k1 rab1 0.12fF
+C492 ad_g0 dc2_1/a_64_18# 0.01fF
+C493 clk s3 0.05fF
+C494 s0 fs0_n1 0.11fF
+C495 s2 fs2_n2 0.01fF
+C496 rab0 ra3 0.02fF
+C497 ad_pg_b0_kx rab3 0.00fF
+C498 ad_pt0 ad_pg_b0_tx 0.76fF
+C499 fs1_n2 gnd 0.16fF
+C500 ad_k1 ad_pt3 0.04fF
+C501 ad_pf3 gnd 0.11fF
+C502 dc4_0/a_14_18# ad_cl_t4x 0.16fF
+C503 rbb0 ad_k0 0.05fF
+C504 dao22_10/a_14_18# ad_c2f 0.10fF
+C505 nand3_6/a_14_18# ra0 0.01fF
+C506 ad_k2 ra3 0.06fF
+C507 fb2_n2 gnd 0.10fF
+C508 nand2_30/a_14_18# ra0 0.01fF
+C509 ad_pf1 ad_c2t 0.08fF
+C510 rcb0 ad_cl_f3x 0.14fF
+C511 ad_k1 ra2 0.05fF
+C512 s2 s1 0.11fF
+C513 rc0 ad_cl_f1x 0.11fF
+C514 fb1_n3 rab1 0.19fF
+C515 fc_n2 nand2_68/a_14_18# 0.01fF
+C516 fs0_n3 sq0 0.24fF
+C517 fa1_n4 a1 0.32fF
+C518 nand2_8/a_14_18# fb0_n2 0.01fF
+C519 rb0 ad_pt0 0.06fF
+C520 ad_sm_x1x ad_ck 0.47fF
+C521 rbb2 gnd 0.31fF
+C522 ad_sm_x3x ad_pf3 0.07fF
+C523 rb1 rc0 0.06fF
+C524 ad_g0 gnd 0.49fF
+C525 gnd lo3 0.07fF
+C526 rb1 fb1_n2 0.32fF
+C527 ad_k0 dc4_1/a_44_18# 0.01fF
+C528 ad_sm_x2x ad_pt1 0.05fF
+C529 ad_pg_b3_kx rbb3 0.43fF
+C530 fs1_n4 fs1_n1 0.05fF
+C531 fa3_n3 fa3_n4 0.26fF
+C532 ad_pg_b1_fx ad_pt1 0.06fF
+C533 ad_pg_b2_fx rbb2 0.12fF
+C534 ad_ck ad_pg_b0_fx 0.10fF
+C535 ad_g0 dc3_0/a_124_18# 0.01fF
+C536 ad_g0 dc4_0/a_74_18# 0.01fF
+C537 rbb3 rab1 0.05fF
+C538 c4 s3 0.33fF
+C539 fb2_n4 fb2_n1 0.13fF
+C540 ad_pz_d3 ra2 0.05fF
+C541 rbb0 ad_pg_b0_tx 0.28fF
+C542 ad_pf0 dao22_8/a_54_18# 0.02fF
+C543 ad_sm_x1x s0 0.22fF
+C544 rb1 ra3 0.08fF
+C545 ad_g3 vdd 0.63fF
+C546 ad_pt3 rbb3 0.48fF
+C547 ad_k1 ad_pg_b1_tx 0.06fF
+C548 fs0_n2 clk 0.49fF
+C549 gnd ra1 0.34fF
+C550 ad_k0 ad_pg_b0_fx 0.05fF
+C551 dand2_3/a_24_18# rab3 0.00fF
+C552 ad_pt0 gnd 0.65fF
+C553 fc_n2 fc_n1 0.41fF
+C554 fb2_n2 rbb2 0.13fF
+C555 fs3_n3 fs3_n4 0.27fF
+C556 ad_pt1 ad_c2t 0.11fF
+C557 ad_pg_b2_gx rab3 0.05fF
+C558 rbb0 rb0 1.11fF
+C559 ad_pf3 lo3 0.05fF
+C560 ad_pf0 gnd 0.59fF
+C561 ad_pz_d5 gnd 0.05fF
+C562 fa3_n1 vdd 0.36fF
+C563 rcb0 rab2 0.06fF
+C564 fci_n2 rcb0 0.13fF
+C565 fs2_n4 fs2_n2 0.41fF
+C566 fs2_n2 sq2 0.32fF
+C567 fb3_n1 vdd 0.36fF
+C568 rbb1 rb1 0.38fF
+C569 dao22_9/a_24_18# ad_pt1 0.00fF
+C570 ad_k0 dc3_1/a_104_18# 0.01fF
+C571 b1 vdd 0.06fF
+C572 fa1_n3 a1 0.17fF
+C573 sq1 vdd 0.36fF
+C574 ad_pt2 vdd 3.50fF
+C575 dao22_11/a_14_18# ad_pt3 0.36fF
+C576 ad_pt2 ad_g3 0.18fF
+C577 clk fa3_n4 0.39fF
+C578 fa1_n2 vdd 1.06fF
+C579 ad_k1 ad_cl_f4x 0.06fF
+C580 dao22_0/a_54_18# rab0 0.01fF
+C581 dao22_0/a_14_18# ra0 0.06fF
+C582 ad_g1 dc4_0/a_44_18# 0.00fF
+C583 ad_pg_b3_fx ad_k3 0.05fF
+C584 ad_k0 ad_c3f 0.00fF
+C585 fb3_n4 clk 0.39fF
+C586 ad_pt1 dc3_0/a_14_18# 0.03fF
+C587 rbb2 a3 0.00fF
+C588 fa3_n3 rab3 0.36fF
+C589 rab3 rab2 0.17fF
+C590 ad_pt1 ad_k2 0.35fF
+C591 fa0_n1 vdd 0.36fF
+C592 ad_cl_f2x ad_c2t 0.05fF
+C593 ad_ck ad_pf2 0.06fF
+C594 fa0_n3 fa0_n2 0.08fF
+C595 ad_c3f s0 0.10fF
+C596 ad_pt1 c4 0.16fF
+C597 ad_k1 ad_cl_t3x 0.01fF
+C598 cqb4 vdd 0.36fF
+C599 ad_c3f lo2 0.05fF
+C600 sqb3 sq3 0.09fF
+C601 rc0 vdd 3.43fF
+C602 ad_pz_pb clk 0.49fF
+C603 ad_pg_b1_fx rcb0 0.06fF
+C604 fb3_n3 fb3_n4 0.26fF
+C605 dc4_1/a_104_18# ad_k3 0.00fF
+C606 fb1_n2 vdd 1.06fF
+C607 ad_g2 vdd 0.62fF
+C608 rbb0 gnd 0.61fF
+C609 fa3_n3 nand2_39/a_14_18# 0.01fF
+C610 ad_g3 rc0 0.22fF
+C611 fa2_n4 a2 0.32fF
+C612 ad_pg_b3_tx rb3 0.29fF
+C613 ad_c3t c4 0.02fF
+C614 ad_g2 ad_g3 0.21fF
+C615 fa0_n4 clk 0.52fF
+C616 rbb2 ra1 0.05fF
+C617 fb3_n2 nand2_43/a_14_18# 0.01fF
+C618 rb2 rab1 0.06fF
+C619 gnd dao22_2/a_14_18# 0.36fF
+C620 ad_pt1 dc3_1/a_14_18# 0.10fF
+C621 dc2_1/a_14_18# gnd 0.31fF
+C622 ad_ck rab1 0.06fF
+C623 ad_pg_b3_fx rb3 0.07fF
+C624 ad_k0 ad_pf2 0.12fF
+C625 rcb0 clk 0.06fF
+C626 gnd fa3_n2 0.10fF
+C627 ad_cl_t1x vdd 0.44fF
+C628 ad_pf2 ad_cl_t2x 0.01fF
+C629 fb3_n3 rb3 0.43fF
+C630 ad_g0 ad_pt0 0.70fF
+C631 fa1_n4 fa1_n1 0.13fF
+C632 fa2_n2 nand2_28/a_14_18# 0.01fF
+C633 ad_k2 ad_k3 0.31fF
+C634 rb0 ad_pg_b0_fx 0.07fF
+C635 ad_k1 ad_cl_f3x 0.24fF
+C636 fb3_n2 gnd 0.10fF
+C637 ad_ck ad_pt3 0.88fF
+C638 ad_pt2 dc4_1/a_164_18# 0.03fF
+C639 ra3 vdd 1.37fF
+C640 ad_c2t rcb0 0.05fF
+C641 ad_pf2 s0 0.09fF
+C642 dao22_8/a_14_18# gnd 0.36fF
+C643 ad_g0 ad_pf0 0.05fF
+C644 rb2 ra2 0.80fF
+C645 ad_g3 ra3 0.06fF
+C646 ad_ck ra2 0.08fF
+C647 fs1_n4 vdd 1.51fF
+C648 ad_ck ad_pg_b2_kx 0.03fF
+C649 fs3_n1 vdd 0.36fF
+C650 fa1_n4 gnd 0.10fF
+C651 ad_pt2 rc0 0.53fF
+C652 fa0_n4 a0 0.32fF
+C653 fb2_n4 vdd 1.32fF
+C654 dand2_3/a_14_18# ra2 0.00fF
+C655 ad_pz_pb rab0 0.05fF
+C656 ad_g2 ad_pt2 0.26fF
+C657 dao22_4/a_14_18# rb2 0.21fF
+C658 ad_pt2 dc3_0/a_114_18# 0.00fF
+C659 fs1_n3 vdd 1.42fF
+C660 rb0 nand3_6/a_24_18# 0.00fF
+C661 rb1 ad_pt1 0.04fF
+C662 dc4_0/a_64_18# ad_pt2 0.01fF
+C663 ad_k0 ad_pt3 0.01fF
+C664 ad_pg_b3_tx rab3 0.10fF
+C665 fa2_n3 a2 0.17fF
+C666 fa0_n2 gnd 0.10fF
+C667 ad_g1 ad_pf2 0.12fF
+C668 fs3_n4 clk 0.21fF
+C669 ad_k0 ra2 0.05fF
+C670 ad_pg_b3_fx rab3 0.13fF
+C671 ad_c1f clk 0.06fF
+C672 dc4_0/a_164_18# ad_pt2 0.03fF
+C673 ad_k2 dc4_1/a_144_18# 0.01fF
+C674 rbb1 vdd 1.51fF
+C675 ad_pz_pbb clk 0.10fF
+C676 s0 ad_pt3 0.10fF
+C677 fa2_n2 vdd 1.17fF
+C678 gnd fb1_n4 0.10fF
+C679 ad_pt3 lo2 0.05fF
+C680 fci_n4 rab1 0.15fF
+C681 ad_pt0 ad_pf0 0.05fF
+C682 fb0_n4 fb0_n2 0.34fF
+C683 ad_k2 rcb0 0.16fF
+C684 fs3_n2 sq3 0.32fF
+C685 s3 vdd 1.81fF
+C686 ad_g2 rc0 0.71fF
+C687 ad_pf1 vdd 1.53fF
+C688 ad_c1t ad_cl_f1x 0.05fF
+C689 rbb0 rbb2 0.05fF
+C690 ad_g1 rab1 0.06fF
+C691 fb1_n4 fb1_n1 0.13fF
+C692 fc_n1 clk 0.11fF
+C693 c4 rcb0 0.05fF
+C694 c4f gnd 0.11fF
+C695 ad_pg_b1_kx vdd 0.39fF
+C696 ad_g0 rbb0 0.12fF
+C697 fs2_n2 clk 0.67fF
+C698 ad_pz_d4 ra2 0.05fF
+C699 ad_g1 ad_pt3 0.00fF
+C700 rbb2 fa3_n2 0.00fF
+C701 rc0 ad_cl_t1x 0.15fF
+C702 fs1_n3 sq1 0.24fF
+C703 fci_n2 fci_n1 0.43fF
+C704 ad_g0 dc2_1/a_14_18# 0.10fF
+C705 s0 fs0_n4 0.60fF
+C706 ad_ck ad_pg_b1_tx 0.05fF
+C707 s1 clk 0.12fF
+C708 rb1 fb3_n4 0.05fF
+C709 ad_g1 ra2 0.05fF
+C710 fb3_n2 rbb2 0.00fF
+C711 rc0 ra3 0.11fF
+C712 fs3_n2 gnd 0.16fF
+C713 ad_k2 rab3 0.05fF
+C714 ad_g2 ra3 0.01fF
+C715 ad_ck s2 0.31fF
+C716 fci_n4 cin 0.32fF
+C717 rcb0 ad_cl_f1x 0.26fF
+C718 ad_sm_x2x ad_c2f 0.23fF
+C719 ad_c3f gnd 0.25fF
+C720 ad_sm_x0x ad_ck 0.05fF
+C721 ad_pf1 ad_pt2 0.13fF
+C722 fs0_n3 sqb0 0.59fF
+C723 rb1 rb3 0.16fF
+C724 fa1_n3 gnd 0.10fF
+C725 rbb0 ad_pt0 0.06fF
+C726 fc_n3 fc_n4 0.25fF
+C727 gnd fa2_n4 0.10fF
+C728 ra1 dao22_2/a_14_18# 0.06fF
+C729 rab1 dao22_2/a_54_18# 0.00fF
+C730 fci_n3 rab1 0.11fF
+C731 rb1 rcb0 0.06fF
+C732 rbb1 rc0 0.06fF
+C733 rbb1 fb1_n2 0.13fF
+C734 rb2 ra0 0.06fF
+C735 ad_pg_b0_kx rb2 0.03fF
+C736 clk fb0_n2 0.43fF
+C737 rb0 ra2 0.06fF
+C738 ad_ck ra0 0.06fF
+C739 ad_ck ad_pg_b0_kx 0.05fF
+C740 s0 s2 0.54fF
+C741 gnd lo1 0.07fF
+C742 ad_sm_x3x ad_c3f 0.28fF
+C743 rb0 fb0_n3 0.17fF
+C744 ad_pf1 rc0 0.05fF
+C745 s0 fs0_n3 0.13fF
+C746 s2 lo2 0.18fF
+C747 ad_pt1 vdd 4.93fF
+C748 ad_pg_b1_fx ad_k1 0.06fF
+C749 ad_k0 dc4_1/a_124_18# 0.02fF
+C750 ad_pt0 dao22_8/a_14_18# 0.42fF
+C751 fs0_n2 vdd 1.06fF
+C752 ad_g0 dc3_0/a_104_18# 0.01fF
+C753 dc1_1/a_14_18# ad_cl_f1x 0.08fF
+C754 fci_n1 clk 0.22fF
+C755 ad_pf2 gnd 0.22fF
+C756 ad_pt1 ad_g3 0.00fF
+C757 ad_g0 dc4_0/a_44_18# 0.01fF
+C758 ad_sm_x0x s0 0.70fF
+C759 ad_pg_b1_kx rc0 0.13fF
+C760 ad_c1f ad_cl_f1x 0.69fF
+C761 ad_g0 ad_pg_b0_fx 0.06fF
+C762 rb0 dao22_0/a_24_18# 0.01fF
+C763 fs1_n3 fs1_n4 0.54fF
+C764 ad_pz_d2 ra2 0.00fF
+C765 ad_pf0 dao22_8/a_14_18# 0.10fF
+C766 ad_c3f ad_pf3 0.53fF
+C767 ad_c3t vdd 1.17fF
+C768 ad_g1 ad_pg_b1_tx 0.07fF
+C769 ad_k0 ad_cl_f4x 0.14fF
+C770 rb1 rab3 0.06fF
+C771 rbb1 ra3 0.03fF
+C772 ad_k0 ra0 0.05fF
+C773 nand2_29/a_14_18# fa2_n3 0.01fF
+C774 ad_k0 ad_pg_b0_kx 0.39fF
+C775 nand2c_0/a_14_18# ra2 0.01fF
+C776 fci_n3 cin 0.15fF
+C777 ad_pg_b2_fx ad_pf2 0.36fF
+C778 gnd rab1 0.29fF
+C779 fa2_n3 gnd 0.10fF
+C780 dand2_2/a_24_18# rab3 0.01fF
+C781 fc_n4 fc_n2 0.41fF
+C782 fb2_n2 nand2_33/a_14_18# 0.01fF
+C783 dc4_1/a_174_18# ad_pt3 0.02fF
+C784 ad_k3 vdd 1.79fF
+C785 ad_pg_b1_kx ra3 0.17fF
+C786 fs3_n1 s3 0.16fF
+C787 fb2_n3 rb2 0.17fF
+C788 ad_pt3 gnd 0.58fF
+C789 dand2_7/a_14_18# rab3 0.00fF
+C790 fs1_n1 s1 0.05fF
+C791 fa3_n4 vdd 1.38fF
+C792 ad_pf3 lo1 0.05fF
+C793 s2 nand2_57/a_14_18# 0.01fF
+C794 ad_pt1 ad_pt2 1.96fF
+C795 fci_n2 nand2_23/a_14_18# 0.01fF
+C796 ad_cl_f2x vdd 1.11fF
+C797 gnd ra2 0.86fF
+C798 dao22_10/a_24_18# ad_pt2 0.00fF
+C799 fs2_n2 sqb2 0.22fF
+C800 ad_pt0 ad_pg_b0_fx 0.05fF
+C801 fb3_n4 vdd 1.31fF
+C802 ad_c1t vdd 0.85fF
+C803 fb0_n3 gnd 0.10fF
+C804 dand2_1/a_24_18# ra2 0.01fF
+C805 fs2_n3 fs2_n2 0.00fF
+C806 ad_k0 dc3_1/a_64_18# 0.00fF
+C807 fb1_n3 clk 0.38fF
+C808 dao22_5/a_14_18# rab2 0.02fF
+C809 sqb1 vdd 0.36fF
+C810 fa2_n4 fa2_n1 0.13fF
+C811 ad_c3t ad_pt2 0.12fF
+C812 ad_pf0 ad_pg_b0_fx 0.54fF
+C813 ad_pg_b2_fx ad_pt3 0.16fF
+C814 dao22_4/a_14_18# gnd 0.36fF
+C815 ad_k0 ad_cl_f3x 0.17fF
+C816 ad_pz_pb vdd 1.68fF
+C817 dao22_0/a_14_18# rab0 0.08fF
+C818 ad_pg_b0_gx rb2 0.05fF
+C819 ad_pg_b2_fx ra2 0.23fF
+C820 gnd fs0_n4 0.10fF
+C821 ad_ck ad_pg_b0_gx 0.03fF
+C822 dc4_0/a_174_18# ad_pt3 0.02fF
+C823 ad_sm_x3x ad_pt3 0.12fF
+C824 rb3 vdd 0.84fF
+C825 dao22_10/a_14_18# gnd 0.36fF
+C826 fa3_n4 fa3_n1 0.13fF
+C827 ad_pz_d3 clk 0.09fF
+C828 ad_k1 dc3_0/a_14_18# 0.03fF
+C829 rbb1 ad_pg_b1_kx 0.42fF
+C830 dand2_3/a_24_18# rb2 0.00fF
+C831 ad_pt1 rc0 0.73fF
+C832 ad_g1 ad_cl_t3x 0.15fF
+C833 rb1 ad_pg_b1_gx 0.43fF
+C834 dand2_5/a_14_18# rab3 0.00fF
+C835 ad_pt1 ad_g2 0.22fF
+C836 ad_pg_b0_tx ra0 0.34fF
+C837 ad_k1 ad_k2 0.71fF
+C838 fa0_n4 vdd 1.38fF
+C839 ad_g3 rb3 0.05fF
+C840 ad_pt2 ad_k3 0.12fF
+C841 dao22_3/a_14_18# gnd 0.36fF
+C842 ad_pg_b2_gx rb2 0.43fF
+C843 ad_k1 c4 0.05fF
+C844 ad_ck ad_pg_b2_gx 0.03fF
+C845 ad_pt3 ad_pf3 0.00fF
+C846 rcb0 vdd 5.23fF
+C847 fb3_n4 fb3_n1 0.13fF
+C848 ad_g0 ad_pf2 0.40fF
+C849 ad_c3t rc0 0.56fF
+C850 dc4_1/a_64_18# ad_k3 0.00fF
+C851 ad_g1 ad_cl_t4x 0.08fF
+C852 nand2_9/a_14_18# fb0_n3 0.01fF
+C853 ad_g2 ad_c3t 0.01fF
+C854 ad_g0 dc2_0/a_64_18# 0.00fF
+C855 fa0_n3 ra0 0.22fF
+C856 fa1_n3 ra1 0.23fF
+C857 ad_pg_b3_tx rbb3 0.12fF
+C858 dc4_1/a_164_18# ad_k3 0.00fF
+C859 rbb2 rab1 0.05fF
+C860 sqb1 sq1 0.04fF
+C861 dao22_6/a_14_18# gnd 0.36fF
+C862 ad_k1 dc3_1/a_14_18# 0.03fF
+C863 fb3_n3 b3 0.17fF
+C864 dc4_0/a_14_18# ad_g3 0.08fF
+C865 s0 lo0 0.18fF
+C866 rb0 ra0 1.35fF
+C867 ad_pg_b3_fx rbb3 0.12fF
+C868 ad_pt2 dc4_1/a_14_18# 0.12fF
+C869 fb3_n3 rbb3 0.36fF
+C870 dao22_7/a_14_18# gnd 0.36fF
+C871 rbb0 ad_pg_b0_fx 0.12fF
+C872 dc2_0/a_14_18# ad_cl_t2x 0.11fF
+C873 ad_pt2 dc4_1/a_144_18# 0.00fF
+C874 rab3 vdd 1.99fF
+C875 ad_pz_d3 rab0 0.03fF
+C876 ad_cl_f2x rc0 0.15fF
+C877 nand2_52/a_14_18# s1 0.01fF
+C878 s2 gnd 0.48fF
+C879 ad_g0 ad_pt3 0.01fF
+C880 rb2 rab2 0.48fF
+C881 rbb2 ra2 0.60fF
+C882 ad_c1t rc0 0.05fF
+C883 fa1_n3 nand2_14/a_14_18# 0.01fF
+C884 fs0_n3 gnd 0.10fF
+C885 ad_pg_b2_kx rbb2 0.43fF
+C886 dand2_0/a_24_18# ra2 0.00fF
+C887 ad_g3 rab3 0.05fF
+C888 ad_ck rab2 0.06fF
+C889 ad_pt3 lo3 0.05fF
+C890 fs3_n4 vdd 1.43fF
+C891 ad_pt0 ad_pf2 0.12fF
+C892 ad_pt2 rcb0 0.12fF
+C893 ad_g0 ra2 0.05fF
+C894 ad_c1f vdd 1.07fF
+C895 dand2_2/a_14_18# ra2 0.00fF
+C896 ad_pz_pbb vdd 1.20fF
+C897 ad_pt0 dc2_0/a_64_18# 0.01fF
+C898 ad_pt2 dc3_0/a_74_18# 0.01fF
+C899 dand2_4/a_24_18# ra2 0.03fF
+C900 rbb1 ad_pt1 0.55fF
+C901 dc4_0/a_14_18# ad_pt2 0.24fF
+C902 rb1 ad_k1 0.06fF
+C903 ad_k3 ra3 0.05fF
+C904 fs2_n3 nand2_59/a_14_18# 0.01fF
+C905 fa0_n4 fa0_n1 0.13fF
+C906 rb3 rc0 0.05fF
+C907 rab1 ra1 0.40fF
+C908 fc_n1 vdd 0.36fF
+C909 ad_c1t ad_cl_t1x 0.39fF
+C910 ad_pg_b2_tx rb2 0.13fF
+C911 ad_pg_b2_tx ad_ck 0.05fF
+C912 ad_sm_x3x s2 0.55fF
+C913 rb0 fb2_n3 0.05fF
+C914 dc4_0/a_144_18# ad_pt2 0.01fF
+C915 dao22_11/a_54_18# ad_pt2 0.01fF
+C916 ad_pt1 ad_pf1 0.06fF
+C917 fs2_n2 vdd 1.18fF
+C918 gnd ra0 0.91fF
+C919 ad_sm_x2x ad_ck 0.05fF
+C920 rcb0 rc0 1.08fF
+C921 fc_n3 gnd 0.10fF
+C922 ad_pt0 ad_pt3 0.32fF
+C923 fs3_n2 sqb3 0.22fF
+C924 ad_g2 rcb0 0.06fF
+C925 ad_pg_b1_fx ad_ck 0.10fF
+C926 ad_pf1 ad_c3t 0.13fF
+C927 s2 ad_pf3 0.00fF
+C928 fc_n4 clk 0.21fF
+C929 ra1 ra2 0.06fF
+C930 s1 vdd 2.02fF
+C931 rb1 fb1_n3 0.22fF
+C932 ad_g2 dc4_0/a_14_18# 0.08fF
+C933 sq0 vdd 0.36fF
+C934 ad_pg_b1_gx vdd 0.39fF
+C935 rb0 ad_pg_b0_gx 0.43fF
+C936 rb3 ra3 0.57fF
+C937 dand2_5/a_24_18# rab2 0.02fF
+C938 fs1_n3 sqb1 0.59fF
+C939 ad_pz_d5 ra2 0.05fF
+C940 fci_n4 fci_n2 0.34fF
+C941 ad_ck clk 0.12fF
+C942 ad_pg_b3_tx ad_ck 0.05fF
+C943 rc0 rab3 0.05fF
+C944 rcb0 ra3 0.06fF
+C945 ad_g2 rab3 0.00fF
+C946 ad_sm_x2x s0 0.33fF
+C947 fa1_n3 fa1_n4 0.26fF
+C948 dand2_6/a_24_18# rab3 0.01fF
+C949 ad_ck ad_c2t 0.18fF
+C950 fb2_n3 gnd 0.10fF
+C951 ad_pf1 ad_c1t 0.15fF
+C952 ad_c1f rc0 0.11fF
+C953 fs3_n3 sq3 0.24fF
+C954 fb2_n2 ra0 0.05fF
+C955 rb1 rbb3 0.06fF
+C956 rbb1 rb3 0.05fF
+C957 ad_c2f vdd 1.07fF
+C958 fb0_n2 vdd 1.06fF
+C959 fc_n2 gnd 0.10fF
+C960 fs2_n4 gnd 0.10fF
+C961 rab1 dao22_2/a_14_18# 0.03fF
+C962 clk a2 0.01fF
+C963 fci_n1 vdd 0.36fF
+C964 s0 clk 0.06fF
+C965 rab3 ra3 0.17fF
+C966 ad_k0 ad_c2t 0.83fF
+C967 rbb1 rcb0 0.06fF
+C968 lo0 gnd 0.07fF
+C969 ad_cl_t2x ad_c2t 0.39fF
+C970 nand2_18/a_14_18# fb1_n2 0.01fF
+C971 c4 fc_n4 0.44fF
+C972 ad_pg_b1_fx ad_g1 0.06fF
+C973 rbb2 ra0 0.05fF
+C974 rb2 rab0 0.26fF
+C975 dao22_10/a_24_18# ad_pt1 0.00fF
+C976 ra1 ad_pg_b1_tx 0.27fF
+C977 rb0 rab2 0.05fF
+C978 dand2_0/a_24_18# ra0 0.02fF
+C979 rbb0 ra2 0.06fF
+C980 dand2_7/a_14_18# rbb3 0.02fF
+C981 ad_ck rab0 0.07fF
+C982 fs0_n4 fs0_n1 0.13fF
+C983 fs3_n3 gnd 0.16fF
+C984 ad_pz_d4 clk 0.09fF
+C985 rbb0 fb0_n3 0.36fF
+C986 ad_pf1 rcb0 0.05fF
+C987 s0 ad_c2t 0.09fF
+C988 ad_k2 rb2 0.05fF
+C989 ad_g0 ra0 0.06fF
+C990 fs3_n4 fs3_n1 0.23fF
+C991 ad_pz_d1 ad_pz_d2 0.18fF
+C992 ad_k1 vdd 0.99fF
+C993 ad_pt1 ad_c3t 0.21fF
+C994 ad_pz_d0 ad_pz_d1 0.18fF
+C995 ad_g0 dc3_0/a_64_18# 0.01fF
+C996 ad_k0 dc4_1/a_104_18# 0.00fF
+C997 ad_ck ad_k2 0.43fF
+C998 fci_n4 clk 0.43fF
+C999 ad_pg_b1_kx rcb0 0.03fF
+C1000 fci_n3 fci_n2 0.08fF
+C1001 rbb0 dao22_0/a_24_18# 0.01fF
+C1002 ad_ck c4 0.11fF
+C1003 dc2_0/a_14_18# gnd 0.31fF
+C1004 ad_pt0 ad_sm_x0x 0.13fF
+C1005 ad_g0 ad_cl_t3x 0.18fF
+C1006 ad_pt2 ad_c2f 0.25fF
+C1007 fb2_n3 fb2_n2 0.08fF
+C1008 ad_g0 dc4_0/a_124_18# 0.02fF
+C1009 rbb1 rab3 0.06fF
+C1010 ad_k0 rab0 0.05fF
+C1011 ad_pt1 ad_k3 0.11fF
+C1012 ad_pf0 ad_sm_x0x 0.07fF
+C1013 ad_g1 ad_c2t 0.03fF
+C1014 ad_k0 ad_k2 0.18fF
+C1015 ad_g0 ad_cl_t4x 0.14fF
+C1016 fa0_n3 nand2_4/a_14_18# 0.01fF
+C1017 fb1_n3 vdd 1.12fF
+C1018 nand3_5/a_24_18# ra0 0.01fF
+C1019 fb2_n3 b2 0.17fF
+C1020 ad_pt1 ad_cl_f2x 0.66fF
+C1021 ad_k0 c4 0.05fF
+C1022 dand2_4/a_14_18# rab3 0.01fF
+C1023 ad_pf3 lo0 0.03fF
+C1024 ad_pt0 ad_cl_f4x 0.07fF
+C1025 rab1 fb1_n4 0.08fF
+C1026 ad_pz_d1 gnd 0.05fF
+C1027 gnd fb0_n4 0.10fF
+C1028 ad_pg_b1_kx rab3 0.05fF
+C1029 ad_pg_b0_kx ra1 0.01fF
+C1030 ad_pt1 ad_c1t 0.03fF
+C1031 fb2_n3 rbb2 0.36fF
+C1032 fs3_n4 s3 0.62fF
+C1033 ad_pg_b1_gx ra3 0.12fF
+C1034 ad_pt0 ra0 0.05fF
+C1035 ad_ck ad_cl_f1x 0.06fF
+C1036 fs1_n4 s1 0.58fF
+C1037 ad_pf1 ad_c1f 0.04fF
+C1038 fa3_n3 gnd 0.10fF
+C1039 ad_pz_d4 rab0 0.05fF
+C1040 ad_k1 ad_pt2 0.83fF
+C1041 ad_c3t ad_cl_f2x 0.35fF
+C1042 fa0_n3 clk 0.43fF
+C1043 gnd rab2 0.93fF
+C1044 fs2_n2 nand2_58/a_14_18# 0.01fF
+C1045 fci_n2 gnd 0.10fF
+C1046 ad_pt1 dc4_1/a_14_18# 0.12fF
+C1047 ad_pz_d3 vdd 0.21fF
+C1048 ad_k0 dc3_1/a_14_18# 0.14fF
+C1049 ad_pt0 ad_cl_t3x 0.67fF
+C1050 fs1_n3 s1 0.13fF
+C1051 rb0 clk 0.06fF
+C1052 ad_c3f lo1 0.05fF
+C1053 ad_g1 dc3_0/a_14_18# 0.05fF
+C1054 ad_pt1 dc4_1/a_144_18# 0.01fF
+C1055 rb1 rb2 0.06fF
+C1056 b3 vdd 0.06fF
+C1057 rb1 ad_ck 0.34fF
+C1058 ad_k0 ad_cl_f1x 0.53fF
+C1059 ad_pt0 ad_cl_t4x 0.19fF
+C1060 ad_pg_b2_fx rab2 0.13fF
+C1061 fci_n3 clk 0.33fF
+C1062 rbb3 vdd 0.99fF
+C1063 ad_pz_d2 clk 0.07fF
+C1064 ad_pt1 rcb0 0.44fF
+C1065 dand2_2/a_24_18# rb2 0.00fF
+C1066 ad_k1 rc0 0.22fF
+C1067 fb1_n3 b1 0.17fF
+C1068 ad_pz_d0 clk 0.26fF
+C1069 ad_pg_b0_tx rab0 0.08fF
+C1070 fa0_n3 a0 0.17fF
+C1071 ad_g0 ad_pg_b0_gx 0.37fF
+C1072 ad_k1 ad_g2 0.06fF
+C1073 ad_pt1 dc3_0/a_74_18# 0.01fF
+C1074 s1 s3 0.76fF
+C1075 nand2c_0/a_14_18# clk 0.00fF
+C1076 ad_pt0 ad_cl_f3x 0.07fF
+C1077 dc4_1/a_14_18# ad_k3 0.17fF
+C1078 ad_c3t rcb0 0.25fF
+C1079 ad_g0 dc2_0/a_14_18# 0.12fF
+C1080 fa1_n1 clk 0.22fF
+C1081 dao22_6/a_24_18# rb3 0.01fF
+C1082 fa0_n3 rab0 0.56fF
+C1083 fa1_n3 rab1 0.56fF
+C1084 ad_k3 rb3 0.05fF
+C1085 dc4_1/a_144_18# ad_k3 0.00fF
+C1086 ad_c3f ad_pt3 0.22fF
+C1087 rb0 rab0 0.48fF
+C1088 rbb0 ra0 1.08fF
+C1089 ad_pg_b3_gx vdd 0.39fF
+C1090 fs1_n3 nand2_54/a_14_18# 0.01fF
+C1091 rbb0 ad_pg_b0_kx 0.07fF
+C1092 fa2_n3 fa2_n4 0.26fF
+C1093 ad_k1 ra3 0.06fF
+C1094 fb1_n3 fb1_n2 0.08fF
+C1095 gnd clk 1.14fF
+C1096 ad_k3 rcb0 0.00fF
+C1097 dao22_11/a_54_18# ad_c3t 0.01fF
+C1098 ad_pg_b3_gx ad_g3 0.47fF
+C1099 ad_pt2 dc4_1/a_114_18# 0.00fF
+C1100 ad_pt1 ad_c1f 0.29fF
+C1101 fa3_n3 rbb2 0.01fF
+C1102 ad_cl_f2x rcb0 0.20fF
+C1103 clk fb1_n1 0.22fF
+C1104 ad_c2t gnd 0.21fF
+C1105 rbb2 rab2 0.62fF
+C1106 ad_c1t rcb0 0.05fF
+C1107 ad_pf1 ad_c2f 0.08fF
+C1108 fb3_n3 gnd 0.10fF
+C1109 fb2_n3 nand2_34/a_14_18# 0.01fF
+C1110 ad_pt3 lo1 0.05fF
+C1111 rb1 ad_g1 0.06fF
+C1112 nand2c_0/a_14_18# rab0 0.01fF
+C1113 ad_pt2 dc3_0/a_44_18# 0.01fF
+C1114 fa3_n3 a3 0.17fF
+C1115 rbb1 ad_k1 0.12fF
+C1116 ad_k3 rab3 0.05fF
+C1117 rb3 rcb0 0.06fF
+C1118 rbb3 rc0 0.05fF
+C1119 fc_n4 vdd 1.37fF
+C1120 ad_pg_b2_tx rbb2 0.29fF
+C1121 dao22_7/a_24_18# rab3 0.00fF
+C1122 rbb0 fb2_n3 0.02fF
+C1123 dc4_0/a_114_18# ad_pt2 0.01fF
+C1124 dao22_11/a_14_18# ad_pt2 0.08fF
+C1125 ad_k1 ad_pf1 0.05fF
+C1126 fs1_n2 clk 0.77fF
+C1127 gnd rab0 0.53fF
+C1128 fa0_n2 ra0 0.32fF
+C1129 gnd dc3_0/a_14_18# 0.93fF
+C1130 ad_k1 ad_pg_b1_kx 0.44fF
+C1131 fs3_n2 nand2_63/a_14_18# 0.01fF
+C1132 rb2 vdd 1.67fF
+C1133 fb2_n2 clk 0.43fF
+C1134 fs0_n2 sq0 0.32fF
+C1135 ad_ck vdd 14.99fF
+C1136 fa3_n3 ra1 0.02fF
+C1137 rab0 dao22_1/a_14_18# 0.02fF
+C1138 ad_k2 gnd 0.31fF
+C1139 ra1 rab2 0.05fF
+C1140 rab1 ra2 0.06fF
+C1141 ad_pg_b3_fx ad_pf3 0.36fF
+C1142 ad_c1t ad_c1f 0.17fF
+C1143 dao22_10/a_14_18# ad_pf2 0.06fF
+C1144 a1 vdd 0.06fF
+C1145 ad_g3 rb2 0.06fF
+C1146 rbb1 fb1_n3 0.36fF
+C1147 sqb0 vdd 0.36fF
+C1148 c4 gnd 0.45fF
+C1149 ad_ck ad_g3 0.86fF
+C1150 fa2_n3 ra2 0.22fF
+C1151 ad_cl_f4x c4f 0.24fF
+C1152 ra0 ad_pg_b0_fx 0.23fF
+C1153 rb3 rab3 0.29fF
+C1154 rbb3 ra3 0.39fF
+C1155 rbb0 ad_pg_b0_gx 0.17fF
+C1156 ad_c3f s2 0.00fF
+C1157 cin rab1 0.00fF
+C1158 rb1 dao22_2/a_54_18# 0.03fF
+C1159 ad_pz_pb ad_pz_pbb 1.45fF
+C1160 ad_pg_b2_fx ad_k2 0.05fF
+C1161 clk fa2_n1 0.15fF
+C1162 nand2_19/a_14_18# fb1_n3 0.01fF
+C1163 gnd dc3_1/a_14_18# 0.41fF
+C1164 ad_k0 vdd 2.05fF
+C1165 rcb0 rab3 0.06fF
+C1166 ad_g0 clk 0.06fF
+C1167 ad_g0 dc2_1/a_74_18# 0.00fF
+C1168 ad_cl_t2x vdd 0.47fF
+C1169 s2 fs2_n1 0.16fF
+C1170 dao22_3/a_14_18# rab1 0.02fF
+C1171 ad_pt1 ad_c2f 0.06fF
+C1172 fb3_n3 rbb2 0.01fF
+C1173 a2 vdd 0.06fF
+C1174 ad_c1f rcb0 0.12fF
+C1175 dao22_4/a_14_18# ra2 0.06fF
+C1176 dao22_4/a_54_18# rab2 0.01fF
+C1177 dao22_10/a_24_18# ad_c2f 0.02fF
+C1178 dc1_0/a_14_18# ad_cl_t1x 0.08fF
+C1179 fs3_n3 sqb3 0.59fF
+C1180 s0 vdd 0.82fF
+C1181 nand3_6/a_24_18# ra0 0.01fF
+C1182 ad_g0 ad_c2t 0.03fF
+C1183 ad_pt2 rb2 0.09fF
+C1184 lo2 vdd 0.18fF
+C1185 s2 lo1 0.05fF
+C1186 ad_ck ad_pt2 0.35fF
+C1187 ad_pg_b1_fx ra1 0.23fF
+C1188 rbb1 rbb3 0.05fF
+C1189 ad_pg_b3_gx ra3 0.26fF
+C1190 ad_pz_d6 gnd 0.08fF
+C1191 ad_pz_d4 vdd 0.21fF
+C1192 c4 ad_pf3 0.05fF
+C1193 fci_n4 vdd 1.33fF
+C1194 fs2_n3 gnd 0.10fF
+C1195 rb1 gnd 0.59fF
+C1196 ad_k1 ad_pt1 0.90fF
+C1197 clk ra1 0.05fF
+C1198 ad_g1 vdd 0.61fF
+C1199 ad_pt0 clk 0.06fF
+C1200 dand2_1/a_14_18# rb2 0.00fF
+C1201 rab1 ad_pg_b1_tx 0.10fF
+C1202 rbb0 rab2 0.05fF
+C1203 fa2_n4 ra0 0.00fF
+C1204 ad_k0 ad_pt2 0.18fF
+C1205 rb2 rc0 0.10fF
+C1206 ad_g1 ad_g3 0.12fF
+C1207 ad_k2 rbb2 0.05fF
+C1208 ad_g0 rab0 0.26fF
+C1209 ad_ck rc0 0.71fF
+C1210 ad_k1 ad_c3t 0.41fF
+C1211 ad_pf0 clk 0.04fF
+C1212 ad_g2 rb2 0.06fF
+C1213 ad_g0 dc3_0/a_14_18# 0.22fF
+C1214 ad_k0 dc4_1/a_64_18# 0.01fF
+C1215 ad_pz_d5 clk 0.09fF
+C1216 ad_ck ad_g2 0.40fF
+C1217 ad_pt0 ad_c2t 0.03fF
+C1218 ad_cl_f2x ad_c2f 0.29fF
+C1219 fa3_n3 fa3_n2 0.08fF
+C1220 ad_pt2 s0 0.10fF
+C1221 fs1_n2 fs1_n1 0.37fF
+C1222 ad_pg_b0_tx vdd 0.52fF
+C1223 ad_pt3 s2 0.00fF
+C1224 ad_g0 dc4_0/a_104_18# 0.00fF
+C1225 fb2_n2 fb2_n1 0.53fF
+C1226 ad_ck ad_cl_t1x 0.05fF
+C1227 ad_c3f ad_cl_f3x 0.39fF
+C1228 ad_k0 rc0 0.50fF
+C1229 ad_k1 ad_k3 0.08fF
+C1230 fa0_n3 vdd 1.12fF
+C1231 ad_k0 ad_g2 0.01fF
+C1232 ad_cl_t2x rc0 0.15fF
+C1233 rb2 ra3 0.13fF
+C1234 ad_ck ra3 0.28fF
+C1235 fs0_n1 clk 0.13fF
+C1236 ad_k1 ad_cl_f2x 0.53fF
+C1237 ad_g1 ad_pt2 0.48fF
+C1238 rb0 vdd 1.56fF
+C1239 ad_pg_b1_gx rab3 0.01fF
+C1240 ad_pt0 rab0 0.05fF
+C1241 fa2_n3 ra0 0.05fF
+C1242 fs3_n3 fs3_n2 0.00fF
+C1243 ad_cl_f4x ad_pt3 1.80fF
+C1244 ad_g0 ad_cl_f1x 0.08fF
+C1245 fci_n3 vdd 1.07fF
+C1246 ad_pt0 ad_k2 0.47fF
+C1247 ad_c3f lo0 0.03fF
+C1248 fs0_n3 fs0_n4 0.28fF
+C1249 ad_pz_d5 rab0 0.05fF
+C1250 ad_pz_d2 vdd 0.21fF
+C1251 ad_pz_d0 vdd 0.21fF
+C1252 rbb0 clk 0.05fF
+C1253 ad_pt0 c4 0.41fF
+C1254 ad_k0 ra3 0.06fF
+C1255 fs2_n4 fs2_n1 0.23fF
+C1256 sq3 vdd 0.36fF
+C1257 b0 fb0_n3 0.17fF
+C1258 ra0 ra2 0.06fF
+C1259 ad_pg_b0_kx ra2 0.03fF
+C1260 dao22_9/a_54_18# ad_pt1 0.00fF
+C1261 ad_pt1 dc4_1/a_114_18# 0.02fF
+C1262 rb1 rbb2 0.05fF
+C1263 rbb1 rb2 0.06fF
+C1264 ad_k0 dc3_1/a_114_18# 0.00fF
+C1265 ad_g1 rc0 0.28fF
+C1266 rbb1 ad_ck 0.38fF
+C1267 dand2_0/a_14_18# rb2 0.00fF
+C1268 dao22_11/a_24_18# ad_pt3 0.01fF
+C1269 ad_g1 ad_g2 0.50fF
+C1270 rbb1 dand2_3/a_14_18# 0.02fF
+C1271 clk fa3_n2 0.48fF
+C1272 fa1_n1 vdd 0.36fF
+C1273 rb1 dand2_2/a_14_18# 0.02fF
+C1274 ad_pt0 dc3_1/a_14_18# 0.10fF
+C1275 ad_k1 rcb0 0.31fF
+C1276 ad_ck ad_pf1 0.09fF
+C1277 ad_cl_t4x ad_pt3 0.91fF
+C1278 dand2_4/a_14_18# rb2 0.01fF
+C1279 fb3_n2 clk 0.48fF
+C1280 ad_pg_b1_kx rb2 0.05fF
+C1281 dao22_8/a_14_18# clk 0.08fF
+C1282 ad_ck ad_pg_b1_kx 0.02fF
+C1283 ad_pt0 ad_cl_f1x 0.13fF
+C1284 gnd vdd 15.54fF
+C1285 fa1_n4 clk 0.39fF
+C1286 ad_k3 rbb3 0.05fF
+C1287 ad_g3 gnd 0.18fF
+C1288 ad_pf0 ad_cl_f1x 0.11fF
+C1289 fb3_n3 fb3_n2 0.08fF
+C1290 ad_g1 ra3 0.06fF
+C1291 dc4_1/a_114_18# ad_k3 0.00fF
+C1292 fb1_n1 vdd 0.36fF
+C1293 ad_k0 ad_pf1 0.05fF
+C1294 fb3_n4 b3 0.32fF
+C1295 rbb0 rab0 0.75fF
+C1296 ad_sm_x1x clk 0.06fF
+C1297 ad_k1 rab3 0.05fF
+C1298 ad_pg_b2_fx vdd 1.09fF
+C1299 ad_pf2 dc2_0/a_14_18# 0.05fF
+C1300 dao22_11/a_14_18# ad_c3t 0.12fF
+C1301 fa0_n2 clk 0.67fF
+C1302 ad_pz_d5 ad_pz_d6 0.18fF
+C1303 rb1 ra1 0.71fF
+C1304 ad_pg_b2_fx ad_g3 0.06fF
+C1305 ad_pf1 s0 0.69fF
+C1306 ad_sm_x3x vdd 1.14fF
+C1307 dand2_3/a_24_18# rab1 0.02fF
+C1308 clk fb1_n4 0.39fF
+C1309 rbb1 fci_n4 0.23fF
+C1310 dand2_5/a_14_18# rbb2 0.02fF
+C1311 ad_pt3 lo0 0.03fF
+C1312 fci_n3 rc0 0.22fF
+C1313 fa1_n2 fa1_n1 0.53fF
+C1314 rbb1 ad_g1 0.06fF
+C1315 rbb3 rb3 0.44fF
+C1316 ad_pt2 gnd 1.31fF
+C1317 fs1_n2 vdd 1.13fF
+C1318 ad_pg_b0_gx ra2 0.05fF
+C1319 ad_pf3 vdd 1.15fF
+C1320 fa1_n2 gnd 0.10fF
+C1321 fb2_n2 vdd 1.01fF
+C1322 dand2_3/a_24_18# ra2 0.00fF
+C1323 ad_g1 ad_pf1 0.05fF
+C1324 rbb3 rcb0 0.06fF
+C1325 dao22_4/a_24_18# rb2 0.01fF
+C1326 ad_pt2 dc3_0/a_124_18# 0.01fF
+C1327 dc4_0/a_74_18# ad_pt2 0.01fF
+C1328 ad_pg_b2_gx ra2 0.26fF
+C1329 ad_pg_b2_fx ad_pt2 0.05fF
+C1330 fci_n3 nand2_24/a_14_18# 0.01fF
+C1331 rb0 fb2_n4 0.03fF
+C1332 ad_pt1 ad_ck 0.84fF
+C1333 b2 vdd 0.06fF
+C1334 fa0_n2 rab0 0.22fF
+C1335 fs3_n2 clk 0.67fF
+C1336 ad_sm_x3x ad_pt2 0.06fF
+C1337 rbb2 vdd 1.72fF
+C1338 gnd rc0 0.58fF
+C1339 ad_pg_b3_gx rb3 0.43fF
+C1340 fs0_n2 sqb0 0.22fF
+C1341 fa2_n1 vdd 0.36fF
+C1342 gnd fb1_n2 0.10fF
+C1343 ad_ck ad_c3t 0.11fF
+C1344 ad_g2 gnd 0.19fF
+C1345 rab1 rab2 0.05fF
+C1346 ad_g3 rbb2 0.12fF
+C1347 fb0_n4 fb0_n1 0.13fF
+C1348 ad_g0 vdd 0.60fF
+C1349 fa2_n3 rab2 0.36fF
+C1350 lo3 vdd 0.18fF
+C1351 rab0 ad_pg_b0_fx 0.13fF
+C1352 fb1_n2 fb1_n1 0.53fF
+C1353 rbb3 rab3 1.04fF
+C1354 rb0 dand2_0/a_14_18# 0.02fF
+C1355 ad_g0 ad_g3 0.06fF
+C1356 ad_pt2 ad_pf3 0.26fF
+C1357 ad_k0 ad_pt1 0.99fF
+C1358 fa1_n3 clk 0.38fF
+C1359 fs1_n2 sq1 0.32fF
+C1360 ad_sm_x2x ad_pf2 0.07fF
+C1361 a3 vdd 0.06fF
+C1362 ad_pt1 ad_cl_t2x 0.46fF
+C1363 fb0_n3 fb0_n4 0.26fF
+C1364 rb1 dao22_2/a_14_18# 0.21fF
+C1365 fs2_n1 clk 0.19fF
+C1366 clk fa2_n4 0.76fF
+C1367 ad_pg_b2_fx ad_g2 0.04fF
+C1368 rbb1 fci_n3 0.00fF
+C1369 ad_pg_b1_fx ad_pf2 0.14fF
+C1370 rab2 ra2 1.68fF
+C1371 ad_ck ad_k3 0.28fF
+C1372 ad_pg_b2_kx rab2 0.24fF
+C1373 ad_k0 ad_c3t 0.07fF
+C1374 s0 fs0_n2 0.06fF
+C1375 gnd ra3 0.32fF
+C1376 ad_g0 dc2_1/a_44_18# 0.01fF
+C1377 s2 fs2_n4 0.62fF
+C1378 ad_ck ad_cl_f2x 0.05fF
+C1379 rb1 fb3_n2 0.22fF
+C1380 fs1_n4 gnd 0.16fF
+C1381 dao22_4/a_14_18# rab2 0.09fF
+C1382 ad_ck ad_c1t 0.21fF
+C1383 s2 lo0 0.05fF
+C1384 ad_pg_b2_tx ad_pt3 0.03fF
+C1385 ad_c3t s0 0.09fF
+C1386 ad_pt2 rbb2 0.61fF
+C1387 fb2_n4 gnd 0.10fF
+C1388 ra1 vdd 1.12fF
+C1389 ad_pg_b3_gx rab3 0.05fF
+C1390 ad_pg_b1_fx rab1 0.13fF
+C1391 ad_pt0 vdd 3.73fF
+C1392 ad_g0 ad_pt2 0.71fF
+C1393 ad_k0 ad_k3 0.22fF
+C1394 fs1_n3 gnd 0.16fF
+C1395 ad_pg_b2_tx ra2 0.29fF
+C1396 nand2_31/a_14_18# ra0 0.01fF
+C1397 fb2_n3 ra0 0.05fF
+C1398 ad_ck ad_pz_pb 0.66fF
+C1399 ad_g1 ad_pt1 0.15fF
+C1400 ad_pf0 vdd 2.16fF
+C1401 ad_pf2 ad_c2t 0.37fF
+C1402 ad_pz_d5 vdd 0.21fF
+C1403 ad_k0 ad_cl_f2x 0.16fF
+C1404 ad_ck rb3 0.38fF
+C1405 ad_k2 ad_c3f 0.00fF
+C1406 fc_n3 fc_n2 0.00fF
+C1407 rbb1 gnd 0.26fF
+C1408 gnd fa2_n2 0.10fF
+C1409 ad_g1 ad_c3t 0.00fF
+C1410 ad_c3f c4 0.02fF
+C1411 fa2_n3 clk 0.46fF
+C1412 rb2 rcb0 0.06fF
+C1413 rbb2 rc0 0.05fF
+C1414 ad_ck rcb0 0.86fF
+C1415 ad_g2 rbb2 0.06fF
+C1416 ad_k0 dc4_1/a_14_18# 0.10fF
+C1417 s0 ad_c1t 0.23fF
+C1418 gnd s3 0.48fF
+C1419 ad_pf1 gnd 0.88fF
+C1420 clk fb0_n1 0.22fF
+C1421 ad_pg_b3_tx ad_pt3 0.67fF
+C1422 ad_pg_b0_gx ra0 0.32fF
+C1423 ad_g0 rc0 0.57fF
+C1424 fs1_n4 fs1_n2 0.36fF
+C1425 ad_g0 ad_g2 0.14fF
+C1426 clk ra2 0.00fF
+C1427 ad_g0 dc3_0/a_114_18# 0.00fF
+C1428 ad_pt0 dao22_8/a_24_18# 0.01fF
+C1429 fs0_n1 vdd 0.36fF
+C1430 ad_pt0 ad_pt2 0.24fF
+C1431 fb0_n3 clk 0.38fF
+C1432 ad_g0 dc4_0/a_64_18# 0.01fF
+C1433 rb0 dao22_0/a_54_18# 0.03fF
+C1434 fa1_n2 ra1 0.32fF
+C1435 fb2_n4 fb2_n2 0.34fF
+C1436 fs1_n3 fs1_n2 0.00fF
+C1437 ad_g1 ad_cl_f2x 0.09fF
+C1438 ad_k0 rcb0 0.55fF
+C1439 ad_g0 ad_cl_t1x 0.40fF
+C1440 rb2 rab3 0.69fF
+C1441 rbb2 ra3 0.18fF
+C1442 ad_sm_x3x s3 0.36fF
+C1443 ad_ck rab3 0.02fF
+C1444 ad_sm_x3x ad_pf1 0.05fF
+C1445 fb2_n4 b2 0.32fF
+C1446 fs0_n4 clk 0.35fF
+C1447 rbb0 vdd 0.95fF
+C1448 dand2_3/a_14_18# rab3 0.00fF
+C1449 fa2_n3 rab0 0.02fF
+C1450 fc_n4 fc_n1 0.11fF
+C1451 rc0 ra1 0.06fF
+C1452 ad_ck ad_c1f 0.05fF
+C1453 ad_ck ad_pz_pbb 1.64fF
+C1454 ad_pt0 rc0 1.14fF
+C1455 dao22_10/a_14_18# ad_c2t 0.02fF
+C1456 ad_pf1 ad_pf3 0.13fF
+C1457 ad_pf3 s3 0.00fF
+C1458 b0 fb0_n4 0.32fF
+C1459 ad_pt0 ad_g2 0.08fF
+C1460 dand2_7/a_24_18# rab3 0.02fF
+C1461 fa3_n2 vdd 1.06fF
+C1462 ad_pf0 rc0 0.61fF
+C1463 ad_k0 rab3 0.05fF
+C1464 ad_sm_x2x s2 0.44fF
+C1465 dao22_10/a_54_18# ad_pt2 0.01fF
+C1466 sqb3 vdd 0.36fF
+C1467 ra0 rab2 0.05fF
+C1468 rab0 ra2 0.06fF
+C1469 fb3_n2 vdd 1.01fF
+C1470 ad_k2 ad_pt3 0.25fF
+C1471 dao22_9/a_14_18# ad_pt1 0.09fF
+C1472 rbb1 rbb2 0.05fF
+C1473 ad_k0 dc3_1/a_74_18# 0.01fF
+C1474 ad_g1 rcb0 0.06fF
+C1475 c4 ad_pt3 0.22fF
+C1476 dao22_5/a_24_18# rab2 0.00fF
+C1477 ad_k2 ra2 0.05fF
+C1478 ad_pt0 ad_cl_t1x 0.15fF
+C1479 fa2_n2 fa2_n1 0.53fF
+C1480 ad_k0 ad_c1f 0.09fF
+C1481 fc_n3 nand2_69/a_14_18# 0.01fF
+C1482 ad_k2 ad_pg_b2_kx 0.53fF
+C1483 fa1_n4 vdd 1.38fF
+C1484 ad_g1 dc4_0/a_14_18# 0.13fF
+C1485 ra1 ra3 0.37fF
+C1486 ad_pt1 gnd 0.74fF
+C1487 gnd fs0_n2 0.10fF
+C1488 fa3_n2 fa3_n1 0.53fF
+C1489 s0 ad_c1f 0.09fF
+C1490 ad_g0 ad_pf1 0.05fF
+C1491 s2 clk 0.05fF
+C1492 ad_pt0 dc3_1/a_114_18# 0.02fF
+C1493 ad_sm_x1x vdd 1.14fF
+C1494 ad_pg_b1_gx rb2 0.01fF
+C1495 s3 lo3 0.18fF
+C1496 dand2_5/a_24_18# rab3 0.00fF
+C1497 ad_ck ad_pg_b1_gx 0.03fF
+C1498 fa0_n2 vdd 1.23fF
+C1499 fs0_n3 clk 0.38fF
+C1500 ad_c3t gnd 0.26fF
+C1501 fa0_n3 fa0_n4 0.26fF
+C1502 ad_sm_x0x clk 0.00fF
+C1503 sqb0 sq0 0.09fF
+C1504 ad_g1 rab3 0.05fF
+C1505 dc4_1/a_74_18# ad_k3 0.00fF
+C1506 fb3_n2 fb3_n1 0.53fF
+C1507 fb1_n4 vdd 1.37fF
+C1508 ad_g0 dc2_0/a_74_18# 0.01fF
+C1509 ad_pg_b0_fx vdd 1.09fF
+C1510 dc4_1/a_174_18# ad_k3 0.00fF
+C1511 rb1 rab1 0.39fF
+C1512 rbb1 ra1 0.64fF
+C1513 c4f vdd 0.28fF
+C1514 ad_k3 gnd 0.21fF
+C1515 gnd fa3_n4 0.10fF
+C1516 ad_pz_d6 ra2 0.05fF
+C1517 ad_sm_x3x ad_c3t 0.09fF
+C1518 s0 s1 0.06fF
+C1519 clk ra0 0.35fF
+C1520 fci_n3 rcb0 0.36fF
+C1521 fa1_n4 fa1_n2 0.34fF
+C1522 ad_pt0 ad_pf1 0.05fF
+C1523 fc_n3 clk 0.56fF
+C1524 fb3_n4 gnd 0.10fF
+C1525 ad_c1t gnd 0.50fF
+C1526 vdd Gnd 453.27fF
+C1527 ra2 Gnd 1.76fF
+C1528 rab2 Gnd 1.86fF
+C1529 b1 Gnd 0.45fF
+C1530 ad_cl_f1x Gnd 1.19fF
+C1531 dc1_1/a_14_18# Gnd 0.59fF
+C1532 fb0_n1 Gnd 0.88fF
+C1533 fb0_n2 Gnd 2.07fF
+C1534 fb0_n4 Gnd 1.49fF
+C1535 ad_pg_b1_tx Gnd 0.82fF
+C1536 dao22_2/a_14_18# Gnd 0.72fF
+C1537 ra3 Gnd 2.25fF
+C1538 rab3 Gnd 1.86fF
+C1539 a2 Gnd 0.45fF
+C1540 ad_cl_t1x Gnd 1.21fF
+C1541 dc1_0/a_14_18# Gnd 0.59fF
+C1542 ad_pg_b0_fx Gnd 1.45fF
+C1543 dao22_1/a_14_18# Gnd 0.72fF
+C1544 a3 Gnd 0.45fF
+C1545 fb1_n1 Gnd 0.88fF
+C1546 fb1_n2 Gnd 2.43fF
+C1547 fb1_n4 Gnd 0.15fF
+C1548 sq0 Gnd 0.86fF
+C1549 sqb0 Gnd 1.05fF
+C1550 ra0 Gnd 1.83fF
+C1551 rab0 Gnd 2.04fF
+C1552 lo3 Gnd 0.28fF
+C1553 s3 Gnd 1.42fF
+C1554 ad_pg_b0_tx Gnd 1.09fF
+C1555 dao22_0/a_14_18# Gnd 0.72fF
+C1556 fa2_n1 Gnd 0.88fF
+C1557 fa2_n2 Gnd 1.99fF
+C1558 fa2_n4 Gnd 1.46fF
+C1559 sq2 Gnd 0.88fF
+C1560 sqb2 Gnd 1.06fF
+C1561 a0 Gnd 0.45fF
+C1562 ad_cl_f3x Gnd 1.96fF
+C1563 dc3_1/a_14_18# Gnd 1.02fF
+C1564 lo2 Gnd 0.28fF
+C1565 fa3_n1 Gnd 0.88fF
+C1566 fa3_n2 Gnd 2.39fF
+C1567 fa3_n4 Gnd 1.59fF
+C1568 ra1 Gnd 2.29fF
+C1569 rab1 Gnd 2.06fF
+C1570 clk Gnd 11.29fF
+C1571 ad_cl_t3x Gnd 1.96fF
+C1572 dc3_0/a_14_18# Gnd 1.02fF
+C1573 cq4 Gnd 0.88fF
+C1574 cqb4 Gnd 1.06fF
+C1575 lo1 Gnd 0.28fF
+C1576 s1 Gnd 1.42fF
+C1577 rcb0 Gnd 2.70fF
+C1578 a1 Gnd 0.45fF
+C1579 fs0_n1 Gnd 0.88fF
+C1580 fs0_n2 Gnd 1.93fF
+C1581 fs0_n4 Gnd 1.36fF
+C1582 gnd Gnd 27.41fF
+C1583 fa0_n1 Gnd 0.88fF
+C1584 fa0_n2 Gnd 2.00fF
+C1585 fa0_n4 Gnd 1.48fF
+C1586 lo0 Gnd 0.28fF
+C1587 rb2 Gnd 2.21fF
+C1588 rbb2 Gnd 1.86fF
+C1589 cin Gnd 0.34fF
+C1590 fs2_n1 Gnd 0.88fF
+C1591 fs2_n2 Gnd 2.09fF
+C1592 fs2_n4 Gnd 1.47fF
+C1593 rbb3 Gnd 1.98fF
+C1594 b2 Gnd 0.45fF
+C1595 fa1_n1 Gnd 0.88fF
+C1596 fa1_n2 Gnd 2.43fF
+C1597 fa1_n4 Gnd 1.61fF
+C1598 fc_n1 Gnd 0.88fF
+C1599 fc_n2 Gnd 0.25fF
+C1600 fc_n4 Gnd 1.32fF
+C1601 ad_pz_d6 Gnd 0.75fF
+C1602 b3 Gnd 0.45fF
+C1603 fci_n1 Gnd 0.88fF
+C1604 fci_n2 Gnd 0.87fF
+C1605 fci_n4 Gnd 1.45fF
+C1606 sq1 Gnd 0.88fF
+C1607 sqb1 Gnd 1.06fF
+C1608 ad_pz_d5 Gnd 0.84fF
+C1609 fb2_n1 Gnd 0.88fF
+C1610 fb2_n2 Gnd 2.05fF
+C1611 fb2_n4 Gnd 1.47fF
+C1612 sq3 Gnd 0.88fF
+C1613 sqb3 Gnd 1.06fF
+C1614 ad_pz_pbb Gnd 3.36fF
+C1615 ad_pz_d4 Gnd 0.94fF
+C1616 fb3_n1 Gnd 0.88fF
+C1617 fb3_n2 Gnd 2.36fF
+C1618 fb3_n4 Gnd 0.14fF
+C1619 ad_pz_d3 Gnd 0.94fF
+C1620 fs1_n1 Gnd 0.88fF
+C1621 fs1_n2 Gnd 1.91fF
+C1622 fs1_n4 Gnd 1.37fF
+C1623 ad_pz_d2 Gnd 0.71fF
+C1624 fs3_n1 Gnd 0.88fF
+C1625 fs3_n2 Gnd 2.09fF
+C1626 ad_pz_d1 Gnd 0.94fF
+C1627 ad_pz_d0 Gnd 0.94fF
+C1628 ad_c2f Gnd 1.08fF
+C1629 ad_c2t Gnd 1.18fF
+C1630 fs0_n3 Gnd 1.38fF
+C1631 ad_c1f Gnd 1.03fF
+C1632 fb3_n3 Gnd 0.22fF
+C1633 ad_c1t Gnd 1.18fF
+C1634 fa3_n3 Gnd 1.50fF
+C1635 fb2_n3 Gnd 1.35fF
+C1636 ad_pt3 Gnd 4.55fF
+C1637 ad_cl_f2x Gnd 1.27fF
+C1638 dc2_1/a_14_18# Gnd 0.58fF
+C1639 fa2_n3 Gnd 1.34fF
+C1640 s0 Gnd 1.68fF
+C1641 fci_n3 Gnd 1.40fF
+C1642 ad_cl_t2x Gnd 1.87fF
+C1643 dc2_0/a_14_18# Gnd 0.58fF
+C1644 ad_pg_b3_kx Gnd 1.12fF
+C1645 ad_g3 Gnd 1.15fF
+C1646 c4f Gnd 0.70fF
+C1647 fb1_n3 Gnd 0.44fF
+C1648 ad_pg_b3_gx Gnd 1.39fF
+C1649 ad_pf2 Gnd 1.12fF
+C1650 ad_cl_f4x Gnd 1.68fF
+C1651 dc4_1/a_14_18# Gnd 1.02fF
+C1652 fa1_n3 Gnd 1.71fF
+C1653 ad_pz_pb Gnd 0.91fF
+C1654 ad_pg_b2_kx Gnd 1.55fF
+C1655 ad_pt2 Gnd 4.89fF
+C1656 ad_c3f Gnd 1.16fF
+C1657 fb0_n3 Gnd 1.44fF
+C1658 ad_cl_t4x Gnd 1.98fF
+C1659 dc4_0/a_14_18# Gnd 1.02fF
+C1660 ad_pg_b2_gx Gnd 1.64fF
+C1661 ad_c3t Gnd 1.11fF
+C1662 fa0_n3 Gnd 1.43fF
+C1663 ad_pg_b1_kx Gnd 1.64fF
+C1664 ad_g2 Gnd 0.36fF
+C1665 ad_pg_b1_gx Gnd 0.78fF
+C1666 ad_pg_b0_kx Gnd 0.96fF
+C1667 ad_pf1 Gnd 1.10fF
+C1668 fc_n3 Gnd 1.38fF
+C1669 ad_pg_b0_gx Gnd 1.21fF
+C1670 ad_ck Gnd 11.49fF
+C1671 fs3_n3 Gnd 0.67fF
+C1672 ad_k1 Gnd 1.82fF
+C1673 dao22_9/a_14_18# Gnd 0.72fF
+C1674 fs2_n3 Gnd 1.80fF
+C1675 ad_g1 Gnd 1.92fF
+C1676 ad_sm_x0x Gnd 1.00fF
+C1677 dao22_8/a_14_18# Gnd 0.72fF
+C1678 fs1_n3 Gnd 1.38fF
+C1679 ad_pf0 Gnd 1.25fF
+C1680 ad_pg_b3_fx Gnd 1.45fF
+C1681 dao22_7/a_14_18# Gnd 0.72fF
+C1682 ad_pt0 Gnd 4.15fF
+C1683 dao22_6/a_14_18# Gnd 0.72fF
+C1684 dao22_11/a_14_18# Gnd 0.72fF
+C1685 ad_k0 Gnd 2.23fF
+C1686 rb0 Gnd 2.10fF
+C1687 rbb0 Gnd 1.95fF
+C1688 ad_pg_b2_fx Gnd 1.45fF
+C1689 dao22_5/a_14_18# Gnd 0.72fF
+C1690 ad_sm_x2x Gnd 1.71fF
+C1691 dao22_10/a_14_18# Gnd 0.72fF
+C1692 b0 Gnd 0.45fF
+C1693 ad_g0 Gnd 2.30fF
+C1694 ad_pg_b2_tx Gnd 0.49fF
+C1695 dao22_4/a_14_18# Gnd 0.72fF
+C1696 rb1 Gnd 2.15fF
+C1697 rbb1 Gnd 2.10fF
+C1698 ad_pg_b1_fx Gnd 0.92fF
+C1699 dao22_3/a_14_18# Gnd 0.72fF
+.ends

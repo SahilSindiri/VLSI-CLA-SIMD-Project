@@ -1,0 +1,5 @@
+   fmax sweep post: T=2000 ps -> PASS
+   fmax sweep post: T=800 ps -> FAIL
+   fmax sweep post: T=1400 ps -> PASS
+   fmax sweep post: T=1100 ps -> PASS
+   fmax sweep post: T=950 ps -> FAIL

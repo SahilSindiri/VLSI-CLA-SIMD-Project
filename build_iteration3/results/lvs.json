@@ -1,0 +1,534 @@
+{
+ "dff": {
+  "module": "dff",
+  "devices_sch": 26,
+  "devices_ext": 26,
+  "nets_sch": 17,
+  "nets_ext": 17,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 26,
+  "sizes": {
+   "nmos W=1.44u L=0.18u": [
+    10,
+    10
+   ],
+   "nmos W=2.16u L=0.18u": [
+    3,
+    3
+   ],
+   "pmos W=1.44u L=0.18u": [
+    13,
+    13
+   ]
+  }
+ },
+ "pulse": {
+  "module": "pulse",
+  "devices_sch": 38,
+  "devices_ext": 38,
+  "nets_sch": 14,
+  "nets_ext": 14,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 22,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    7,
+    7
+   ],
+   "nmos W=1.80u L=0.18u": [
+    10,
+    10
+   ],
+   "nmos W=3.60u L=0.18u": [
+    2,
+    2
+   ],
+   "pmos W=1.44u L=0.18u": [
+    7,
+    7
+   ],
+   "pmos W=2.88u L=0.18u": [
+    12,
+    12
+   ]
+  }
+ },
+ "pgbit": {
+  "module": "pgbit",
+  "devices_sch": 34,
+  "devices_ext": 34,
+  "nets_sch": 25,
+  "nets_ext": 25,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 32,
+  "sizes": {
+   "nmos W=1.44u L=0.18u": [
+    3,
+    3
+   ],
+   "nmos W=1.80u L=0.18u": [
+    2,
+    2
+   ],
+   "nmos W=2.16u L=0.18u": [
+    16,
+    16
+   ],
+   "pmos W=0.36u L=0.18u": [
+    4,
+    4
+   ],
+   "pmos W=2.16u L=0.18u": [
+    7,
+    7
+   ],
+   "pmos W=2.88u L=0.18u": [
+    2,
+    2
+   ]
+  }
+ },
+ "gate": {
+  "module": "gate",
+  "devices_sch": 14,
+  "devices_ext": 14,
+  "nets_sch": 12,
+  "nets_ext": 12,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 14,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    5,
+    5
+   ],
+   "nmos W=1.44u L=0.18u": [
+    2,
+    2
+   ],
+   "pmos W=1.44u L=0.18u": [
+    5,
+    5
+   ],
+   "pmos W=2.88u L=0.18u": [
+    2,
+    2
+   ]
+  }
+ },
+ "cla": {
+  "module": "cla",
+  "devices_sch": 108,
+  "devices_ext": 108,
+  "nets_sch": 81,
+  "nets_ext": 81,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 108,
+  "sizes": {
+   "nmos W=1.08u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=1.44u L=0.18u": [
+    22,
+    22
+   ],
+   "nmos W=1.80u L=0.18u": [
+    22,
+    22
+   ],
+   "nmos W=2.16u L=0.18u": [
+    32,
+    32
+   ],
+   "pmos W=0.36u L=0.18u": [
+    8,
+    8
+   ],
+   "pmos W=2.16u L=0.18u": [
+    16,
+    16
+   ]
+  }
+ },
+ "sum4": {
+  "module": "sum4",
+  "devices_sch": 36,
+  "devices_ext": 36,
+  "nets_sch": 39,
+  "nets_ext": 39,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 36,
+  "sizes": {
+   "nmos W=1.44u L=0.18u": [
+    4,
+    4
+   ],
+   "nmos W=2.16u L=0.18u": [
+    20,
+    20
+   ],
+   "pmos W=0.36u L=0.18u": [
+    4,
+    4
+   ],
+   "pmos W=2.16u L=0.18u": [
+    8,
+    8
+   ]
+  }
+ },
+ "pg4": {
+  "module": "pg4",
+  "devices_sch": 136,
+  "devices_ext": 136,
+  "nets_sch": 91,
+  "nets_ext": 91,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 128,
+  "sizes": {
+   "nmos W=1.44u L=0.18u": [
+    12,
+    12
+   ],
+   "nmos W=1.80u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=2.16u L=0.18u": [
+    64,
+    64
+   ],
+   "pmos W=0.36u L=0.18u": [
+    16,
+    16
+   ],
+   "pmos W=2.16u L=0.18u": [
+    28,
+    28
+   ],
+   "pmos W=2.88u L=0.18u": [
+    8,
+    8
+   ]
+  }
+ },
+ "cla4": {
+  "module": "cla4",
+  "devices_sch": 318,
+  "devices_ext": 318,
+  "nets_sch": 188,
+  "nets_ext": 188,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 294,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    7,
+    7
+   ],
+   "nmos W=1.08u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=1.44u L=0.18u": [
+    38,
+    38
+   ],
+   "nmos W=1.80u L=0.18u": [
+    40,
+    40
+   ],
+   "nmos W=2.16u L=0.18u": [
+    116,
+    116
+   ],
+   "nmos W=3.60u L=0.18u": [
+    2,
+    2
+   ],
+   "pmos W=0.36u L=0.18u": [
+    28,
+    28
+   ],
+   "pmos W=1.44u L=0.18u": [
+    7,
+    7
+   ],
+   "pmos W=2.16u L=0.18u": [
+    52,
+    52
+   ],
+   "pmos W=2.88u L=0.18u": [
+    20,
+    20
+   ]
+  }
+ },
+ "ldinv": {
+  "module": "ldinv",
+  "devices_sch": 2,
+  "devices_ext": 2,
+  "nets_sch": 4,
+  "nets_ext": 4,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 2,
+  "sizes": {
+   "nmos W=0.90u L=0.18u": [
+    1,
+    1
+   ],
+   "pmos W=1.80u L=0.18u": [
+    1,
+    1
+   ]
+  }
+ },
+ "add4l": {
+  "module": "add4l",
+  "devices_sch": 326,
+  "devices_ext": 326,
+  "nets_sch": 192,
+  "nets_ext": 192,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 302,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    7,
+    7
+   ],
+   "nmos W=0.90u L=0.18u": [
+    4,
+    4
+   ],
+   "nmos W=1.08u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=1.44u L=0.18u": [
+    38,
+    38
+   ],
+   "nmos W=1.80u L=0.18u": [
+    40,
+    40
+   ],
+   "nmos W=2.16u L=0.18u": [
+    116,
+    116
+   ],
+   "nmos W=3.60u L=0.18u": [
+    2,
+    2
+   ],
+   "pmos W=0.36u L=0.18u": [
+    28,
+    28
+   ],
+   "pmos W=1.44u L=0.18u": [
+    7,
+    7
+   ],
+   "pmos W=1.80u L=0.18u": [
+    4,
+    4
+   ],
+   "pmos W=2.16u L=0.18u": [
+    52,
+    52
+   ],
+   "pmos W=2.88u L=0.18u": [
+    20,
+    20
+   ]
+  }
+ },
+ "top4": {
+  "module": "top4",
+  "devices_sch": 690,
+  "devices_ext": 690,
+  "nets_sch": 365,
+  "nets_ext": 365,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 666,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    7,
+    7
+   ],
+   "nmos W=0.90u L=0.18u": [
+    4,
+    4
+   ],
+   "nmos W=1.08u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=1.44u L=0.18u": [
+    178,
+    178
+   ],
+   "nmos W=1.80u L=0.18u": [
+    40,
+    40
+   ],
+   "nmos W=2.16u L=0.18u": [
+    158,
+    158
+   ],
+   "nmos W=3.60u L=0.18u": [
+    2,
+    2
+   ],
+   "pmos W=0.36u L=0.18u": [
+    28,
+    28
+   ],
+   "pmos W=1.44u L=0.18u": [
+    189,
+    189
+   ],
+   "pmos W=1.80u L=0.18u": [
+    4,
+    4
+   ],
+   "pmos W=2.16u L=0.18u": [
+    52,
+    52
+   ],
+   "pmos W=2.88u L=0.18u": [
+    20,
+    20
+   ]
+  }
+ },
+ "simd8": {
+  "module": "simd8",
+  "devices_sch": 700,
+  "devices_ext": 700,
+  "nets_sch": 387,
+  "nets_ext": 387,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 652,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    36,
+    36
+   ],
+   "nmos W=0.90u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=1.08u L=0.18u": [
+    16,
+    16
+   ],
+   "nmos W=1.44u L=0.18u": [
+    78,
+    78
+   ],
+   "nmos W=1.80u L=0.18u": [
+    80,
+    80
+   ],
+   "nmos W=2.16u L=0.18u": [
+    232,
+    232
+   ],
+   "nmos W=3.60u L=0.18u": [
+    4,
+    4
+   ],
+   "pmos W=0.36u L=0.18u": [
+    56,
+    56
+   ],
+   "pmos W=1.44u L=0.18u": [
+    36,
+    36
+   ],
+   "pmos W=1.80u L=0.18u": [
+    8,
+    8
+   ],
+   "pmos W=2.16u L=0.18u": [
+    104,
+    104
+   ],
+   "pmos W=2.88u L=0.18u": [
+    42,
+    42
+   ]
+  }
+ },
+ "base8": {
+  "module": "base8",
+  "devices_sch": 686,
+  "devices_ext": 686,
+  "nets_sch": 379,
+  "nets_ext": 379,
+  "sizes_match": true,
+  "graph_match": true,
+  "distinct_classes": 638,
+  "sizes": {
+   "nmos W=0.72u L=0.18u": [
+    31,
+    31
+   ],
+   "nmos W=0.90u L=0.18u": [
+    8,
+    8
+   ],
+   "nmos W=1.08u L=0.18u": [
+    16,
+    16
+   ],
+   "nmos W=1.44u L=0.18u": [
+    76,
+    76
+   ],
+   "nmos W=1.80u L=0.18u": [
+    80,
+    80
+   ],
+   "nmos W=2.16u L=0.18u": [
+    232,
+    232
+   ],
+   "nmos W=3.60u L=0.18u": [
+    4,
+    4
+   ],
+   "pmos W=0.36u L=0.18u": [
+    56,
+    56
+   ],
+   "pmos W=1.44u L=0.18u": [
+    31,
+    31
+   ],
+   "pmos W=1.80u L=0.18u": [
+    8,
+    8
+   ],
+   "pmos W=2.16u L=0.18u": [
+    104,
+    104
+   ],
+   "pmos W=2.88u L=0.18u": [
+    40,
+    40
+   ]
+  }
+ }
+}

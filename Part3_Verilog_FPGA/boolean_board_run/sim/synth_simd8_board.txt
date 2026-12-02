@@ -1,0 +1,28 @@
+
+4. Printing statistics.
+
+=== top_simd_scope ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      276 wires
+      467 wire bits
+       42 public wires
+      151 public wire bits
+       16 ports
+       49 port bits
+      271 cells
+       22   $scopeinfo
+        1   BUFG
+       19   CARRY4
+       26   FDCE
+       94   FDRE
+       21   IBUF
+        4   INV
+       20   LUT2
+        9   LUT3
+        8   LUT4
+       14   LUT5
+        5   LUT6
+       28   OBUF
+

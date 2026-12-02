@@ -1,0 +1,162 @@
+.subckt sum4 pt0 pt1 pt2 pt3 pf0 pf1 pf2 pf3 ct0 ct1 ct2 ct3 cf0 cf1 cf2 cf3 ck s0
++ s1 s2 s3 vdd gnd
+M1000 dao22_3/a_54_18# ct3 keep_3/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1001 dao22_3/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=7.776p ps=37.44u
+M1002 keep_3/Y cf3 dao22_3/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1003 dao22_3/a_14_18# pf3 dao22_3/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 keep_3/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=10.1088p ps=50.4u
+M1005 dao22_3/a_24_18# pt3 dao22_3/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 keep_0/Y s0 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1007 keep_1/Y s1 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1008 keep_2/Y s2 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1009 keep_3/Y s3 vdd vdd CMOSP w=0.36u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 s0 keep_0/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1011 s0 keep_0/Y vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1012 s1 keep_1/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1013 s1 keep_1/Y vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1014 s3 keep_3/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1015 s3 keep_3/Y vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1016 s2 keep_2/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1017 s2 keep_2/Y vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1018 dao22_0/a_54_18# ct0 keep_0/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1019 dao22_0/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1020 keep_0/Y cf0 dao22_0/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1021 dao22_0/a_14_18# pf0 dao22_0/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 keep_0/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1023 dao22_0/a_24_18# pt0 dao22_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1024 dao22_1/a_54_18# ct1 keep_1/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1025 dao22_1/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1026 keep_1/Y cf1 dao22_1/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1027 dao22_1/a_14_18# pf1 dao22_1/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 keep_1/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1029 dao22_1/a_24_18# pt1 dao22_1/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1030 dao22_2/a_54_18# ct2 keep_2/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1031 dao22_2/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1032 keep_2/Y cf2 dao22_2/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1033 dao22_2/a_14_18# pf2 dao22_2/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 keep_2/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1035 dao22_2/a_24_18# pt2 dao22_2/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 keep_2/Y ck 0.55fF
+C1 keep_3/Y cf3 0.23fF
+C2 gnd dao22_1/a_14_18# 0.36fF
+C3 keep_0/Y ct0 0.07fF
+C4 s3 gnd 0.11fF
+C5 dao22_2/a_14_18# gnd 0.36fF
+C6 ct1 pf1 0.13fF
+C7 dao22_0/a_14_18# gnd 0.36fF
+C8 keep_1/Y pf1 0.07fF
+C9 keep_0/Y vdd 0.71fF
+C10 ck keep_0/Y 0.54fF
+C11 vdd gnd 0.46fF
+C12 keep_0/Y cf0 0.23fF
+C13 ck gnd 0.05fF
+C14 ck pt1 0.13fF
+C15 ct2 pf2 0.13fF
+C16 ck pt3 0.13fF
+C17 dao22_3/a_14_18# gnd 0.36fF
+C18 ct3 pf3 0.13fF
+C19 pt2 cf2 0.13fF
+C20 vdd s1 0.28fF
+C21 ck pt2 0.13fF
+C22 vdd s2 0.28fF
+C23 pt3 cf3 0.13fF
+C24 ck s2 0.05fF
+C25 keep_1/Y pt1 0.07fF
+C26 keep_3/Y pt3 0.07fF
+C27 vdd s0 0.28fF
+C28 ck pt0 0.13fF
+C29 ck s0 0.05fF
+C30 s1 keep_1/Y 0.34fF
+C31 keep_2/Y pf2 0.07fF
+C32 pt0 cf0 0.13fF
+C33 pf3 keep_3/Y 0.07fF
+C34 cf1 keep_1/Y 0.23fF
+C35 keep_0/Y pf0 0.07fF
+C36 keep_2/Y pt2 0.07fF
+C37 keep_2/Y s2 0.24fF
+C38 vdd s3 0.28fF
+C39 keep_3/Y s3 0.34fF
+C40 ck vdd 0.63fF
+C41 ct3 keep_3/Y 0.07fF
+C42 s1 gnd 0.11fF
+C43 keep_0/Y pt0 0.07fF
+C44 keep_0/Y s0 0.24fF
+C45 keep_3/Y vdd 1.09fF
+C46 vdd keep_1/Y 1.14fF
+C47 ct0 pf0 0.13fF
+C48 s2 gnd 0.11fF
+C49 ck keep_1/Y 0.47fF
+C50 s0 gnd 0.11fF
+C51 cf1 pt1 0.13fF
+C52 ct1 keep_1/Y 0.07fF
+C53 keep_2/Y cf2 0.23fF
+C54 keep_2/Y vdd 0.71fF
+C55 keep_2/Y ct2 0.07fF
+C56 vdd Gnd 46.06fF
+C57 pf2 Gnd 0.16fF
+C58 ct2 Gnd 0.38fF
+C59 cf2 Gnd 0.38fF
+C60 pt2 Gnd 0.38fF
+C61 keep_2/Y Gnd 1.33fF
+C62 dao22_2/a_14_18# Gnd 0.72fF
+C63 pf1 Gnd 0.38fF
+C64 ct1 Gnd 0.38fF
+C65 cf1 Gnd 0.38fF
+C66 pt1 Gnd 0.31fF
+C67 keep_1/Y Gnd 1.48fF
+C68 dao22_1/a_14_18# Gnd 0.72fF
+C69 gnd Gnd 2.52fF
+C70 pf0 Gnd 0.38fF
+C71 ct0 Gnd 0.38fF
+C72 cf0 Gnd 0.38fF
+C73 pt0 Gnd 0.38fF
+C74 keep_0/Y Gnd 1.01fF
+C75 ck Gnd 1.72fF
+C76 dao22_0/a_14_18# Gnd 0.72fF
+C77 s3 Gnd 0.86fF
+C78 s2 Gnd 0.86fF
+C79 s1 Gnd 0.86fF
+C80 s0 Gnd 0.86fF
+C81 pf3 Gnd 0.38fF
+C82 ct3 Gnd 0.38fF
+C83 cf3 Gnd 0.38fF
+C84 pt3 Gnd 0.38fF
+C85 keep_3/Y Gnd 1.48fF
+C86 dao22_3/a_14_18# Gnd 0.72fF
+.ends

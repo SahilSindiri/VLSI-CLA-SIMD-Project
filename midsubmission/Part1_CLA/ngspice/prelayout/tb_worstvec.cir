@@ -1,0 +1,30 @@
+CLA worst vector
+.include TSMC_180nm.txt
+.include add4l.cir
+Vdd vdd 0 1.8
+Xadd a0 a1 a2 a3 b0 b1 b2 b3 c0 s0 s1 s2 s3 c4 vdd 0 add4l
+Va0 a0 0 PWL(0p 1.8)
+Va1 a1 0 PWL(0p 0)
+Va2 a2 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0)
+Va3 a3 0 PWL(0p 1.8)
+Vb0 b0 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0)
+Vb1 b1 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0)
+Vb2 b2 0 PWL(0p 0)
+Vb3 b3 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0)
+Vc0 c0 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0)
+.tran 1p 6n
+.meas tran set1_s0 WHEN v(s0)=0.9 CROSS=LAST FROM=2.0n TO=4.0n
+.meas tran set2_s0 WHEN v(s0)=0.9 CROSS=LAST FROM=4.0n TO=6.0n
+.meas tran set1_s1 WHEN v(s1)=0.9 CROSS=LAST FROM=2.0n TO=4.0n
+.meas tran set2_s1 WHEN v(s1)=0.9 CROSS=LAST FROM=4.0n TO=6.0n
+.meas tran set1_s2 WHEN v(s2)=0.9 CROSS=LAST FROM=2.0n TO=4.0n
+.meas tran set2_s2 WHEN v(s2)=0.9 CROSS=LAST FROM=4.0n TO=6.0n
+.meas tran set1_s3 WHEN v(s3)=0.9 CROSS=LAST FROM=2.0n TO=4.0n
+.meas tran set2_s3 WHEN v(s3)=0.9 CROSS=LAST FROM=4.0n TO=6.0n
+.meas tran set1_c4 WHEN v(c4)=0.9 CROSS=LAST FROM=2.0n TO=4.0n
+.meas tran set2_c4 WHEN v(c4)=0.9 CROSS=LAST FROM=4.0n TO=6.0n
+.control
+run
+plot v(a3)+12 v(b3)+10 v(c4)+8 v(s3)+6 v(s2)+4 v(s1)+2 v(s0) xlimit 1.5n 6n title 'SahilSindiri_2025102065_P1_Q9_worstvec_pre'
+.endc
+.end

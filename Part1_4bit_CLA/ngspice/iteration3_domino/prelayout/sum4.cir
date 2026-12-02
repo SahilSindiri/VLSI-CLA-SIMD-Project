@@ -1,0 +1,32 @@
+.subckt dao22 A1 A2 A3 A4 A5 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 nf gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN2 nf A2 nm1 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN3 nm1 A3 Y gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN4 Y A4 nm2 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN5 nm2 A5 nf gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+.ends
+
+.subckt keep A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=0.36u L=0.18u AS=0.162p AD=0.162p PS=1.62u PD=1.62u
+.ends
+
+.subckt invd A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt sum4 pt0 pt1 pt2 pt3 pf0 pf1 pf2 pf3 ct0 ct1 ct2 ct3 cf0 cf1 cf2 cf3 ck s0 s1 s2 s3 vdd gnd
+Xx0d ck pt0 cf0 ct0 pf0 x0x vdd gnd dao22
+Xx0k s0 x0x vdd gnd keep
+Xx0i x0x s0 vdd gnd invd
+Xx1d ck pt1 cf1 ct1 pf1 x1x vdd gnd dao22
+Xx1k s1 x1x vdd gnd keep
+Xx1i x1x s1 vdd gnd invd
+Xx2d ck pt2 cf2 ct2 pf2 x2x vdd gnd dao22
+Xx2k s2 x2x vdd gnd keep
+Xx2i x2x s2 vdd gnd invd
+Xx3d ck pt3 cf3 ct3 pf3 x3x vdd gnd dao22
+Xx3k s3 x3x vdd gnd keep
+Xx3i x3x s3 vdd gnd invd
+.ends

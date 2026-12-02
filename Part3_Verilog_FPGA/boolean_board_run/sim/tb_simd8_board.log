@@ -1,0 +1,12 @@
+VCD info: dumpfile simd_cla_8bit.vcd opened for output.
+-------------------------------------------------------------------------------------------------------------------
+Edge Time | Mode           | Test Description              | 8-bit Output (cout, sum) | Dual 4-bit View (High | Low)
+-------------------------------------------------------------------------------------------------------------------
+  25000 ns  | 8-Bit (Mode=0) | A=0xFF, B=0x00, Cin=1 (WC)    | cout=1, sum=0x00 (  0)   | N/A [Expected: cout=1, sum=0x00]
+  35000 ns  | SIMD  (Mode=1) | A=0xFF, B=0x00, Cin=1         | cout=0, sum=0xf0         | High:15 (c=0) | Low: 0 (c=1) [Exp: 15 | 0,c=1]
+  45000 ns  | 8-Bit (Mode=0) | A=0x2F, B=0x31, Cin=0         | cout=0, sum=0x60 ( 96)   | N/A [Expected: cout=0, sum=0x60 (96)]
+  55000 ns  | SIMD  (Mode=1) | A=0x2F, B=0x31, Cin=0         | cout=0, sum=0x50         | High: 5 (c=0) | Low: 0 (c=1) [Exp:  5 | 0,c=1]
+  65000 ns  | SIMD  (Mode=1) | A=0x99, B=0x99, Cin=0         | cout=1, sum=0x22         | High: 2 (c=1) | Low: 2 (c=1) [Exp:  2,c=1 | 2,c=1]
+  75000 ns  | 8-Bit (Mode=0) | A=0x99, B=0x99, Cin=0         | cout=1, sum=0x32 ( 50)   | N/A [Expected: cout=1, sum=0x32 (50)]
+-------------------------------------------------------------------------------------------------------------------
+../simd8/SIMD_tb.v:112: $finish called at 86000 (1ps)

@@ -1,0 +1,48 @@
+domino CLA critical path (hint vector)
+.include TSMC_180nm.txt
+.include add4l_ext.cir
+Vdd vdd 0 1.8
+Xadd at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd 0 add4l
+Vclk clk 0 PULSE(0 1.8 1000p 50p 50p 950p 2000p)
+Vat0 at0 0 PWL(0p 1.8)
+Vat1 at1 0 PWL(0p 1.8)
+Vat2 at2 0 PWL(0p 1.8)
+Vat3 at3 0 PWL(0p 1.8)
+Vaf0 af0 0 PWL(0p 0)
+Vaf1 af1 0 PWL(0p 0)
+Vaf2 af2 0 PWL(0p 0)
+Vaf3 af3 0 PWL(0p 0)
+Vbt0 bt0 0 PWL(0p 0)
+Vbt1 bt1 0 PWL(0p 0)
+Vbt2 bt2 0 PWL(0p 0)
+Vbt3 bt3 0 PWL(0p 0)
+Vbf0 bf0 0 PWL(0p 1.8)
+Vbf1 bf1 0 PWL(0p 1.8)
+Vbf2 bf2 0 PWL(0p 1.8)
+Vbf3 bf3 0 PWL(0p 1.8)
+Vc0t c0t 0 PWL(0p 0 5250p 0 5300p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8)
+Vc0f c0f 0 PWL(0p 1.8 5250p 1.8 5300p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0)
+.tran 1p 11000p
+.meas tran ck_c4t TRIG v(xadd.ck) VAL=0.9 RISE=1 TD=5000p TARG v(c4t) VAL=0.9 RISE=1 TD=5000p
+.meas tran c0_c4t TRIG v(c0t) VAL=0.9 RISE=1 TD=5000p TARG v(c4t) VAL=0.9 RISE=1 TD=5000p
+.meas tran ck_s0 TRIG v(xadd.ck) VAL=0.9 RISE=1 TD=7000p TARG v(s0) VAL=0.9 RISE=1 TD=7000p
+.meas tran c0_s0 TRIG v(c0t) VAL=0.9 FALL=1 TD=7000p TARG v(s0) VAL=0.9 RISE=1 TD=7000p
+.meas tran rst_s0 TRIG v(clk) VAL=0.9 RISE=1 TD=4900p TARG v(s0) VAL=0.9 FALL=1 TD=4900p
+.meas tran ck_s1 TRIG v(xadd.ck) VAL=0.9 RISE=1 TD=7000p TARG v(s1) VAL=0.9 RISE=1 TD=7000p
+.meas tran c0_s1 TRIG v(c0t) VAL=0.9 FALL=1 TD=7000p TARG v(s1) VAL=0.9 RISE=1 TD=7000p
+.meas tran rst_s1 TRIG v(clk) VAL=0.9 RISE=1 TD=4900p TARG v(s1) VAL=0.9 FALL=1 TD=4900p
+.meas tran ck_s2 TRIG v(xadd.ck) VAL=0.9 RISE=1 TD=7000p TARG v(s2) VAL=0.9 RISE=1 TD=7000p
+.meas tran c0_s2 TRIG v(c0t) VAL=0.9 FALL=1 TD=7000p TARG v(s2) VAL=0.9 RISE=1 TD=7000p
+.meas tran rst_s2 TRIG v(clk) VAL=0.9 RISE=1 TD=4900p TARG v(s2) VAL=0.9 FALL=1 TD=4900p
+.meas tran ck_s3 TRIG v(xadd.ck) VAL=0.9 RISE=1 TD=7000p TARG v(s3) VAL=0.9 RISE=1 TD=7000p
+.meas tran c0_s3 TRIG v(c0t) VAL=0.9 FALL=1 TD=7000p TARG v(s3) VAL=0.9 RISE=1 TD=7000p
+.meas tran rst_s3 TRIG v(clk) VAL=0.9 RISE=1 TD=4900p TARG v(s3) VAL=0.9 FALL=1 TD=4900p
+.meas tran rst_c4t TRIG v(clk) VAL=0.9 RISE=1 TD=6900p TARG v(c4t) VAL=0.9 FALL=1 TD=6900p
+.meas tran pre_win TRIG v(xadd.ck) VAL=0.9 FALL=1 TD=5000p TARG v(xadd.ck) VAL=0.9 RISE=1 TD=5000p
+.meas tran clk_ck TRIG v(clk) VAL=0.9 RISE=1 TD=4900p TARG v(xadd.ck) VAL=0.9 RISE=1 TD=5000p
+.meas tran clk_ckf TRIG v(clk) VAL=0.9 RISE=1 TD=4900p TARG v(xadd.ck) VAL=0.9 FALL=1 TD=4900p
+.control
+run
+write tb_critical.raw
+.endc
+.end

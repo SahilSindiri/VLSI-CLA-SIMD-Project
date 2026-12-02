@@ -1,0 +1,10 @@
+   fmax sweep pre: T=2000 ps -> PASS
+   fmax sweep pre: T=800 ps -> FAIL
+   fmax sweep pre: T=1400 ps -> PASS
+   fmax sweep pre: T=1100 ps -> FAIL
+   fmax sweep pre: T=1250 ps -> PASS
+   fmax sweep pre: T=1180 ps -> PASS
+   fmax sweep pre: T=1140 ps -> FAIL
+   fmax sweep pre: T=1160 ps -> PASS
+   fmax sweep pre: T=1150 ps -> FAIL
+fmax_sweep_pre {"T_min": 1.16e-09, "f_max": 862068965.5172415, "tried": {"800": false, "1100": false, "1140": false, "1150": false, "1160": true, "1180": true, "1250": true, "1400": true, "2000": true}}

@@ -1,0 +1,33 @@
+{
+  "board": "Real Digital Boolean, AMD Spartan-7 XC7S50-1CSGA324C, 100 MHz oscillator",
+  "designs": {
+    "cla4": {"top": "top_cla4_scope_direct", "files": ["4-BitCLA.v", "top_cla4_scope.v", "boolean.xdc"]},
+    "simd8": {"top": "top_simd_scope", "files": ["SIMD.v", "top_simd_scope.v", "boolean_simd_clean.xdc"]}
+  },
+  "simulation": {
+    "user_tb_cla4": {"cases": 6, "pass": 6},
+    "user_tb_simd8": {"cases": 6, "pass": 6},
+    "exhaustive_cla4_core": {"vectors": 512, "errors": 0},
+    "exhaustive_simd8_core": {"vectors": 262144, "errors": 0},
+    "board_top_cla4": {"checks": 7, "errors": 0, "latency_clocks": 2},
+    "board_top_simd8": {"checks": 5, "errors": 0, "latency_clocks": 2}
+  },
+  "yosys_xc7_estimate": {
+    "cla4": {"LUT": 17, "FF": 31, "CARRY4": 4, "IBUF": 21, "OBUF": 23, "BUFG": 1, "adder_lut_levels": 2},
+    "simd8": {"LUT": 56, "FF": 120, "CARRY4": 19, "IBUF": 21, "OBUF": 28, "BUFG": 1, "adder_lut_levels": 3}
+  },
+  "hardware": {
+    "photo2_mode0": {"a": "0x06", "b": "0x11", "cin": 0, "mode": 0, "expected_sum": "0x17", "leds_sum": "0x17", "pass": true},
+    "photo3_mode1_cin0": {"a": "0x08", "b": "0x01", "cin": 0, "mode": 1, "expected_sum": "0x09", "leds_sum": "0x09", "pass": true},
+    "scope": {
+      "photo1_delay_sync_to_sum_ns": 19.9,
+      "photo4_delay_sync_to_sum_ns": "2?.3 (second digit blurred, 21 to 29)",
+      "sync_frequency_Hz": 762.95,
+      "sync_frequency_expected_Hz": 762.939,
+      "half_period_us": -655.3,
+      "half_period_expected_us": 655.36,
+      "output_pk_pk_V": 3.54
+    }
+  },
+  "vivado_reports_returned": false
+}

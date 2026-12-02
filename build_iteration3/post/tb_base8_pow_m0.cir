@@ -1,0 +1,158 @@
+base8 power (domino)
+.include TSMC_180nm.txt
+.include base8_ext.cir
+Vdd vdd 0 1.8
+X1 a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 c0 clk s0 s1 s2 s3 s4 s5 s6 s7 c8 vdd 0 base8
+Vclk clk 0 PULSE(0 1.8 1140p 50p 50p 1090p 2280p)
+Va0 a0 0 PWL(0p 1.8 5950p 1.8 6000p 0 8230p 0 8280p 1.8 10510p 1.8 10560p 0 15070p 0
++ 15120p 1.8 21910p 1.8 21960p 0 24190p 0 24240p 1.8)
+Va1 a1 0 PWL(0p 1.8 10510p 1.8 10560p 0 17350p 0 17400p 1.8 24190p 1.8 24240p 0 26470p 0
++ 26520p 1.8)
+Va2 a2 0 PWL(0p 1.8 12790p 1.8 12840p 0 15070p 0 15120p 1.8 24190p 1.8 24240p 0 26470p 0
++ 26520p 1.8)
+Va3 a3 0 PWL(0p 0 5950p 0 6000p 1.8 10510p 1.8 10560p 0 12790p 0 12840p 1.8 15070p 1.8
++ 15120p 0 21910p 0 21960p 1.8 24190p 1.8 24240p 0 26470p 0 26520p 1.8)
+Va4 a4 0 PWL(0p 0 5950p 0 6000p 1.8 10510p 1.8 10560p 0 15070p 0 15120p 1.8 17350p 1.8
++ 17400p 0 21910p 0 21960p 1.8 24190p 1.8 24240p 0)
+Va5 a5 0 PWL(0p 1.8 5950p 1.8 6000p 0 10510p 0 10560p 1.8 12790p 1.8 12840p 0 17350p 0
++ 17400p 1.8 19630p 1.8 19680p 0 24190p 0 24240p 1.8 26470p 1.8 26520p 0)
+Va6 a6 0 PWL(0p 1.8 15070p 1.8 15120p 0 17350p 0 17400p 1.8 19630p 1.8 19680p 0 24190p 0
++ 24240p 1.8 26470p 1.8 26520p 0)
+Va7 a7 0 PWL(0p 1.8 5950p 1.8 6000p 0 10510p 0 10560p 1.8 12790p 1.8 12840p 0 17350p 0
++ 17400p 1.8 19630p 1.8 19680p 0)
+Vb0 b0 0 PWL(0p 0 3670p 0 3720p 1.8 8230p 1.8 8280p 0 10510p 0 10560p 1.8 12790p 1.8
++ 12840p 0 24190p 0 24240p 1.8)
+Vb1 b1 0 PWL(0p 1.8 3670p 1.8 3720p 0 5950p 0 6000p 1.8 8230p 1.8 8280p 0 10510p 0
++ 10560p 1.8 17350p 1.8 17400p 0 21910p 0 21960p 1.8 26470p 1.8 26520p 0)
+Vb2 b2 0 PWL(0p 1.8 3670p 1.8 3720p 0 12790p 0 12840p 1.8 15070p 1.8 15120p 0 26470p 0
++ 26520p 1.8)
+Vb3 b3 0 PWL(0p 1.8 3670p 1.8 3720p 0 10510p 0 10560p 1.8 17350p 1.8 17400p 0 24190p 0
++ 24240p 1.8)
+Vb4 b4 0 PWL(0p 0 5950p 0 6000p 1.8 12790p 1.8 12840p 0 17350p 0 17400p 1.8 19630p 1.8
++ 19680p 0 21910p 0 21960p 1.8 26470p 1.8 26520p 0)
+Vb5 b5 0 PWL(0p 1.8 10510p 1.8 10560p 0 12790p 0 12840p 1.8 15070p 1.8 15120p 0 19630p 0
++ 19680p 1.8 21910p 1.8 21960p 0 24190p 0 24240p 1.8)
+Vb6 b6 0 PWL(0p 1.8 8230p 1.8 8280p 0 15070p 0 15120p 1.8 19630p 1.8 19680p 0 24190p 0
++ 24240p 1.8)
+Vb7 b7 0 PWL(0p 1.8 3670p 1.8 3720p 0 5950p 0 6000p 1.8 8230p 1.8 8280p 0 10510p 0
++ 10560p 1.8 12790p 1.8 12840p 0 15070p 0 15120p 1.8 17350p 1.8 17400p 0 26470p 0
++ 26520p 1.8)
+Vc0 c0 0 PWL(0p 0 3670p 0 3720p 1.8 5950p 1.8 6000p 0 8230p 0 8280p 1.8 10510p 1.8 10560p 0
++ 12790p 0 12840p 1.8 15070p 1.8 15120p 0 17350p 0 17400p 1.8 19630p 1.8 19680p 0 21910p 0
++ 21960p 1.8 24190p 1.8 24240p 0 26470p 0 26520p 1.8)
+.tran 1p 26220p
+.meas tran iavg AVG i(Vdd) FROM=3420p TO=26220p
+.meas tran pavg PARAM='-1.8*iavg'
+.meas tran s0_0 FIND v(s0) AT=3390p
+.meas tran s1_0 FIND v(s1) AT=3390p
+.meas tran s2_0 FIND v(s2) AT=3390p
+.meas tran s3_0 FIND v(s3) AT=3390p
+.meas tran s4_0 FIND v(s4) AT=3390p
+.meas tran s5_0 FIND v(s5) AT=3390p
+.meas tran s6_0 FIND v(s6) AT=3390p
+.meas tran s7_0 FIND v(s7) AT=3390p
+.meas tran c8_0 FIND v(c8) AT=3390p
+.meas tran s0_1 FIND v(s0) AT=5670p
+.meas tran s1_1 FIND v(s1) AT=5670p
+.meas tran s2_1 FIND v(s2) AT=5670p
+.meas tran s3_1 FIND v(s3) AT=5670p
+.meas tran s4_1 FIND v(s4) AT=5670p
+.meas tran s5_1 FIND v(s5) AT=5670p
+.meas tran s6_1 FIND v(s6) AT=5670p
+.meas tran s7_1 FIND v(s7) AT=5670p
+.meas tran c8_1 FIND v(c8) AT=5670p
+.meas tran s0_2 FIND v(s0) AT=7950p
+.meas tran s1_2 FIND v(s1) AT=7950p
+.meas tran s2_2 FIND v(s2) AT=7950p
+.meas tran s3_2 FIND v(s3) AT=7950p
+.meas tran s4_2 FIND v(s4) AT=7950p
+.meas tran s5_2 FIND v(s5) AT=7950p
+.meas tran s6_2 FIND v(s6) AT=7950p
+.meas tran s7_2 FIND v(s7) AT=7950p
+.meas tran c8_2 FIND v(c8) AT=7950p
+.meas tran s0_3 FIND v(s0) AT=10230p
+.meas tran s1_3 FIND v(s1) AT=10230p
+.meas tran s2_3 FIND v(s2) AT=10230p
+.meas tran s3_3 FIND v(s3) AT=10230p
+.meas tran s4_3 FIND v(s4) AT=10230p
+.meas tran s5_3 FIND v(s5) AT=10230p
+.meas tran s6_3 FIND v(s6) AT=10230p
+.meas tran s7_3 FIND v(s7) AT=10230p
+.meas tran c8_3 FIND v(c8) AT=10230p
+.meas tran s0_4 FIND v(s0) AT=12510p
+.meas tran s1_4 FIND v(s1) AT=12510p
+.meas tran s2_4 FIND v(s2) AT=12510p
+.meas tran s3_4 FIND v(s3) AT=12510p
+.meas tran s4_4 FIND v(s4) AT=12510p
+.meas tran s5_4 FIND v(s5) AT=12510p
+.meas tran s6_4 FIND v(s6) AT=12510p
+.meas tran s7_4 FIND v(s7) AT=12510p
+.meas tran c8_4 FIND v(c8) AT=12510p
+.meas tran s0_5 FIND v(s0) AT=14790p
+.meas tran s1_5 FIND v(s1) AT=14790p
+.meas tran s2_5 FIND v(s2) AT=14790p
+.meas tran s3_5 FIND v(s3) AT=14790p
+.meas tran s4_5 FIND v(s4) AT=14790p
+.meas tran s5_5 FIND v(s5) AT=14790p
+.meas tran s6_5 FIND v(s6) AT=14790p
+.meas tran s7_5 FIND v(s7) AT=14790p
+.meas tran c8_5 FIND v(c8) AT=14790p
+.meas tran s0_6 FIND v(s0) AT=17070p
+.meas tran s1_6 FIND v(s1) AT=17070p
+.meas tran s2_6 FIND v(s2) AT=17070p
+.meas tran s3_6 FIND v(s3) AT=17070p
+.meas tran s4_6 FIND v(s4) AT=17070p
+.meas tran s5_6 FIND v(s5) AT=17070p
+.meas tran s6_6 FIND v(s6) AT=17070p
+.meas tran s7_6 FIND v(s7) AT=17070p
+.meas tran c8_6 FIND v(c8) AT=17070p
+.meas tran s0_7 FIND v(s0) AT=19350p
+.meas tran s1_7 FIND v(s1) AT=19350p
+.meas tran s2_7 FIND v(s2) AT=19350p
+.meas tran s3_7 FIND v(s3) AT=19350p
+.meas tran s4_7 FIND v(s4) AT=19350p
+.meas tran s5_7 FIND v(s5) AT=19350p
+.meas tran s6_7 FIND v(s6) AT=19350p
+.meas tran s7_7 FIND v(s7) AT=19350p
+.meas tran c8_7 FIND v(c8) AT=19350p
+.meas tran s0_8 FIND v(s0) AT=21630p
+.meas tran s1_8 FIND v(s1) AT=21630p
+.meas tran s2_8 FIND v(s2) AT=21630p
+.meas tran s3_8 FIND v(s3) AT=21630p
+.meas tran s4_8 FIND v(s4) AT=21630p
+.meas tran s5_8 FIND v(s5) AT=21630p
+.meas tran s6_8 FIND v(s6) AT=21630p
+.meas tran s7_8 FIND v(s7) AT=21630p
+.meas tran c8_8 FIND v(c8) AT=21630p
+.meas tran s0_9 FIND v(s0) AT=23910p
+.meas tran s1_9 FIND v(s1) AT=23910p
+.meas tran s2_9 FIND v(s2) AT=23910p
+.meas tran s3_9 FIND v(s3) AT=23910p
+.meas tran s4_9 FIND v(s4) AT=23910p
+.meas tran s5_9 FIND v(s5) AT=23910p
+.meas tran s6_9 FIND v(s6) AT=23910p
+.meas tran s7_9 FIND v(s7) AT=23910p
+.meas tran c8_9 FIND v(c8) AT=23910p
+.meas tran s0_10 FIND v(s0) AT=26190p
+.meas tran s1_10 FIND v(s1) AT=26190p
+.meas tran s2_10 FIND v(s2) AT=26190p
+.meas tran s3_10 FIND v(s3) AT=26190p
+.meas tran s4_10 FIND v(s4) AT=26190p
+.meas tran s5_10 FIND v(s5) AT=26190p
+.meas tran s6_10 FIND v(s6) AT=26190p
+.meas tran s7_10 FIND v(s7) AT=26190p
+.meas tran c8_10 FIND v(c8) AT=26190p
+.meas tran s0_11 FIND v(s0) AT=28470p
+.meas tran s1_11 FIND v(s1) AT=28470p
+.meas tran s2_11 FIND v(s2) AT=28470p
+.meas tran s3_11 FIND v(s3) AT=28470p
+.meas tran s4_11 FIND v(s4) AT=28470p
+.meas tran s5_11 FIND v(s5) AT=28470p
+.meas tran s6_11 FIND v(s6) AT=28470p
+.meas tran s7_11 FIND v(s7) AT=28470p
+.meas tran c8_11 FIND v(c8) AT=28470p
+.control
+run
+write tb_base8_pow_m0.raw
+.endc
+.end

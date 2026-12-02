@@ -1,0 +1,12 @@
+CLA4 core exhaustive: 512 vectors, 0 errors
+Board top level (scope mode, sync on PmodB pin 1):
+  3 + 4 + 0 -> {cout,sum} = 7, latency 2 clock edges (20 ns)
+  15 + 0 + 1 -> {cout,sum} = 16, latency 2 clock edges (20 ns)
+  7 + 8 + 0 -> {cout,sum} = 15, latency 2 clock edges (20 ns)
+  9 + 9 + 0 -> {cout,sum} = 18, latency 2 clock edges (20 ns)
+  15 + 15 + 1 -> {cout,sum} = 31, latency 2 clock edges (20 ns)
+  0 + 0 + 1 -> {cout,sum} = 1, latency 2 clock edges (20 ns)
+  hold mode: LED[4:0] = 17 (expected 17)
+Board top level: 7 checks, 0 errors
+TOTAL: 0 errors
+tb_board_check_cla4.v:63: $finish called at 13496000 (1ps)

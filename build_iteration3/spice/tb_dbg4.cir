@@ -1,0 +1,33 @@
+dbg pulsed
+.include TSMC_180nm.txt
+.include add4l.cir
+Vdd vdd 0 1.8
+Xa at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd 0 add4l
+.param vc0=0
+Vat0 at0 0 1.8
+Vat1 at1 0 1.8
+Vat2 at2 0 1.8
+Vat3 at3 0 1.8
+Vaf0 af0 0 0
+Vaf1 af1 0 0
+Vaf2 af2 0 0
+Vaf3 af3 0 0
+Vbt0 bt0 0 0
+Vbt1 bt1 0 0
+Vbt2 bt2 0 0
+Vbt3 bt3 0 0
+Vbf0 bf0 0 1.8
+Vbf1 bf1 0 1.8
+Vbf2 bf2 0 1.8
+Vbf3 bf3 0 1.8
+Vc0t c0t 0 PULSE(0 1.8 1.15n 50p 50p 1.9n 4n)
+Vc0f c0f 0 PULSE(1.8 0 1.15n 50p 50p 1.9n 4n)
+Vclk clk 0 PULSE(0 1.8 1n 50p 50p 0.95n 2n)
+.tran 1p 5n
+.meas tran ck_fall TRIG v(clk) VAL=0.9 RISE=1 TARG v(xa.xad.ck) VAL=0.9 FALL=1
+.meas tran ck_rise TRIG v(clk) VAL=0.9 RISE=1 TARG v(xa.xad.ck) VAL=0.9 RISE=1 TD=1.03n
+.meas tran ckr_c4t TRIG v(xa.xad.ck) VAL=0.9 RISE=1 TD=1.03n TARG v(c4t) VAL=0.9 RISE=1 TD=1.03n
+.meas tran ckr_s3 TRIG v(xa.xad.ck) VAL=0.9 RISE=1 TD=3.03n TARG v(s3) VAL=0.9 RISE=1 TD=3.03n
+.meas tran clk_s3 TRIG v(clk) VAL=0.9 RISE=2 TARG v(s3) VAL=0.9 RISE=1 TD=3.03n
+.meas tran clk_c4t TRIG v(clk) VAL=0.9 RISE=1 TARG v(c4t) VAL=0.9 RISE=1 TD=1.03n
+.end

@@ -1,0 +1,7 @@
+f8_post {"tpd8": 2.1068591e-09, "tsu": 1.64e-10, "th": 8e-12, "Tc": 2.28e-09, "f": 438596491.2280702}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q4_power_base8_m0_post.png 1400 974
+pow_base8_m0_post {"pavg": 0.005498775, "Tc": 2.28e-09, "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q4_power_simd8_m0_post.png 1400 974
+pow_simd8_m0_post {"pavg": 0.0055494882, "Tc": 2.28e-09, "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q4_power_simd8_m1_post.png 1400 974
+pow_simd8_m1_post {"pavg": 0.0054116442, "Tc": 2.28e-09, "ok": true}

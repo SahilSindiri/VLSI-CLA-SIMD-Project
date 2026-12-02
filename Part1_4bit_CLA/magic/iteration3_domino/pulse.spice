@@ -1,0 +1,133 @@
+* NGSPICE file created from pulse.ext - technology: scmos
+
+.subckt pulse clk ck vdd gnd
+M1000 nand2c_0/a_14_18# inv_6/Y gnd Gnd nfet w=3.6u l=0.18u
++  ad=2.592p pd=8.64u as=11.1456p ps=51.12u
+M1001 vdd clk invc_1/A2 vdd pfet w=2.88u l=0.18u
++  ad=18.9216p pd=77.4u as=2.0736p ps=7.2u
+M1002 invc_1/A2 inv_6/Y vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 invc_1/A2 clk nand2c_0/a_14_18# Gnd nfet w=3.6u l=0.18u
++  ad=1.944p pd=8.28u as=0p ps=0u
+M1004 inv_0/Y clk gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1005 inv_0/Y clk vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1006 inv_1/Y inv_0/Y gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1007 inv_1/Y inv_0/Y vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1008 inv_2/Y inv_1/Y gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1009 inv_2/Y inv_1/Y vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1010 inv_3/Y inv_2/Y gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1011 inv_3/Y inv_2/Y vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1012 invc_1/Y invc_1/A2 vdd vdd pfet w=2.88u l=0.18u
++  ad=11.4048p pd=30.96u as=0p ps=0u
+M1013 vdd invc_1/A2 invc_1/Y vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1014 invc_1/Y invc_1/A2 gnd Gnd nfet w=1.8u l=0.18u
++  ad=7.128p pd=22.32u as=0p ps=0u
+M1015 gnd invc_1/A2 invc_1/Y Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1016 inv_4/Y inv_3/Y gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1017 inv_4/Y inv_3/Y vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1018 invc_1/Y invc_1/A2 vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1019 vdd invc_1/A2 invc_1/Y vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1020 invc_1/Y invc_1/A2 gnd Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1021 gnd invc_1/A2 invc_1/Y Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 inv_5/Y inv_4/Y gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1023 inv_5/Y inv_4/Y vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1024 ck invc_1/Y vdd vdd pfet w=2.88u l=0.18u
++  ad=17.1072p pd=46.44u as=0p ps=0u
+M1025 vdd invc_1/Y ck vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1026 ck invc_1/Y gnd Gnd nfet w=1.8u l=0.18u
++  ad=10.692p pd=33.48u as=0p ps=0u
+M1027 gnd invc_1/Y ck Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1028 inv_6/Y inv_5/Y gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1029 inv_6/Y inv_5/Y vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1030 ck invc_1/Y vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1031 vdd invc_1/Y ck vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1032 ck invc_1/Y gnd Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1033 gnd invc_1/Y ck Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1034 ck invc_1/Y vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1035 vdd invc_1/Y ck vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1036 ck invc_1/Y gnd Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1037 gnd invc_1/Y ck Gnd nfet w=1.8u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 inv_5/Y inv_6/Y 0.18fF
+C1 gnd inv_6/Y 0.08fF
+C2 clk inv_3/Y 0.09fF
+C3 vdd clk 0.13fF
+C4 inv_5/Y gnd 0.05fF
+C5 inv_1/Y gnd 0.05fF
+C6 vdd inv_6/Y 0.21fF
+C7 vdd inv_5/Y 0.21fF
+C8 invc_1/Y invc_1/A2 1.31fF
+C9 clk inv_2/Y 0.04fF
+C10 gnd inv_3/Y 0.05fF
+C11 vdd inv_1/Y 0.21fF
+C12 vdd gnd 0.19fF
+C13 nand2c_0/a_14_18# clk 0.00fF
+C14 invc_1/Y ck 2.41fF
+C15 vdd inv_3/Y 0.21fF
+C16 ck invc_1/A2 0.82fF
+C17 inv_1/Y inv_2/Y 0.18fF
+C18 clk inv_4/Y 0.09fF
+C19 gnd inv_2/Y 0.05fF
+C20 clk invc_1/A2 0.32fF
+C21 inv_3/Y inv_2/Y 0.18fF
+C22 clk inv_0/Y 0.26fF
+C23 vdd inv_2/Y 0.21fF
+C24 inv_5/Y inv_4/Y 0.18fF
+C25 gnd inv_4/Y 0.05fF
+C26 invc_1/Y gnd 0.27fF
+C27 gnd invc_1/A2 0.10fF
+C28 inv_3/Y inv_4/Y 0.18fF
+C29 inv_1/Y inv_0/Y 0.18fF
+C30 vdd inv_4/Y 0.21fF
+C31 inv_0/Y gnd 0.05fF
+C32 vdd invc_1/Y 1.76fF
+C33 gnd ck 0.41fF
+C34 vdd invc_1/A2 1.63fF
+C35 vdd inv_0/Y 0.21fF
+C36 clk inv_6/Y 0.22fF
+C37 vdd ck 1.21fF
+C38 clk inv_5/Y 0.09fF
+C39 clk inv_1/Y 0.09fF
+C40 vdd Gnd 35.10fF
+C41 inv_6/Y Gnd 0.75fF
+C42 ck Gnd 1.59fF
+C43 inv_5/Y Gnd 0.92fF
+C44 inv_4/Y Gnd 0.94fF
+C45 invc_1/Y Gnd 3.39fF
+C46 inv_3/Y Gnd 0.94fF
+C47 inv_2/Y Gnd 0.76fF
+C48 inv_1/Y Gnd 0.94fF
+C49 gnd Gnd 2.13fF
+C50 inv_0/Y Gnd 0.94fF
+C51 clk Gnd 1.20fF
+C52 invc_1/A2 Gnd 2.91fF
+.ends

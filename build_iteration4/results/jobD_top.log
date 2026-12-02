@@ -1,0 +1,16 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q6_full_pre.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q6_clk_to_sum_pre.png 1400 974
+pre {'Tc': 4e-09, 'got': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'exp': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'ok': True} {'ab_s0': 3.4190000000000024e-10, 'c0_s0': 2.4850000000000054e-10, 'c0_s1': 3.8710000000000087e-10, 'ab_s2': 6.413000000000003e-10, 'c0_s2': 4.1599999999999856e-10, 'ab_s3': 8.757999999999998e-10, 'c0_s3': 4.4689999999999853e-10, 'ab_c4': 4.4540000000000014e-10, 'c0_c4': 3.434000000000003e-10, 'max': 8.757999999999998e-10}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q8_full_post.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q8_clk_to_sum_post.png 1400 974
+post {'Tc': 4e-09, 'got': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'exp': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'ok': True} {'ab_s0': 3.8510000000000025e-10, 'c0_s0': 2.8719999999999876e-10, 'c0_s1': 4.4529999999999804e-10, 'c0_s2': 4.828000000000009e-10, 'ab_s3': 9.768000000000002e-10, 'c0_s3': 4.968000000000002e-10, 'ab_c4': 4.590999999999998e-10, 'c0_c4': 3.8030000000000043e-10, 'max': 9.768000000000002e-10}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q10_fmax_verified_post.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q10_formula_fmax_post.png 1400 974
+numbers {'pre': {'tsu': 7.6e-11, 'th': 2.4e-11, 'tcq': 1.30547e-10, 'tpd_hint': 2.678726e-10, 'tpd_true': 7.097599999999999e-10, 'f_hint': 2718332379.1986685, 'f_true': 1234933807.5479155, 'T_sim': 9.6e-10, 'f_sim': 1041666666.6666666}, 'post': {'tsu': 8.799999999999999e-11, 'th': 2.4e-11, 'tcq': 1.42257e-10, 'tpd_hint': 2.82869e-10, 'tpd_true': 7.839199999999999e-10, 'f_hint': 2532485457.202262, 'f_true': 1116171086.70417, 'T_sim': 1.07e-09, 'f_sim': 934579439.2523364}}
+fmax_verify_post {'Tc': 1.07e-09, 'got': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'exp': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'ok': True}
+fmax_formula_true_post {'Tc': 9e-10, 'got': [0, 9, 17, 16, 15, 16, 18, 16, 15, 31], 'exp': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'ok': False}
+fmax_formula_hint_post {'Tc': 3.9e-10, 'got': [31, 0, 0, 17, 3, 14, 17, 18, 9, 15], 'exp': [0, 9, 25, 16, 15, 16, 18, 16, 15, 31], 'ok': False}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q11_power_pre.png 1400 974
+power pre {'Tc': 9.6e-10, 'pavg': 0.0027488105999999997, 'ok': True, 'vec': [(7, 4, 1), (15, 2, 0), (15, 8, 0), (6, 15, 1), (12, 4, 0), (4, 12, 0), (2, 5, 0), (9, 0, 1), (15, 12, 1), (12, 14, 0), (11, 3, 0), (4, 15, 0), (8, 13, 1), (13, 12, 1)], 'pdp': 1.9509958114559996e-12}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q11_power_post.png 1400 974
+power post {'Tc': 1.07e-09, 'pavg': 0.0027738504, 'ok': True, 'vec': [(7, 4, 1), (15, 2, 0), (15, 8, 0), (6, 15, 1), (12, 4, 0), (4, 12, 0), (2, 5, 0), (9, 0, 1), (15, 12, 1), (12, 14, 0), (11, 3, 0), (4, 15, 0), (8, 13, 1), (13, 12, 1)], 'pdp': 2.174476805568e-12}

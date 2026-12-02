@@ -1,0 +1,109 @@
+domino adder pre
+.include TSMC_180nm.txt
+.include add4l.cir
+Vdd vdd 0 1.8
+Xadd at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd 0 add4l
+Vclk clk 0 PULSE(0 1.8 1000p 50p 50p 950p 2000p)
+Vat0 at0 0 PWL(0p 0 3250p 0 3300p 1.8 19250p 1.8 19300p 0 21250p 0 21300p 1.8 23250p 1.8
++ 23300p 0)
+Vat1 at1 0 PWL(0p 0 5250p 0 5300p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8 13250p 1.8
++ 13300p 0 15250p 0 15300p 1.8 23250p 1.8 23300p 0)
+Vat2 at2 0 PWL(0p 0 5250p 0 5300p 1.8 13250p 1.8 13300p 0 17250p 0 17300p 1.8 21250p 1.8
++ 21300p 0)
+Vat3 at3 0 PWL(0p 0 5250p 0 5300p 1.8 7250p 1.8 7300p 0 11250p 0 11300p 1.8 15250p 1.8
++ 15300p 0 17250p 0 17300p 1.8 19250p 1.8 19300p 0 21250p 0 21300p 1.8)
+Vaf0 af0 0 PWL(0p 1.8 3250p 1.8 3300p 0 19250p 0 19300p 1.8 21250p 1.8 21300p 0 23250p 0
++ 23300p 1.8)
+Vaf1 af1 0 PWL(0p 1.8 5250p 1.8 5300p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0 13250p 0
++ 13300p 1.8 15250p 1.8 15300p 0 23250p 0 23300p 1.8)
+Vaf2 af2 0 PWL(0p 1.8 5250p 1.8 5300p 0 13250p 0 13300p 1.8 17250p 1.8 17300p 0 21250p 0
++ 21300p 1.8)
+Vaf3 af3 0 PWL(0p 1.8 5250p 1.8 5300p 0 7250p 0 7300p 1.8 11250p 1.8 11300p 0 15250p 0
++ 15300p 1.8 17250p 1.8 17300p 0 19250p 0 19300p 1.8 21250p 1.8 21300p 0)
+Vbt0 bt0 0 PWL(0p 0 3250p 0 3300p 1.8 7250p 1.8 7300p 0 11250p 0 11300p 1.8 13250p 1.8
++ 13300p 0 19250p 0 19300p 1.8 23250p 1.8 23300p 0)
+Vbt1 bt1 0 PWL(0p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0 11250p 0 11300p 1.8 15250p 1.8
++ 15300p 0)
+Vbt2 bt2 0 PWL(0p 0 11250p 0 11300p 1.8 17250p 1.8 17300p 0 21250p 0 21300p 1.8 23250p 1.8
++ 23300p 0)
+Vbt3 bt3 0 PWL(0p 0 7250p 0 7300p 1.8 13250p 1.8 13300p 0 15250p 0 15300p 1.8 17250p 1.8
++ 17300p 0 19250p 0 19300p 1.8)
+Vbf0 bf0 0 PWL(0p 1.8 3250p 1.8 3300p 0 7250p 0 7300p 1.8 11250p 1.8 11300p 0 13250p 0
++ 13300p 1.8 19250p 1.8 19300p 0 23250p 0 23300p 1.8)
+Vbf1 bf1 0 PWL(0p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8 11250p 1.8 11300p 0 15250p 0
++ 15300p 1.8)
+Vbf2 bf2 0 PWL(0p 1.8 11250p 1.8 11300p 0 17250p 0 17300p 1.8 21250p 1.8 21300p 0 23250p 0
++ 23300p 1.8)
+Vbf3 bf3 0 PWL(0p 1.8 7250p 1.8 7300p 0 13250p 0 13300p 1.8 15250p 1.8 15300p 0 17250p 0
++ 17300p 1.8 19250p 1.8 19300p 0)
+Vc0t c0t 0 PWL(0p 0 7250p 0 7300p 1.8 9250p 1.8 9300p 0 11250p 0 11300p 1.8 15250p 1.8
++ 15300p 0 17250p 0 17300p 1.8 19250p 1.8 19300p 0 21250p 0 21300p 1.8 23250p 1.8 23300p 0)
+Vc0f c0f 0 PWL(0p 1.8 7250p 1.8 7300p 0 9250p 0 9300p 1.8 11250p 1.8 11300p 0 15250p 0
++ 15300p 1.8 17250p 1.8 17300p 0 19250p 0 19300p 1.8 21250p 1.8 21300p 0 23250p 0
++ 23300p 1.8)
+.tran 1p 25200p
+.meas tran s0_0 FIND v(s0) AT=2960p
+.meas tran s1_0 FIND v(s1) AT=2960p
+.meas tran s2_0 FIND v(s2) AT=2960p
+.meas tran s3_0 FIND v(s3) AT=2960p
+.meas tran c4t_0 FIND v(c4t) AT=2960p
+.meas tran s0_1 FIND v(s0) AT=4960p
+.meas tran s1_1 FIND v(s1) AT=4960p
+.meas tran s2_1 FIND v(s2) AT=4960p
+.meas tran s3_1 FIND v(s3) AT=4960p
+.meas tran c4t_1 FIND v(c4t) AT=4960p
+.meas tran s0_2 FIND v(s0) AT=6960p
+.meas tran s1_2 FIND v(s1) AT=6960p
+.meas tran s2_2 FIND v(s2) AT=6960p
+.meas tran s3_2 FIND v(s3) AT=6960p
+.meas tran c4t_2 FIND v(c4t) AT=6960p
+.meas tran s0_3 FIND v(s0) AT=8960p
+.meas tran s1_3 FIND v(s1) AT=8960p
+.meas tran s2_3 FIND v(s2) AT=8960p
+.meas tran s3_3 FIND v(s3) AT=8960p
+.meas tran c4t_3 FIND v(c4t) AT=8960p
+.meas tran s0_4 FIND v(s0) AT=10960p
+.meas tran s1_4 FIND v(s1) AT=10960p
+.meas tran s2_4 FIND v(s2) AT=10960p
+.meas tran s3_4 FIND v(s3) AT=10960p
+.meas tran c4t_4 FIND v(c4t) AT=10960p
+.meas tran s0_5 FIND v(s0) AT=12960p
+.meas tran s1_5 FIND v(s1) AT=12960p
+.meas tran s2_5 FIND v(s2) AT=12960p
+.meas tran s3_5 FIND v(s3) AT=12960p
+.meas tran c4t_5 FIND v(c4t) AT=12960p
+.meas tran s0_6 FIND v(s0) AT=14960p
+.meas tran s1_6 FIND v(s1) AT=14960p
+.meas tran s2_6 FIND v(s2) AT=14960p
+.meas tran s3_6 FIND v(s3) AT=14960p
+.meas tran c4t_6 FIND v(c4t) AT=14960p
+.meas tran s0_7 FIND v(s0) AT=16960p
+.meas tran s1_7 FIND v(s1) AT=16960p
+.meas tran s2_7 FIND v(s2) AT=16960p
+.meas tran s3_7 FIND v(s3) AT=16960p
+.meas tran c4t_7 FIND v(c4t) AT=16960p
+.meas tran s0_8 FIND v(s0) AT=18960p
+.meas tran s1_8 FIND v(s1) AT=18960p
+.meas tran s2_8 FIND v(s2) AT=18960p
+.meas tran s3_8 FIND v(s3) AT=18960p
+.meas tran c4t_8 FIND v(c4t) AT=18960p
+.meas tran s0_9 FIND v(s0) AT=20960p
+.meas tran s1_9 FIND v(s1) AT=20960p
+.meas tran s2_9 FIND v(s2) AT=20960p
+.meas tran s3_9 FIND v(s3) AT=20960p
+.meas tran c4t_9 FIND v(c4t) AT=20960p
+.meas tran s0_10 FIND v(s0) AT=22960p
+.meas tran s1_10 FIND v(s1) AT=22960p
+.meas tran s2_10 FIND v(s2) AT=22960p
+.meas tran s3_10 FIND v(s3) AT=22960p
+.meas tran c4t_10 FIND v(c4t) AT=22960p
+.meas tran s0_11 FIND v(s0) AT=24960p
+.meas tran s1_11 FIND v(s1) AT=24960p
+.meas tran s2_11 FIND v(s2) AT=24960p
+.meas tran s3_11 FIND v(s3) AT=24960p
+.meas tran c4t_11 FIND v(c4t) AT=24960p
+.control
+run
+write tb_adder_pre.raw
+.endc
+.end

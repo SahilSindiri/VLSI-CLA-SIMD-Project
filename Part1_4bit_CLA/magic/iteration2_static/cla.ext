@@ -1,0 +1,542 @@
+timestamp 1794477731
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use nand2 nand2_0 1 0 0 0 1 0
+use nand2 nand2_1 1 0 40 0 1 0
+use nand2 nand2_2 1 0 140 0 1 0
+use nand3 nand3_0 1 0 180 0 1 0
+use nand3 nand3_1 1 0 230 0 1 0
+use nand2 nand2_3 1 0 0 0 1 200
+use nand3 nand3_2 1 0 40 0 1 200
+use nand2 nand2_4 1 0 180 0 1 200
+use nand3 nand3_3 1 0 220 0 1 200
+use nand4 nand4_2 1 0 270 0 1 200
+use nand5 nand5_0 1 0 330 0 1 200
+use nand4 nand4_0 1 0 0 0 1 370
+use nand4 nand4_1 1 0 60 0 1 370
+use nand5 nand5_1 1 0 180 0 1 370
+port "c2" 14 270 70 270 70 m2
+port "gb1" 9 240 70 240 70 m2
+port "g2" 7 200 270 200 270 m2
+port "p3" 4 190 270 190 270 m2
+port "c4" 16 240 440 240 440 m2
+port "c1" 13 70 70 70 70 m2
+port "gb0" 8 50 70 50 70 m2
+port "g0" 5 160 70 160 70 m2
+port "gb3" 11 190 440 190 440 m2
+port "c3" 15 110 440 110 440 m2
+port "g1" 6 20 270 20 270 m2
+port "gb2" 10 70 440 70 440 m2
+port "c0" 12 20 70 20 70 m2
+port "p1" 2 150 70 150 70 m2
+port "p2" 3 10 270 10 270 m2
+port "p0" 1 10 70 10 70 m2
+port "gnd" 18 -10 0 -10 0 v1
+port "vdd" 17 -10 130 -10 130 v1
+node "c2" 0 64.0251 270 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "gb1" 0 64.0251 240 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "m2_219_69#" 2 718.127 219 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 189 132 0 0 0 0 0 0 0 0
+node "m2_168_78#" 3 249.355 168 78 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 275 184 0 0 0 0 0 0
+node "g2" 0 64.0251 200 270 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "p3" 6 1234.71 190 270 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 303 212 375 248 0 0 0 0 0 0
+node "c4" 0 64.0251 240 440 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "m2_228_408#" 9 1548.96 228 408 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 515 344 0 0 0 0 0 0
+node "m2_218_418#" 8 1502.28 218 418 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 335 224 0 0 0 0 0 0
+node "m2_208_428#" 6 1463.39 208 428 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 185 124 0 0 0 0 0 0
+node "m2_199_279#" 5 1230.51 199 279 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 549 372 0 0 0 0 0 0 0 0
+node "c1" 0 64.0251 70 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "gb0" 0 64.0251 50 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "m2_29_69#" 1 609.11 29 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 159 112 0 0 0 0 0 0 0 0
+node "g0" 13 2224.5 160 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 726 494 795 528 0 0 0 0 0 0
+node "gb3" 0 64.0251 190 440 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "c3" 0 64.0251 110 440 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "m2_79_269#" 5 1654.61 79 269 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 549 372 0 0 0 0 0 0 0 0
+node "g1" 7 317.032 20 270 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 725 484 0 0 0 0 0 0
+node "m2_28_418#" 6 1400.31 28 418 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 554 376 185 124 0 0 0 0 0 0
+node "gb2" 0 64.0251 70 440 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 9 12 0 0 0 0 0 0 0 0
+node "m2_48_428#" 2 449.532 48 428 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "c0" 28 3682.2 20 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 898 612 1200 796 1235 824 0 0 0 0
+node "p1" 24 4841.86 150 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1678 1132 985 652 0 0 0 0 0 0
+node "p2" 17 2343.36 10 270 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1018 692 955 632 0 0 0 0 0 0
+node "p0" 28 6330.13 10 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2046 1374 1125 748 0 0 0 0 0 0
+node "gnd" 36 10525.2 -10 0 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5979 2368 1995 1324 0 0 0 0 0 0 0 0
+node "vdd" 39 7968.12 -10 130 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 5508 2104 2060 1372 575 384 0 0 0 0 0 0
+node "w_140_78#" 2282 8015.11 140 78 nw 0 0 0 0 7980 394 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_78#" 1304 4580.06 0 78 nw 0 0 0 0 4560 274 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_180_278#" 3586 12595.2 180 278 nw 0 0 0 0 12540 554 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_278#" 1467 5152.57 0 278 nw 0 0 0 0 5130 294 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_180_448#" 1141 4007.56 180 448 nw 0 0 0 0 3990 254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_448#" 1956 6870.1 0 448 nw 0 0 0 0 6840 354 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "w_180_278#" "p2" 712.355
+cap "p2" "m2_218_418#" 54.6102
+cap "m2_199_279#" "g2" 8.94857
+cap "g1" "w_0_278#" 123.394
+cap "p1" "p3" 54.6102
+cap "c0" "vdd" 82.7454
+cap "m2_199_279#" "gb3" 4.47429
+cap "w_140_78#" "vdd" 548.182
+cap "m2_29_69#" "c0" 34.6549
+cap "gnd" "g0" 142.645
+cap "c0" "m2_228_408#" 4.47429
+cap "gnd" "m2_28_418#" 96.1146
+cap "m2_219_69#" "c0" 4.47429
+cap "w_0_278#" "vdd" 405.862
+cap "p2" "m2_79_269#" 54.6102
+cap "m2_199_279#" "p2" 54.6102
+cap "g1" "m2_28_418#" 76.7331
+cap "p1" "c0" 44.3749
+cap "p0" "gnd" 545.326
+cap "p1" "w_140_78#" 555.987
+cap "vdd" "g0" 96.1146
+cap "p1" "w_0_278#" 774.021
+cap "vdd" "m2_28_418#" 150.725
+cap "w_180_278#" "m2_208_428#" 555.987
+cap "m2_208_428#" "m2_218_418#" 194.943
+cap "p0" "vdd" 818.469
+cap "p3" "g0" 173.86
+cap "p1" "g0" 785.146
+cap "w_180_278#" "gnd" 276.39
+cap "m2_29_69#" "p0" 73.0782
+cap "c0" "w_0_278#" 32.49
+cap "p1" "m2_28_418#" 249.49
+cap "w_180_278#" "g1" 123.289
+cap "m2_219_69#" "p0" 82.3122
+cap "gb1" "m2_168_78#" 4.47429
+cap "m2_199_279#" "m2_208_428#" 22.1229
+cap "p1" "p0" 177.303
+cap "gnd" "m2_79_269#" 96.1146
+cap "w_180_278#" "vdd" 860.134
+cap "vdd" "w_180_448#" 275.224
+cap "m2_219_69#" "m2_168_78#" 8.94857
+cap "vdd" "m2_218_418#" 96.1146
+cap "m2_199_279#" "gnd" 96.1146
+cap "c4" "m2_228_408#" 4.47429
+cap "w_140_78#" "g0" 555.987
+cap "c0" "m2_28_418#" 150.587
+cap "m2_219_69#" "c2" 4.47429
+cap "g1" "m2_79_269#" 54.6102
+cap "p1" "m2_168_78#" 4.47429
+cap "m2_208_428#" "p2" 54.6102
+cap "m2_199_279#" "g1" 63.8442
+cap "w_180_278#" "m2_228_408#" 555.987
+cap "m2_218_418#" "m2_228_408#" 278
+cap "p0" "c0" 1141.15
+cap "w_0_278#" "m2_28_418#" 555.987
+cap "gnd" "p2" 150.725
+cap "m2_29_69#" "c1" 4.47429
+cap "vdd" "m2_79_269#" 126.968
+cap "p1" "m2_48_428#" 6.96
+cap "m2_199_279#" "vdd" 96.1146
+cap "g1" "p2" 440.733
+cap "p0" "w_0_278#" 276.39
+cap "w_140_78#" "m2_168_78#" 220.464
+cap "p3" "g2" 8.94857
+cap "vdd" "p2" 157.685
+cap "m2_199_279#" "p3" 4.47429
+cap "c0" "m2_48_428#" 4.47429
+cap "vdd" "w_0_448#" 470.194
+cap "m2_29_69#" "gb0" 13.4229
+cap "w_0_78#" "vdd" 314.218
+cap "m2_168_78#" "g0" 22.1229
+cap "p2" "p3" 13.4229
+cap "p1" "p2" 143.599
+cap "g0" "m2_218_418#" 4.47429
+cap "g1" "m2_208_428#" 22.1229
+cap "w_0_278#" "m2_79_269#" 274.069
+cap "m2_28_418#" "m2_48_428#" 104.582
+cap "g1" "gnd" 54.6102
+cap "c0" "p2" 39.9006
+cap "c0" "w_0_448#" 94.3325
+cap "m2_208_428#" "vdd" 96.1146
+cap "g0" "m2_79_269#" 4.47429
+cap "w_0_278#" "p2" 783.1
+cap "m2_208_428#" "m2_228_408#" 109.22
+cap "m2_28_418#" "m2_79_269#" 37.0371
+cap "w_0_78#" "c0" 44.166
+cap "vdd" "gnd" 738.254
+cap "w_180_278#" "m2_218_418#" 555.987
+cap "p2" "m2_28_418#" 4.47429
+cap "gnd" "p3" 19.3886
+cap "p1" "gnd" 213.902
+cap "p1" "g1" 54.6102
+cap "p0" "p2" 277.406
+cap "vdd" "m2_228_408#" 96.1146
+cap "p0" "w_0_448#" 354.844
+cap "m2_219_69#" "gb1" 8.94857
+cap "m2_199_279#" "w_180_278#" 665.004
+cap "m2_48_428#" "m2_79_269#" 76.7331
+cap "c0" "gnd" 117.697
+cap "p1" "vdd" 246.839
+cap "m2_28_418#" "gb2" 4.47429
+cap "w_0_78#" "p0" 276.39
+cap "g1" "c0" 61.1631
+cap "c3" "m2_48_428#" 4.47429
+subcap "c0" -3155.77
+subcap "p0" -5670.47
+subcap "gnd" -9907.02
+subcap "w_0_78#" -3897.07
+cap "nand2_0/A2" "nand2_1/Y" 16.8804
+cap "nand2_0/A1" "nand2_0/Y" 61.5412
+cap "nand2_0/Y" "nand2_1/A1" 67.8296
+cap "nand2_0/Y" "w_0_78#" 1.42109e-14
+cap "nand2_0/A1" "w_0_78#" 7.10543e-15
+cap "nand2_0/A1" "nand2_1/A1" 16.896
+cap "nand2_0/A2" "nand2_0/vdd" 4.4946
+cap "nand2_0/Y" "nand2_0/A2" 105.859
+cap "nand2_0/A1" "nand2_0/A2" 15.4481
+cap "nand2_0/A2" "nand2_1/A1" 2.746
+cap "nand2_0/Y" "nand2_1/Y" -2.23714
+cap "nand2_0/A2" "w_0_78#" -2.454
+cap "nand2_0/A1" "nand2_1/Y" 16.8804
+subcap "m2_168_78#" -109.383
+subcap "g0" -1836.8
+subcap "p1" -4328.25
+subcap "w_140_78#" -7733.88
+cap "c0" "nand2_1/Y" -12.2796
+cap "nand2_2/A1" "w_140_78#" -74.9268
+cap "nand2_2/A1" "p0" 13.7694
+cap "nand2_2/A1" "nand2_2/Y" 26.9982
+cap "nand2_2/A2" "c0" 2.746
+cap "nand2_2/Y" "p0" 6.48
+cap "nand2_1/Y" "nand2_1/A2" -2.23714
+cap "nand2_2/vdd" "nand2_2/A1" 47.7908
+cap "nand2_2/A1" "c0" 2.746
+cap "nand2_2/A1" "nand2_2/A2" 63.8525
+cap "p0" "nand2_1/Y" -18.7596
+cap "nand2_2/A2" "w_140_78#" -107.786
+cap "nand2_2/Y" "c0" 16.8804
+cap "nand2_2/A2" "p0" 16.896
+cap "nand2_2/Y" "nand2_2/A2" 150.403
+subcap "g0" -2452.56
+cap "nand2_2/A2" "nand2_2/Y" -2.98286
+cap "nand3_0/Y" "nand2_2/Y" 257.8
+cap "nand3_0/Y" "nand3_1/A1" 72.3039
+cap "nand3_0/Y" "nand3_1/Y" -2.23714
+cap "nand3_0/Y" "nand3_0/A3" 44.9925
+cap "nand3_0/Y" "nand3_0/A2" 61.5412
+cap "nand2_2/Y" "nand3_1/A1" -1.72829
+cap "nand3_1/Y" "nand2_2/Y" 176.834
+cap "nand2_2/Y" "nand3_0/A3" -7.8576
+cap "nand3_0/A3" "nand3_1/A1" 2.746
+cap "nand3_0/A2" "nand2_2/Y" -10.588
+cap "nand3_0/A2" "nand3_1/A1" 16.896
+cap "nand2_2/Y" "nand3_0/A1" -21.4701
+cap "nand3_1/Y" "nand3_0/A3" 16.8804
+cap "nand3_0/A2" "nand3_1/Y" 16.8804
+cap "nand3_0/A2" "nand3_0/A3" 18.1941
+cap "nand3_0/A1" "nand3_0/A3" 2.746
+cap "nand3_0/A2" "nand3_0/A1" 8.85469
+cap "w_140_78#" "nand2_2/Y" -100.386
+cap "nand3_1/Y" "nand3_1/A3" -2.23714
+cap "c0" "nand3_1/Y" -12.2796
+cap "p0" "nand3_1/Y" -18.7596
+subcap "vdd" -3892.44
+cap "p0" "nand2_0/vdd" 1.42109e-13
+cap "c0" "nand2_0/vdd" 22.7202
+cap "nand2_2/Y" "g0" 133.292
+cap "p1" "nand2_2/A1" 11.34
+cap "nand2_2/vdd" "g0" -146.48
+cap "p1" "nand2_2/vdd" 111.923
+cap "nand2_2/A2" "g0" 11.34
+subcap "p2" -1248.8
+subcap "w_0_278#" -4469.58
+cap "nand2_3/A2" "nand3_2/Y" 69.741
+cap "nand2_3/gnd" "p0" 2.84217e-14
+cap "nand2_3/A1" "nand2_3/Y" 78.3821
+cap "nand2_3/A1" "w_0_278#" -149.854
+cap "nand2_3/A1" "vdd" 102.587
+cap "nand3_2/A3" "nand3_2/A2" -2.98286
+cap "nand2_3/A2" "nand2_3/Y" 193.548
+cap "nand2_3/vdd" "nand2_3/A1" 47.7908
+cap "nand2_3/A2" "w_0_278#" -81.2121
+cap "nand2_3/A1" "nand3_2/A2" -7.45714
+cap "nand2_3/A2" "nand3_2/A2" 1.212
+cap "nand3_2/Y" "nand3_2/A2" 153.386
+cap "nand2_3/gnd" "vdd" 295.56
+cap "nand2_3/Y" "w_0_278#" -32.2434
+cap "nand2_3/Y" "c0" 84.8803
+cap "w_0_278#" "c0" -1.805
+cap "nand3_2/vdd" "nand2_3/A1" 47.7908
+cap "nand2_3/vdd" "nand2_3/Y" 46.5588
+cap "nand2_3/vdd" "c0" 1.868
+cap "nand2_3/A1" "p0" 1.24286
+cap "nand2_3/A2" "nand2_3/A1" 65.9025
+cap "w_0_278#" "nand3_2/A2" -107.786
+subcap "m2_79_269#" -1270.43
+cap "g1" "nand3_2/A3" 1.676
+cap "nand3_2/A2" "nand3_2/Y" 46.7208
+cap "nand3_2/Y" "nand3_2/A3" 42.2465
+cap "nand3_2/A2" "nand3_2/A3" -0.236857
+cap "nand3_2/Y" "g1" 37.908
+cap "w_0_278#" "g1" -5.862
+cap "w_0_278#" "nand3_2/Y" -7.10543e-15
+subcap "p3" -145.682
+subcap "m2_199_279#" -992.765
+subcap "w_180_278#" -11711.3
+cap "p1" "nand3_3/Y" 47.8128
+cap "g0" "nand3_3/A2" 2.746
+cap "nand3_3/Y" "w_180_278#" -53.739
+cap "g0" "nand2_4/A1" 5.492
+cap "nand2_4/A2" "nand2_4/Y" 5.28743
+cap "nand2_4/gnd" "p1" 34.8528
+cap "nand3_3/A3" "nand2_4/Y" 62.5806
+cap "nand2_4/A2" "p1" 2.746
+cap "nand2_4/A1" "nand2_4/Y" 78.3821
+cap "nand3_3/A3" "p1" 2.746
+cap "nand3_3/A3" "nand3_3/Y" 175.49
+cap "p1" "nand3_3/A2" 2.746
+cap "nand3_3/Y" "nand3_3/A2" 153.386
+cap "nand3_3/A3" "w_180_278#" -57.4577
+cap "nand3_3/A2" "w_180_278#" -107.786
+cap "p1" "nand3_3/a_14_18#" 4.368
+cap "nand2_4/A1" "nand3_3/Y" 46.7208
+cap "g0" "nand2_4/Y" 46.7208
+cap "p1" "nand2_4/A1" 5.492
+cap "nand2_4/A1" "w_180_278#" 1.42109e-14
+cap "g0" "nand3_3/Y" 46.7208
+cap "nand2_4/gnd" "nand2_4/A1" 2.73429
+cap "nand2_4/A2" "nand3_3/A3" 0.464
+cap "nand2_4/A2" "nand2_4/A1" 65.3439
+cap "nand3_3/A3" "nand3_3/A2" -4.75371
+cap "nand3_3/A3" "nand2_4/A1" 47.15
+cap "nand2_4/A2" "g0" 2.746
+cap "p1" "nand3_3/a_24_18#" 4.368
+cap "p1" "nand2_4/Y" 46.7208
+cap "nand2_4/Y" "w_180_278#" -151.085
+cap "nand2_4/A1" "nand3_3/A2" 37.1837
+cap "nand3_3/A3" "g0" 2.746
+cap "nand4_2/vdd" "nand4_2/Y" 46.5588
+cap "nand4_2/A3" "w_180_278#" 1.42109e-14
+cap "nand4_2/A4" "nand4_2/a_24_18#" 1.68
+cap "nand4_2/A4" "nand4_2/a_14_18#" 2.688
+cap "nand4_2/A1" "nand4_2/A2" 32.7094
+cap "nand4_2/A4" "nand4_2/A1" 24.1598
+cap "nand4_2/A2" "w_180_278#" -215.572
+cap "nand5_0/Y" "nand4_2/A2" 153.386
+cap "nand4_2/a_34_18#" "nand4_2/A3" 6.216
+cap "nand4_2/A1" "w_180_278#" 1.42109e-14
+cap "nand4_2/Y" "nand4_2/A3" 48.2748
+cap "nand4_2/A3" "nand5_0/a_24_18#" 24.135
+cap "nand3_3/gnd" "nand4_2/A3" 96.5496
+cap "nand4_2/A4" "nand4_2/a_34_18#" 5.987
+cap "nand4_2/Y" "nand4_2/A2" 153.386
+cap "nand4_2/A4" "nand4_2/Y" -4.47429
+cap "nand4_2/A4" "nand3_3/gnd" 33.5256
+cap "nand4_2/A1" "nand4_2/Y" 46.7208
+cap "nand4_2/A2" "nand4_2/A3" -3.45657
+cap "nand5_0/a_14_18#" "nand4_2/A3" 6.216
+cap "nand4_2/Y" "w_180_278#" -32.2434
+cap "nand3_3/gnd" "nand4_2/A1" 27.854
+cap "nand4_2/A4" "nand4_2/A3" -1.16971
+cap "nand4_2/a_14_18#" "nand4_2/A3" 6.216
+cap "nand4_2/a_24_18#" "nand4_2/A3" 17.431
+cap "nand4_2/A4" "nand4_2/A2" 2.746
+cap "nand5_0/A4" "nand4_2/A3" -2.98286
+cap "nand4_2/A1" "nand4_2/A3" 26.9058
+cap "nand5_0/A5" "nand5_0/A4" -5.96571
+cap "nand5_0/A3" "nand5_0/A4" -2.98286
+cap "nand5_0/Y" "nand5_0/A5" -4.47429
+cap "w_180_278#" "nand5_0/Y" -53.739
+cap "nand5_0/a_34_18#" "nand5_0/A4" 33.52
+cap "nand5_0/gnd" "nand5_0/A5" -1.42109e-14
+cap "nand5_0/A5" "nand5_0/a_44_18#" 33.52
+cap "nand5_0/gnd" "nand5_0/A4" -1.42109e-14
+cap "m2_28_418#" "nand2_3/vdd" 190.22
+cap "nand3_2/A2" "p2" 2.05
+cap "nand2_3/vdd" "p0" -2.84217e-14
+cap "nand3_2/A1" "p1" 4.488
+cap "c0" "nand2_3/vdd" 4.177
+cap "nand3_2/Y" "p1" 165.492
+cap "nand2_3/A1" "p2" 11.34
+cap "m2_28_418#" "nand4_0/A3" 2.268
+cap "p1" "nand2_3/vdd" -163.851
+cap "nand2_3/vdd" "p2" 111.923
+cap "nand4_0/gnd" "p0" 2.84217e-14
+cap "c0" "nand4_0/A3" 0.9
+cap "nand3_2/A1" "p2" 7.427
+cap "nand3_2/A2" "p1" 10.584
+cap "nand3_2/Y" "p2" 31.7346
+cap "nand4_0/A4" "p1" 2.268
+cap "nand4_0/A1" "p2" 2.268
+cap "p2" "nand2_3/vdd" 16.7439
+cap "nand4_0/gnd" "p2" 119.516
+cap "nand3_2/vdd" "vdd" -13.6296
+cap "p2" "nand3_2/Y" 48.2748
+cap "m2_79_269#" "nand4_1/gnd" -1.42109e-14
+cap "nand3_2/vdd" "p2" -20.9046
+cap "m2_79_269#" "nand4_1/A3" 2.268
+cap "p2" "nand3_2/A3" 2.746
+cap "nand3_2/vdd" "m2_79_269#" 5.68434e-14
+subcap "m2_199_279#" -748.254
+cap "nand3_3/Y" "m2_208_428#" 129.596
+cap "nand2_4/vdd" "nand5_1/gnd" 5.68434e-14
+cap "nand2_4/Y" "p2" 31.7346
+cap "nand2_4/vdd" "p2" 66.4497
+cap "p2" "nand3_3/A1" 2.746
+cap "p2" "nand2_4/A1" 2.746
+cap "m2_199_279#" "nand2_4/A2" 11.34
+cap "nand3_3/Y" "p2" 144.12
+cap "nand5_1/A2" "m2_199_279#" 2.268
+cap "nand2_4/vdd" "m2_208_428#" -64.4868
+cap "p2" "nand3_3/A2" 7.427
+cap "nand2_4/Y" "m2_199_279#" 133.292
+cap "nand2_4/vdd" "m2_199_279#" -146.48
+cap "nand3_3/A3" "p2" 2.746
+cap "p2" "nand2_4/A2" 2.05
+cap "p2" "nand4_2/Y" 162.214
+cap "nand5_0/A1" "p2" 2.746
+cap "nand4_2/A1" "p2" 2.746
+cap "p2" "nand5_0/A2" 6.75
+cap "p2" "nand3_3/vdd" -46.587
+cap "nand4_2/A4" "p2" 2.746
+cap "p2" "nand4_2/A2" 7.427
+cap "nand4_2/A3" "p2" 2.746
+cap "nand5_0/Y" "p2" 112.385
+cap "nand3_3/vdd" "m2_218_418#" 190.22
+cap "nand5_0/Y" "m2_228_408#" 129.596
+cap "nand5_0/vdd" "m2_228_408#" -64.4868
+subcap "m2_28_418#" -1343.89
+subcap "gb2" -155.865
+subcap "m2_48_428#" -159.556
+subcap "w_0_448#" -4138.13
+cap "nand4_0/A2" "nand4_0/Y" 3.64153e-14
+cap "nand4_0/A1" "nand4_0/A3" 11.448
+cap "m2_28_418#" "nand4_0/A3" 30.107
+cap "w_0_448#" "nand4_0/vdd" 2.84217e-14
+cap "nand4_0/A3" "nand4_0/A4" 49.5377
+cap "nand4_0/a_34_18#" "m2_28_418#" 1.68
+cap "w_0_448#" "nand4_0/A4" -78.5171
+cap "nand4_0/A1" "nand4_0/gnd" 347.046
+cap "nand4_0/A2" "nand4_0/A3" 72.3096
+cap "nand4_0/a_34_18#" "nand4_0/A2" 26.816
+cap "nand4_0/A3" "nand4_0/Y" 231.65
+cap "m2_28_418#" "nand4_0/A4" 2.05
+cap "nand4_1/gnd" "m2_28_418#" 9.9468
+cap "nand4_0/A1" "nand4_0/A2" -5.96571
+cap "nand4_0/a_24_18#" "m2_28_418#" 28.193
+cap "nand4_0/A2" "nand4_0/A4" 86.5925
+cap "nand4_0/a_24_18#" "nand4_0/A4" 10.83
+cap "w_0_448#" "nand4_0/A3" -151.854
+cap "m2_28_418#" "nand4_0/Y" 47.3928
+cap "nand4_0/A4" "nand4_0/Y" 209.176
+cap "nand4_1/A4" "nand4_1/A1" 41.658
+cap "nand4_1/A2" "nand4_1/A1" -1.72829
+cap "nand4_1/A4" "nand4_1/Y" -4.47429
+cap "nand4_1/A2" "nand4_1/a_14_18#" 5.987
+cap "nand4_1/A4" "nand4_1/A2" 21.4138
+cap "nand4_1/A3" "nand4_1/a_24_18#" 26.816
+cap "nand4_1/A3" "nand4_1/A4" 15.4481
+cap "nand4_1/A3" "nand4_1/A2" -5.96571
+cap "nand4_1/A2" "nand4_1/gnd" -20.6202
+subcap "m2_228_408#" -1293.48
+subcap "m2_218_418#" -1246.81
+subcap "m2_208_428#" -1187.19
+subcap "w_180_448#" -1195.24
+cap "nand5_1/A3" "nand5_1/a_24_18#" 2.428
+cap "nand5_1/A4" "nand5_1/a_34_18#" 13.34
+cap "nand5_1/a_14_18#" "nand5_1/A2" 33.52
+cap "nand5_1/A4" "nand5_1/Y" 48.2748
+cap "nand5_1/A3" "nand5_1/A2" -5.96571
+cap "nand5_1/A4" "nand5_1/a_44_18#" 3.885
+cap "nand5_1/A3" "nand5_1/A5" 21.4138
+cap "nand5_1/A1" "nand5_1/A2" -4.47429
+cap "nand5_1/A3" "nand5_1/Y" 46.7208
+cap "nand5_1/A5" "nand5_1/Y" 43.8005
+cap "nand5_1/A5" "nand5_1/a_44_18#" 21.72
+cap "nand5_1/A3" "nand5_1/A4" 15.4481
+cap "nand5_1/A4" "nand5_1/A5" -3.91571
+merge "nand4_0/A3" "nand5_0/A4" -3489.68 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -829 -655 -354 -239 0 0 0 0 0 0
+merge "nand5_0/A4" "nand3_0/A2"
+merge "nand3_0/A2" "nand2_0/A1"
+merge "nand2_0/A1" "p0"
+merge "nand3_1/A3" "nand3_0/Y" -304.004 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -28 0 0 0 0 0 0 0 0
+merge "nand3_0/Y" "m2_219_69#"
+merge "nand4_0/A1" "nand5_0/A2" -1910.31 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -478 -356 -846 -629 0 0 0 0 0 0
+merge "nand5_0/A2" "nand4_2/A2"
+merge "nand4_2/A2" "nand3_3/A2"
+merge "nand3_3/A2" "nand3_2/A1"
+merge "nand3_2/A1" "nand2_3/A1"
+merge "nand2_3/A1" "p2"
+merge "nand4_0/A4" "nand5_0/A5" -1470.08 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -39 -56 -354 -239 -891 -597 0 0 0 0
+merge "nand5_0/A5" "nand3_0/A3"
+merge "nand3_0/A3" "nand2_0/A2"
+merge "nand2_0/A2" "c0"
+merge "nand3_1/A1" "gb1" -64.0251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0
+merge "nand5_1/gnd" "nand4_1/gnd" -3585.81 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3925 -1749 -29 -118 0 0 0 0 0 0 0 0
+merge "nand4_1/gnd" "nand4_0/gnd"
+merge "nand4_0/gnd" "nand5_0/gnd"
+merge "nand5_0/gnd" "nand4_2/gnd"
+merge "nand4_2/gnd" "nand3_3/gnd"
+merge "nand3_3/gnd" "nand2_4/gnd"
+merge "nand2_4/gnd" "nand3_2/gnd"
+merge "nand3_2/gnd" "nand2_3/gnd"
+merge "nand2_3/gnd" "nand3_1/gnd"
+merge "nand3_1/gnd" "nand3_0/gnd"
+merge "nand3_0/gnd" "nand2_2/gnd"
+merge "nand2_2/gnd" "nand2_1/gnd"
+merge "nand2_1/gnd" "nand2_0/gnd"
+merge "nand2_0/gnd" "gnd"
+merge "nand3_3/A3" "nand2_3/A2" -154.564 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 26 -28 1082 -200 0 0 0 0 0 0
+merge "nand2_3/A2" "g1"
+merge "nand3_1/A2" "nand2_2/Y" -162.606 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 30 -28 470 0 0 0 0 0 0 0
+merge "nand2_2/Y" "m2_168_78#"
+merge "nand5_0/A1" "nand4_2/A1" -757.904 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -48 -56 0 0 0 0 0 0 0 0
+merge "nand4_2/A1" "nand3_3/A1"
+merge "nand3_3/A1" "nand2_4/A1"
+merge "nand2_4/A1" "p3"
+merge "nand4_1/A4" "nand4_0/Y" -302.88 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "nand4_0/Y" "m2_48_428#"
+merge "nand4_0/A2" "nand5_0/A3" -3238.32 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -600 -528 -291 -197 0 0 0 0 0 0
+merge "nand5_0/A3" "nand4_2/A3"
+merge "nand4_2/A3" "nand3_2/A2"
+merge "nand3_2/A2" "nand3_0/A1"
+merge "nand3_0/A1" "nand2_2/A1"
+merge "nand2_2/A1" "p1"
+merge "nand5_1/A2" "nand2_4/Y" -697.093 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "nand2_4/Y" "m2_199_279#"
+merge "nand5_1/vdd" "w_180_448#" -39714.6 0 0 0 0 -35615 -2327 0 0 0 0 0 0 0 0 -2416 -1596 -469 -797 -300 -202 0 0 0 0 0 0
+merge "w_180_448#" "nand4_1/vdd"
+merge "nand4_1/vdd" "nand4_0/vdd"
+merge "nand4_0/vdd" "w_0_448#"
+merge "w_0_448#" "nand5_0/vdd"
+merge "nand5_0/vdd" "nand4_2/vdd"
+merge "nand4_2/vdd" "nand3_3/vdd"
+merge "nand3_3/vdd" "nand2_4/vdd"
+merge "nand2_4/vdd" "w_180_278#"
+merge "w_180_278#" "nand3_2/vdd"
+merge "nand3_2/vdd" "nand2_3/vdd"
+merge "nand2_3/vdd" "w_0_278#"
+merge "w_0_278#" "nand3_1/vdd"
+merge "nand3_1/vdd" "nand3_0/vdd"
+merge "nand3_0/vdd" "nand2_2/vdd"
+merge "nand2_2/vdd" "w_140_78#"
+merge "w_140_78#" "nand2_1/vdd"
+merge "nand2_1/vdd" "nand2_0/vdd"
+merge "nand2_0/vdd" "w_0_78#"
+merge "w_0_78#" "vdd"
+merge "nand4_2/A4" "nand3_2/A3" -1092.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 292 -242 -291 -197 0 0 0 0 0 0
+merge "nand3_2/A3" "nand2_2/A2"
+merge "nand2_2/A2" "g0"
+merge "nand4_1/Y" "c3" -64.0251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0
+merge "nand2_1/A2" "nand2_0/Y" -260.705 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -28 0 0 0 0 0 0 0 0
+merge "nand2_0/Y" "m2_29_69#"
+merge "nand2_1/A1" "gb0" -64.0251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0
+merge "nand5_1/A4" "nand4_2/Y" -517.899 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -192 -143 0 0 0 0 0 0 0 0
+merge "nand4_2/Y" "m2_218_418#"
+merge "nand5_1/A3" "nand3_3/Y" -802.219 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 36 -228 0 0 0 0 0 0 0 0
+merge "nand3_3/Y" "m2_208_428#"
+merge "nand2_4/A2" "g2" -64.0251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0
+merge "nand5_1/A5" "nand5_0/Y" -621.47 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -192 -143 0 0 0 0 0 0 0 0
+merge "nand5_0/Y" "m2_228_408#"
+merge "nand5_1/A1" "gb3" -64.0251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0
+merge "nand3_1/Y" "c2" -63.5634 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 -12 0 0 0 0 0 0 0 0
+merge "nand4_1/A1" "gb2" -63.5634 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 -12 0 0 0 0 0 0 0 0
+merge "nand2_1/Y" "c1" -63.5634 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 -12 0 0 0 0 0 0 0 0
+merge "nand5_1/Y" "c4" -64.0251 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 -12 0 0 0 0 0 0 0 0
+merge "nand4_1/A2" "nand2_3/Y" -1245.44 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -324 -228 0 0 0 0 0 0 0 0
+merge "nand2_3/Y" "m2_28_418#"
+merge "nand4_1/A3" "nand3_2/Y" -1388.97 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -324 -228 0 0 0 0 0 0 0 0
+merge "nand3_2/Y" "m2_79_269#"

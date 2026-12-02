@@ -1,0 +1,585 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: domino carry look-ahead post
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xcla.dc1_0/y                               1.8
+c1t                                1.04364e-08
+xcla.dc2_0/y                               1.8
+c2t                                5.51739e-09
+xcla.dc1_1/y                               1.8
+c1f                                5.51739e-09
+xcla.dc2_1/y                               1.8
+c2f                                5.51739e-09
+xcla.dc3_0/y                               1.8
+c3t                                5.51739e-09
+xcla.dc3_1/y                               1.8
+c3f                                 5.5174e-09
+xcla.dc4_0/y                               1.8
+c4t                                5.37596e-09
+xcla.dc4_1/y                               1.8
+c4f                                5.37596e-09
+g2                                           0
+ck                                           0
+pt1                                          0
+pt3                                          0
+pt0                                          0
+pt2                                          0
+c0t                                          0
+g1                                           0
+g3                                           0
+g0                                           0
+k2                                         1.8
+c0f                                        1.8
+k1                                         1.8
+k3                                         1.8
+k0                                         1.8
+vc0f#branch                                  0
+vc0t#branch                                  0
+vk3#branch                                   0
+vk2#branch                                   0
+vk1#branch                                   0
+vk0#branch                                   0
+vg3#branch                                   0
+vg2#branch                                   0
+vg1#branch                                   0
+vg0#branch                                   0
+vpt3#branch                                  0
+vpt2#branch                                  0
+vpt1#branch                                  0
+vpt0#branch                                  0
+vck#branch                                   0
+vdd#branch                        -2.90161e-10
+
+ Reference value :  4.32500e-10
+ Reference value :  9.05500e-10
+ Reference value :  1.34950e-09
+ Reference value :  1.82050e-09
+ Reference value :  2.29150e-09
+ Reference value :  2.67750e-09
+ Reference value :  3.14550e-09
+ Reference value :  3.63750e-09
+ Reference value :  4.11550e-09
+ Reference value :  4.53750e-09
+ Reference value :  5.03350e-09
+ Reference value :  5.47550e-09
+ Reference value :  5.93150e-09
+ Reference value :  6.37750e-09
+ Reference value :  6.85750e-09
+ Reference value :  7.35450e-09
+ Reference value :  7.84750e-09
+ Reference value :  8.31150e-09
+ Reference value :  8.79350e-09
+ Reference value :  9.27950e-09
+ Reference value :  9.74750e-09
+ Reference value :  1.01935e-08
+ Reference value :  1.05815e-08
+ Reference value :  1.10635e-08
+ Reference value :  1.14905e-08
+ Reference value :  1.19605e-08
+ Reference value :  1.24155e-08
+ Reference value :  1.28785e-08
+ Reference value :  1.33725e-08
+ Reference value :  1.38655e-08
+ Reference value :  1.43265e-08
+ Reference value :  1.47795e-08
+ Reference value :  1.52325e-08
+ Reference value :  1.56865e-08
+ Reference value :  1.61525e-08
+ Reference value :  1.66085e-08
+ Reference value :  1.70785e-08
+ Reference value :  1.74955e-08
+ Reference value :  1.79425e-08
+No. of Data Rows : 18161
+
+  Measurements for Transient Analysis
+
+c1t_0               =  4.820604e-09
+c2t_0               =  -4.407691e-08
+c3t_0               =  -2.399477e-07
+c4t_0               =  -5.715419e-07
+c1f_0               =  1.800000e+00
+c2f_0               =  1.800000e+00
+c3f_0               =  1.800000e+00
+c4f_0               =  1.800000e+00
+c1t_1               =  1.800000e+00
+c2t_1               =  1.800000e+00
+c3t_1               =  1.799998e+00
+c4t_1               =  1.799911e+00
+c1f_1               =  4.210359e-07
+c2f_1               =  1.754940e-06
+c3f_1               =  5.202375e-06
+c4f_1               =  1.265351e-05
+c1t_2               =  3.914818e-07
+c2t_2               =  1.700799e-06
+c3t_2               =  5.515932e-06
+c4t_2               =  1.623825e-05
+c1f_2               =  1.800000e+00
+c2f_2               =  1.800000e+00
+c3f_2               =  1.799998e+00
+c4f_2               =  1.799904e+00
+c1t_3               =  1.800000e+00
+c2t_3               =  1.800000e+00
+c3t_3               =  1.800000e+00
+c4t_3               =  1.799975e+00
+c1f_3               =  -6.858558e-09
+c2f_3               =  9.973992e-07
+c3f_3               =  3.926927e-06
+c4f_3               =  1.252880e-05
+c1t_4               =  1.800000e+00
+c2t_4               =  1.800000e+00
+c3t_4               =  1.800000e+00
+c4t_4               =  1.800000e+00
+c1f_4               =  -7.198499e-09
+c2f_4               =  -4.327518e-08
+c3f_4               =  -1.866782e-07
+c4f_4               =  -5.973725e-07
+c1t_5               =  4.942206e-09
+c2t_5               =  1.800000e+00
+c3t_5               =  1.800000e+00
+c4t_5               =  -5.601713e-07
+c1f_5               =  1.800000e+00
+c2f_5               =  -4.247525e-08
+c3f_5               =  1.327473e-06
+c4f_5               =  1.800000e+00
+c1t_6               =  1.800000e+00
+c2t_6               =  1.800000e+00
+c3t_6               =  -2.301143e-07
+c4t_6               =  3.466034e-06
+c1f_6               =  4.210356e-07
+c2f_6               =  1.830317e-06
+c3f_6               =  1.800000e+00
+c4f_6               =  1.800000e+00
+c1t_7               =  4.948536e-09
+c2t_7               =  -4.307607e-08
+c3t_7               =  1.163134e-06
+c4t_7               =  -5.740741e-07
+c1f_7               =  1.800000e+00
+c2f_7               =  1.800000e+00
+c3f_7               =  1.800000e+00
+c4f_7               =  1.800000e+00
+c1t_8               =  1.800000e+00
+c2t_8               =  1.800000e+00
+c3t_8               =  1.800000e+00
+c4t_8               =  1.800000e+00
+c1f_8               =  -6.871360e-09
+c2f_8               =  1.034162e-06
+c3f_8               =  3.883033e-06
+c4f_8               =  -5.917783e-07
+dl_c1t_0            =  2.194795e-09 targ=  2.619795e-09 trig=  4.250000e-10
+dl_c2t_0            =  2.232460e-09 targ=  2.657460e-09 trig=  4.250000e-10
+dl_c3t_0            =  2.292717e-09 targ=  2.717717e-09 trig=  4.250000e-10
+dl_c4t_0            =  2.364432e-09 targ=  2.789432e-09 trig=  4.250000e-10
+dl_c1f_0            =  1.622070e-10 targ=  5.872070e-10 trig=  4.250000e-10
+dl_c2f_0            =  1.528353e-10 targ=  5.778353e-10 trig=  4.250000e-10
+dl_c3f_0            =  1.586806e-10 targ=  5.836806e-10 trig=  4.250000e-10
+dl_c4f_0            =  1.672852e-10 targ=  5.922852e-10 trig=  4.250000e-10
+dl_c1t_1            =  1.947951e-10 targ=  2.619795e-09 trig=  2.425000e-09
+dl_c2t_1            =  2.324602e-10 targ=  2.657460e-09 trig=  2.425000e-09
+dl_c3t_1            =  2.927171e-10 targ=  2.717717e-09 trig=  2.425000e-09
+dl_c4t_1            =  3.644317e-10 targ=  2.789432e-09 trig=  2.425000e-09
+dl_c1f_1            =  2.200856e-09 targ=  4.625856e-09 trig=  2.425000e-09
+dl_c2f_1            =  2.232809e-09 targ=  4.657809e-09 trig=  2.425000e-09
+dl_c3f_1            =  2.293021e-09 targ=  4.718021e-09 trig=  2.425000e-09
+dl_c4f_1            =  2.378723e-09 targ=  4.803723e-09 trig=  2.425000e-09
+dl_c1t_2            =  2.148407e-09 targ=  6.573407e-09 trig=  4.425000e-09
+dl_c2t_2            =  2.185221e-09 targ=  6.610221e-09 trig=  4.425000e-09
+dl_c3t_2            =  2.242533e-09 targ=  6.667533e-09 trig=  4.425000e-09
+dl_c4t_2            =  2.311772e-09 targ=  6.736772e-09 trig=  4.425000e-09
+dl_c1f_2            =  2.008557e-10 targ=  4.625856e-09 trig=  4.425000e-09
+dl_c2f_2            =  2.328091e-10 targ=  4.657809e-09 trig=  4.425000e-09
+dl_c3f_2            =  2.930211e-10 targ=  4.718021e-09 trig=  4.425000e-09
+dl_c4f_2            =  3.787227e-10 targ=  4.803723e-09 trig=  4.425000e-09
+dl_c1t_3            =  1.484072e-10 targ=  6.573407e-09 trig=  6.425000e-09
+dl_c2t_3            =  1.852215e-10 targ=  6.610221e-09 trig=  6.425000e-09
+dl_c3t_3            =  2.425334e-10 targ=  6.667533e-09 trig=  6.425000e-09
+dl_c4t_3            =  3.117716e-10 targ=  6.736772e-09 trig=  6.425000e-09
+dl_c1f_3            =  4.157453e-09 targ=  1.058245e-08 trig=  6.425000e-09
+dl_c2f_3            =  8.140645e-09 targ=  1.456565e-08 trig=  6.425000e-09
+dl_c3f_3            =  6.133134e-09 targ=  1.255813e-08 trig=  6.425000e-09
+dl_c4f_3            =  4.143851e-09 targ=  1.056885e-08 trig=  6.425000e-09
+dl_c1t_4            =  1.485621e-10 targ=  8.573562e-09 trig=  8.425000e-09
+dl_c2t_4            =  1.414390e-10 targ=  8.566439e-09 trig=  8.425000e-09
+dl_c3t_4            =  1.455112e-10 targ=  8.570511e-09 trig=  8.425000e-09
+dl_c4t_4            =  1.467340e-10 targ=  8.571734e-09 trig=  8.425000e-09
+dl_c1f_4            =  2.157453e-09 targ=  1.058245e-08 trig=  8.425000e-09
+dl_c2f_4            =  6.140645e-09 targ=  1.456565e-08 trig=  8.425000e-09
+dl_c3f_4            =  4.133134e-09 targ=  1.255813e-08 trig=  8.425000e-09
+dl_c4f_4            =  2.143851e-09 targ=  1.056885e-08 trig=  8.425000e-09
+dl_c1t_5            =  2.194822e-09 targ=  1.261982e-08 trig=  1.042500e-08
+dl_c2t_5            =  1.363064e-10 targ=  1.056131e-08 trig=  1.042500e-08
+dl_c3t_5            =  1.898944e-10 targ=  1.061489e-08 trig=  1.042500e-08
+dl_c4t_5            =  6.149961e-09 targ=  1.657496e-08 trig=  1.042500e-08
+dl_c1f_5            =  1.574527e-10 targ=  1.058245e-08 trig=  1.042500e-08
+dl_c2f_5            =  4.140645e-09 targ=  1.456565e-08 trig=  1.042500e-08
+dl_c3f_5            =  2.133134e-09 targ=  1.255813e-08 trig=  1.042500e-08
+dl_c4f_5            =  1.438508e-10 targ=  1.056885e-08 trig=  1.042500e-08
+dl_c1t_6            =  1.948219e-10 targ=  1.261982e-08 trig=  1.242500e-08
+dl_c2t_6            =  2.412392e-10 targ=  1.266624e-08 trig=  1.242500e-08
+dl_c3t_6            =  4.244370e-09 targ=  1.666937e-08 trig=  1.242500e-08
+dl_c4t_6            =  4.149961e-09 targ=  1.657496e-08 trig=  1.242500e-08
+dl_c1f_6            =  2.152320e-09 targ=  1.457732e-08 trig=  1.242500e-08
+dl_c2f_6            =  2.140645e-09 targ=  1.456565e-08 trig=  1.242500e-08
+dl_c3f_6            =  1.331340e-10 targ=  1.255813e-08 trig=  1.242500e-08
+dl_c4f_6            =  1.943393e-10 targ=  1.261934e-08 trig=  1.242500e-08
+dl_c1t_7            =  2.153571e-09 targ=  1.657857e-08 trig=  1.442500e-08
+dl_c2t_7            =  2.189804e-09 targ=  1.661480e-08 trig=  1.442500e-08
+dl_c3t_7            =  2.244370e-09 targ=  1.666937e-08 trig=  1.442500e-08
+dl_c4t_7            =  2.149961e-09 targ=  1.657496e-08 trig=  1.442500e-08
+dl_c1f_7            =  1.523200e-10 targ=  1.457732e-08 trig=  1.442500e-08
+dl_c2f_7            =  1.406454e-10 targ=  1.456565e-08 trig=  1.442500e-08
+dl_c3f_7            =  1.441247e-10 targ=  1.456912e-08 trig=  1.442500e-08
+dl_c4f_7            =  1.485515e-10 targ=  1.457355e-08 trig=  1.442500e-08
+dl_c1t_8            =  1.535713e-10 targ=  1.657857e-08 trig=  1.642500e-08
+dl_c2t_8            =  1.898042e-10 targ=  1.661480e-08 trig=  1.642500e-08
+dl_c3t_8            =  2.443697e-10 targ=  1.666937e-08 trig=  1.642500e-08
+dl_c4t_8            =  1.499606e-10 targ=  1.657496e-08 trig=  1.642500e-08
+
+binary raw file "tb_cla_post.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xcla.dc1_0/y                               1.8
+c1t                                1.04364e-08
+xcla.dc2_0/y                               1.8
+c2t                                5.51739e-09
+xcla.dc1_1/y                               1.8
+c1f                                5.51739e-09
+xcla.dc2_1/y                               1.8
+c2f                                5.51739e-09
+xcla.dc3_0/y                               1.8
+c3t                                5.51739e-09
+xcla.dc3_1/y                               1.8
+c3f                                 5.5174e-09
+xcla.dc4_0/y                               1.8
+c4t                                5.37596e-09
+xcla.dc4_1/y                               1.8
+c4f                                5.37596e-09
+g2                                           0
+ck                                           0
+pt1                                          0
+pt3                                          0
+pt0                                          0
+pt2                                          0
+c0t                                          0
+g1                                           0
+g3                                           0
+g0                                           0
+k2                                         1.8
+c0f                                        1.8
+k1                                         1.8
+k3                                         1.8
+k0                                         1.8
+vc0f#branch                                  0
+vc0t#branch                                  0
+vk3#branch                                   0
+vk2#branch                                   0
+vk1#branch                                   0
+vk0#branch                                   0
+vg3#branch                                   0
+vg2#branch                                   0
+vg1#branch                                   0
+vg0#branch                                   0
+vpt3#branch                                  0
+vpt2#branch                                  0
+vpt1#branch                                  0
+vpt0#branch                                  0
+vck#branch                                   0
+vdd#branch                        -2.90161e-10
+
+ Reference value :  1.91280e-10
+ Reference value :  6.38500e-10
+ Reference value :  1.07150e-09
+ Reference value :  1.54650e-09
+ Reference value :  1.99450e-09
+ Reference value :  2.38450e-09
+ Reference value :  2.75850e-09
+ Reference value :  3.25850e-09
+ Reference value :  3.75950e-09
+ Reference value :  4.24950e-09
+ Reference value :  4.67350e-09
+ Reference value :  5.17550e-09
+ Reference value :  5.67150e-09
+ Reference value :  6.01950e-09
+ Reference value :  6.47850e-09
+ Reference value :  6.97250e-09
+ Reference value :  7.39050e-09
+ Reference value :  7.83550e-09
+ Reference value :  8.27450e-09
+ Reference value :  8.77350e-09
+ Reference value :  9.22650e-09
+ Reference value :  9.75750e-09
+ Reference value :  1.01195e-08
+ Reference value :  1.05885e-08
+ Reference value :  1.10875e-08
+ Reference value :  1.13885e-08
+ Reference value :  1.18865e-08
+ Reference value :  1.23555e-08
+ Reference value :  1.28145e-08
+ Reference value :  1.33185e-08
+ Reference value :  1.38205e-08
+ Reference value :  1.42885e-08
+ Reference value :  1.47725e-08
+ Reference value :  1.51835e-08
+ Reference value :  1.56535e-08
+ Reference value :  1.61145e-08
+ Reference value :  1.65565e-08
+ Reference value :  1.70115e-08
+ Reference value :  1.74715e-08
+ Reference value :  1.79485e-08
+No. of Data Rows : 18161
+
+  Measurements for Transient Analysis
+
+c1t_0               =  4.820604e-09
+c2t_0               =  -4.407691e-08
+c3t_0               =  -2.399477e-07
+c4t_0               =  -5.715419e-07
+c1f_0               =  1.800000e+00
+c2f_0               =  1.800000e+00
+c3f_0               =  1.800000e+00
+c4f_0               =  1.800000e+00
+c1t_1               =  1.800000e+00
+c2t_1               =  1.800000e+00
+c3t_1               =  1.799998e+00
+c4t_1               =  1.799911e+00
+c1f_1               =  4.210359e-07
+c2f_1               =  1.754940e-06
+c3f_1               =  5.202375e-06
+c4f_1               =  1.265351e-05
+c1t_2               =  3.914818e-07
+c2t_2               =  1.700799e-06
+c3t_2               =  5.515932e-06
+c4t_2               =  1.623825e-05
+c1f_2               =  1.800000e+00
+c2f_2               =  1.800000e+00
+c3f_2               =  1.799998e+00
+c4f_2               =  1.799904e+00
+c1t_3               =  1.800000e+00
+c2t_3               =  1.800000e+00
+c3t_3               =  1.800000e+00
+c4t_3               =  1.799975e+00
+c1f_3               =  -6.858558e-09
+c2f_3               =  9.973992e-07
+c3f_3               =  3.926927e-06
+c4f_3               =  1.252880e-05
+c1t_4               =  1.800000e+00
+c2t_4               =  1.800000e+00
+c3t_4               =  1.800000e+00
+c4t_4               =  1.800000e+00
+c1f_4               =  -7.198499e-09
+c2f_4               =  -4.327518e-08
+c3f_4               =  -1.866782e-07
+c4f_4               =  -5.973725e-07
+c1t_5               =  4.942206e-09
+c2t_5               =  1.800000e+00
+c3t_5               =  1.800000e+00
+c4t_5               =  -5.601713e-07
+c1f_5               =  1.800000e+00
+c2f_5               =  -4.247525e-08
+c3f_5               =  1.327473e-06
+c4f_5               =  1.800000e+00
+c1t_6               =  1.800000e+00
+c2t_6               =  1.800000e+00
+c3t_6               =  -2.301143e-07
+c4t_6               =  3.466034e-06
+c1f_6               =  4.210356e-07
+c2f_6               =  1.830317e-06
+c3f_6               =  1.800000e+00
+c4f_6               =  1.800000e+00
+c1t_7               =  4.948536e-09
+c2t_7               =  -4.307607e-08
+c3t_7               =  1.163134e-06
+c4t_7               =  -5.740741e-07
+c1f_7               =  1.800000e+00
+c2f_7               =  1.800000e+00
+c3f_7               =  1.800000e+00
+c4f_7               =  1.800000e+00
+c1t_8               =  1.800000e+00
+c2t_8               =  1.800000e+00
+c3t_8               =  1.800000e+00
+c4t_8               =  1.800000e+00
+c1f_8               =  -6.871360e-09
+c2f_8               =  1.034162e-06
+c3f_8               =  3.883033e-06
+c4f_8               =  -5.917783e-07
+dl_c1t_0            =  2.194795e-09 targ=  2.619795e-09 trig=  4.250000e-10
+dl_c2t_0            =  2.232460e-09 targ=  2.657460e-09 trig=  4.250000e-10
+dl_c3t_0            =  2.292717e-09 targ=  2.717717e-09 trig=  4.250000e-10
+dl_c4t_0            =  2.364432e-09 targ=  2.789432e-09 trig=  4.250000e-10
+dl_c1f_0            =  1.622070e-10 targ=  5.872070e-10 trig=  4.250000e-10
+dl_c2f_0            =  1.528353e-10 targ=  5.778353e-10 trig=  4.250000e-10
+dl_c3f_0            =  1.586806e-10 targ=  5.836806e-10 trig=  4.250000e-10
+dl_c4f_0            =  1.672852e-10 targ=  5.922852e-10 trig=  4.250000e-10
+dl_c1t_1            =  1.947951e-10 targ=  2.619795e-09 trig=  2.425000e-09
+dl_c2t_1            =  2.324602e-10 targ=  2.657460e-09 trig=  2.425000e-09
+dl_c3t_1            =  2.927171e-10 targ=  2.717717e-09 trig=  2.425000e-09
+dl_c4t_1            =  3.644317e-10 targ=  2.789432e-09 trig=  2.425000e-09
+dl_c1f_1            =  2.200856e-09 targ=  4.625856e-09 trig=  2.425000e-09
+dl_c2f_1            =  2.232809e-09 targ=  4.657809e-09 trig=  2.425000e-09
+dl_c3f_1            =  2.293021e-09 targ=  4.718021e-09 trig=  2.425000e-09
+dl_c4f_1            =  2.378723e-09 targ=  4.803723e-09 trig=  2.425000e-09
+dl_c1t_2            =  2.148407e-09 targ=  6.573407e-09 trig=  4.425000e-09
+dl_c2t_2            =  2.185221e-09 targ=  6.610221e-09 trig=  4.425000e-09
+dl_c3t_2            =  2.242533e-09 targ=  6.667533e-09 trig=  4.425000e-09
+dl_c4t_2            =  2.311772e-09 targ=  6.736772e-09 trig=  4.425000e-09
+dl_c1f_2            =  2.008557e-10 targ=  4.625856e-09 trig=  4.425000e-09
+dl_c2f_2            =  2.328091e-10 targ=  4.657809e-09 trig=  4.425000e-09
+dl_c3f_2            =  2.930211e-10 targ=  4.718021e-09 trig=  4.425000e-09
+dl_c4f_2            =  3.787227e-10 targ=  4.803723e-09 trig=  4.425000e-09
+dl_c1t_3            =  1.484072e-10 targ=  6.573407e-09 trig=  6.425000e-09
+dl_c2t_3            =  1.852215e-10 targ=  6.610221e-09 trig=  6.425000e-09
+dl_c3t_3            =  2.425334e-10 targ=  6.667533e-09 trig=  6.425000e-09
+dl_c4t_3            =  3.117716e-10 targ=  6.736772e-09 trig=  6.425000e-09
+dl_c1f_3            =  4.157453e-09 targ=  1.058245e-08 trig=  6.425000e-09
+dl_c2f_3            =  8.140645e-09 targ=  1.456565e-08 trig=  6.425000e-09
+dl_c3f_3            =  6.133134e-09 targ=  1.255813e-08 trig=  6.425000e-09
+dl_c4f_3            =  4.143851e-09 targ=  1.056885e-08 trig=  6.425000e-09
+dl_c1t_4            =  1.485621e-10 targ=  8.573562e-09 trig=  8.425000e-09
+dl_c2t_4            =  1.414390e-10 targ=  8.566439e-09 trig=  8.425000e-09
+dl_c3t_4            =  1.455112e-10 targ=  8.570511e-09 trig=  8.425000e-09
+dl_c4t_4            =  1.467340e-10 targ=  8.571734e-09 trig=  8.425000e-09
+dl_c1f_4            =  2.157453e-09 targ=  1.058245e-08 trig=  8.425000e-09
+dl_c2f_4            =  6.140645e-09 targ=  1.456565e-08 trig=  8.425000e-09
+dl_c3f_4            =  4.133134e-09 targ=  1.255813e-08 trig=  8.425000e-09
+dl_c4f_4            =  2.143851e-09 targ=  1.056885e-08 trig=  8.425000e-09
+dl_c1t_5            =  2.194822e-09 targ=  1.261982e-08 trig=  1.042500e-08
+dl_c2t_5            =  1.363064e-10 targ=  1.056131e-08 trig=  1.042500e-08
+dl_c3t_5            =  1.898944e-10 targ=  1.061489e-08 trig=  1.042500e-08
+dl_c4t_5            =  6.149961e-09 targ=  1.657496e-08 trig=  1.042500e-08
+dl_c1f_5            =  1.574527e-10 targ=  1.058245e-08 trig=  1.042500e-08
+dl_c2f_5            =  4.140645e-09 targ=  1.456565e-08 trig=  1.042500e-08
+dl_c3f_5            =  2.133134e-09 targ=  1.255813e-08 trig=  1.042500e-08
+dl_c4f_5            =  1.438508e-10 targ=  1.056885e-08 trig=  1.042500e-08
+dl_c1t_6            =  1.948219e-10 targ=  1.261982e-08 trig=  1.242500e-08
+dl_c2t_6            =  2.412392e-10 targ=  1.266624e-08 trig=  1.242500e-08
+dl_c3t_6            =  4.244370e-09 targ=  1.666937e-08 trig=  1.242500e-08
+dl_c4t_6            =  4.149961e-09 targ=  1.657496e-08 trig=  1.242500e-08
+dl_c1f_6            =  2.152320e-09 targ=  1.457732e-08 trig=  1.242500e-08
+dl_c2f_6            =  2.140645e-09 targ=  1.456565e-08 trig=  1.242500e-08
+dl_c3f_6            =  1.331340e-10 targ=  1.255813e-08 trig=  1.242500e-08
+dl_c4f_6            =  1.943393e-10 targ=  1.261934e-08 trig=  1.242500e-08
+dl_c1t_7            =  2.153571e-09 targ=  1.657857e-08 trig=  1.442500e-08
+dl_c2t_7            =  2.189804e-09 targ=  1.661480e-08 trig=  1.442500e-08
+dl_c3t_7            =  2.244370e-09 targ=  1.666937e-08 trig=  1.442500e-08
+dl_c4t_7            =  2.149961e-09 targ=  1.657496e-08 trig=  1.442500e-08
+dl_c1f_7            =  1.523200e-10 targ=  1.457732e-08 trig=  1.442500e-08
+dl_c2f_7            =  1.406454e-10 targ=  1.456565e-08 trig=  1.442500e-08
+dl_c3f_7            =  1.441247e-10 targ=  1.456912e-08 trig=  1.442500e-08
+dl_c4f_7            =  1.485515e-10 targ=  1.457355e-08 trig=  1.442500e-08
+dl_c1t_8            =  1.535713e-10 targ=  1.657857e-08 trig=  1.642500e-08
+dl_c2t_8            =  1.898042e-10 targ=  1.661480e-08 trig=  1.642500e-08
+dl_c3t_8            =  2.443697e-10 targ=  1.666937e-08 trig=  1.642500e-08
+dl_c4t_8            =  1.499606e-10 targ=  1.657496e-08 trig=  1.642500e-08
+
+
+Total analysis time (seconds) = 11.3138
+
+Total elapsed time (seconds) = 11.440 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available =  996.867 MB.
+Maximum ngspice program size =   94.742 MB.
+Current ngspice program size =   29.875 MB.
+
+Shared ngspice pages =   11.484 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   74.535 MB.
+
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Error: measure  dl_c1f_8  trig(TARG) : out of interval
+ .meas tran dl_c1f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c1f) val=0.9 rise=1 td=16375p failed!
+
+
+Error: measure  dl_c2f_8  trig(TARG) : out of interval
+ .meas tran dl_c2f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c2f) val=0.9 rise=1 td=16375p failed!
+
+
+Error: measure  dl_c3f_8  trig(TARG) : out of interval
+ .meas tran dl_c3f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c3f) val=0.9 rise=1 td=16375p failed!
+
+
+Error: measure  dl_c4f_8  trig(TARG) : out of interval
+ .meas tran dl_c4f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c4f) val=0.9 rise=1 td=16375p failed!
+
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Error: measure  dl_c1f_8  trig(TARG) : out of interval
+ .meas tran dl_c1f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c1f) val=0.9 rise=1 td=16375p failed!
+
+
+Error: measure  dl_c2f_8  trig(TARG) : out of interval
+ .meas tran dl_c2f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c2f) val=0.9 rise=1 td=16375p failed!
+
+
+Error: measure  dl_c3f_8  trig(TARG) : out of interval
+ .meas tran dl_c3f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c3f) val=0.9 rise=1 td=16375p failed!
+
+
+Error: measure  dl_c4f_8  trig(TARG) : out of interval
+ .meas tran dl_c4f_8 trig v(ck) val=0.9 rise=1 td=16225p targ v(c4f) val=0.9 rise=1 td=16375p failed!
+

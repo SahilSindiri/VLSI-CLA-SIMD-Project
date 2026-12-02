@@ -1,0 +1,17 @@
+
+4. Printing statistics.
+
+=== cla4 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       50 wires
+       63 wire bits
+        6 public wires
+       19 public wire bits
+        5 ports
+       14 port bits
+       20 cells
+       12   $_NAND_
+        8   $_XOR_
+

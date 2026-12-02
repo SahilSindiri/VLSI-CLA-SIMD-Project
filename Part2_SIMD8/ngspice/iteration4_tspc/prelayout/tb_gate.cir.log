@@ -1,0 +1,94 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: carry gating cell test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+mode                                         0
+xg.modeb                                   1.8
+xg.c4gb                                    1.8
+c4                                           0
+xg.xgn.ns1                         6.86578e-09
+cin1                               7.42331e-09
+vmode#branch                                 0
+vc4#branch                                   0
+vdd#branch                        -3.61644e-11
+
+ Reference value :  2.15550e-09
+ Reference value :  4.18650e-09
+ Reference value :  5.67650e-09
+ Reference value :  7.54450e-09
+ Reference value :  9.82150e-09
+ Reference value :  1.19805e-08
+ Reference value :  1.39505e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+tplh                =  9.291655e-11 targ=  2.117917e-09 trig=  2.025000e-09
+tphl                =  1.022135e-10 targ=  4.127214e-09 trig=  4.025000e-09
+vmax_mode1          =  4.230664e-03 at=  1.206050e-08
+
+binary raw file "tb_gate.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+mode                                         0
+xg.modeb                                   1.8
+xg.c4gb                                    1.8
+c4                                           0
+xg.xgn.ns1                         6.86578e-09
+cin1                               7.42331e-09
+vmode#branch                                 0
+vc4#branch                                   0
+vdd#branch                        -3.61644e-11
+
+ Reference value :  3.62800e-11
+ Reference value :  2.13150e-09
+ Reference value :  4.34250e-09
+ Reference value :  6.32550e-09
+ Reference value :  8.23050e-09
+ Reference value :  1.01585e-08
+ Reference value :  1.24075e-08
+ Reference value :  1.41455e-08
+ Reference value :  1.52395e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+tplh                =  9.291655e-11 targ=  2.117917e-09 trig=  2.025000e-09
+tphl                =  1.022135e-10 targ=  4.127214e-09 trig=  4.025000e-09
+vmax_mode1          =  4.230664e-03 at=  1.206050e-08
+
+
+Total analysis time (seconds) = 1.86775
+
+Total elapsed time (seconds) = 1.877 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available = 4074.270 MB.
+Maximum ngspice program size =   82.406 MB.
+Current ngspice program size =   17.156 MB.
+
+Shared ngspice pages =   11.098 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   62.199 MB.
+

@@ -1,0 +1,248 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: sum_post test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xs.inv_1/y                                 1.8
+s0                                 2.65868e-08
+p0                                           0
+c0                                           0
+xs.inv_0/y                                 1.8
+xs.inv_3/y                                 1.8
+s1                                 2.65868e-08
+p1                                           0
+c1                                           0
+xs.inv_2/y                                 1.8
+xs.inv_5/y                                 1.8
+s2                                 2.65868e-08
+p2                                           0
+c2                                           0
+xs.inv_4/y                                 1.8
+xs.inv_7/y                                 1.8
+s3                                 2.65868e-08
+p3                                           0
+c3                                           0
+xs.inv_6/y                                 1.8
+vc3#branch                                   0
+vc2#branch                                   0
+vc1#branch                                   0
+vc0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -2.12878e-10
+
+ Reference value :  6.59280e-10
+ Reference value :  1.38128e-09
+ Reference value :  2.08650e-09
+ Reference value :  2.83250e-09
+ Reference value :  3.55650e-09
+ Reference value :  4.27350e-09
+ Reference value :  5.02750e-09
+ Reference value :  5.76750e-09
+ Reference value :  6.45350e-09
+ Reference value :  7.14250e-09
+ Reference value :  7.91650e-09
+ Reference value :  8.66250e-09
+ Reference value :  9.42850e-09
+ Reference value :  1.01835e-08
+ Reference value :  1.09625e-08
+ Reference value :  1.17305e-08
+ Reference value :  1.24885e-08
+ Reference value :  1.31875e-08
+ Reference value :  1.39595e-08
+ Reference value :  1.47435e-08
+ Reference value :  1.55535e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+s0_0                =  2.658683e-08
+s1_0                =  2.658683e-08
+s2_0                =  2.658684e-08
+s3_0                =  2.658683e-08
+s0_1                =  1.799897e+00
+s1_1                =  1.799897e+00
+s2_1                =  1.799897e+00
+s3_1                =  1.799897e+00
+s0_2                =  1.799837e+00
+s1_2                =  1.799837e+00
+s2_2                =  1.799837e+00
+s3_2                =  1.799837e+00
+s0_3                =  2.989124e-04
+s1_3                =  2.991294e-04
+s2_3                =  2.991294e-04
+s3_3                =  2.969999e-04
+s0_4                =  1.799898e+00
+s1_4                =  1.799829e+00
+s2_4                =  1.799898e+00
+s3_4                =  1.799829e+00
+s0_5                =  -3.461589e-06
+s1_5                =  2.991278e-04
+s2_5                =  -3.461402e-06
+s3_5                =  2.969982e-04
+s0_6                =  1.799897e+00
+s1_6                =  1.289023e-04
+s2_6                =  1.799825e+00
+s3_6                =  -4.184604e-05
+s0_7                =  1.799837e+00
+s1_7                =  -4.185271e-05
+s2_7                =  1.799895e+00
+s3_7                =  2.686533e-04
+tp_p0_s0            =  1.325934e-10 targ=  2.157593e-09 trig=  2.025000e-09
+
+binary raw file "tb_sum_post.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+xs.inv_1/y                                 1.8
+s0                                 2.65868e-08
+p0                                           0
+c0                                           0
+xs.inv_0/y                                 1.8
+xs.inv_3/y                                 1.8
+s1                                 2.65868e-08
+p1                                           0
+c1                                           0
+xs.inv_2/y                                 1.8
+xs.inv_5/y                                 1.8
+s2                                 2.65868e-08
+p2                                           0
+c2                                           0
+xs.inv_4/y                                 1.8
+xs.inv_7/y                                 1.8
+s3                                 2.65868e-08
+p3                                           0
+c3                                           0
+xs.inv_6/y                                 1.8
+vc3#branch                                   0
+vc2#branch                                   0
+vc1#branch                                   0
+vc0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -2.12878e-10
+
+ Reference value :  1.95280e-10
+ Reference value :  9.74280e-10
+ Reference value :  1.69428e-09
+ Reference value :  2.41250e-09
+ Reference value :  3.06850e-09
+ Reference value :  3.80450e-09
+ Reference value :  4.55850e-09
+ Reference value :  5.33450e-09
+ Reference value :  6.10650e-09
+ Reference value :  6.86550e-09
+ Reference value :  7.57650e-09
+ Reference value :  8.27550e-09
+ Reference value :  9.04350e-09
+ Reference value :  9.81350e-09
+ Reference value :  1.06065e-08
+ Reference value :  1.14055e-08
+ Reference value :  1.22055e-08
+ Reference value :  1.29195e-08
+ Reference value :  1.37245e-08
+ Reference value :  1.44995e-08
+ Reference value :  1.52935e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+s0_0                =  2.658683e-08
+s1_0                =  2.658683e-08
+s2_0                =  2.658684e-08
+s3_0                =  2.658683e-08
+s0_1                =  1.799897e+00
+s1_1                =  1.799897e+00
+s2_1                =  1.799897e+00
+s3_1                =  1.799897e+00
+s0_2                =  1.799837e+00
+s1_2                =  1.799837e+00
+s2_2                =  1.799837e+00
+s3_2                =  1.799837e+00
+s0_3                =  2.989124e-04
+s1_3                =  2.991294e-04
+s2_3                =  2.991294e-04
+s3_3                =  2.969999e-04
+s0_4                =  1.799898e+00
+s1_4                =  1.799829e+00
+s2_4                =  1.799898e+00
+s3_4                =  1.799829e+00
+s0_5                =  -3.461589e-06
+s1_5                =  2.991278e-04
+s2_5                =  -3.461402e-06
+s3_5                =  2.969982e-04
+s0_6                =  1.799897e+00
+s1_6                =  1.289023e-04
+s2_6                =  1.799825e+00
+s3_6                =  -4.184604e-05
+s0_7                =  1.799837e+00
+s1_7                =  -4.185271e-05
+s2_7                =  1.799895e+00
+s3_7                =  2.686533e-04
+tp_p0_s0            =  1.325934e-10 targ=  2.157593e-09 trig=  2.025000e-09
+
+
+Total analysis time (seconds) = 5.21528
+
+Total elapsed time (seconds) = 5.268 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available = 3969.891 MB.
+Maximum ngspice program size =   94.496 MB.
+Current ngspice program size =   29.590 MB.
+
+Shared ngspice pages =   11.441 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   74.289 MB.
+
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

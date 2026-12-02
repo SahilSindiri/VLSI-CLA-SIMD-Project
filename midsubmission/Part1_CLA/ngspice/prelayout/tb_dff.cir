@@ -1,0 +1,17 @@
+DFF functional test
+.include TSMC_180nm.txt
+.include dff.cir
+Vdd vdd 0 1.8
+X1 d clk q qb vdd 0 dff
+Cq q 0 10f
+Vclk clk 0 PULSE(0 1.8 2n 50p 50p 1.95n 4n)
+Vd d 0 PWL(0p 0 4500p 0 4550p 1.8 8500p 1.8 8550p 0 12500p 0 12550p 1.8 20500p 1.8 20550p 0
++ 28500p 0 28550p 1.8 32500p 1.8 32550p 0)
+.tran 1p 36n
+.meas tran tcq_lh TRIG v(clk) VAL=0.9 RISE=2 TARG v(q) VAL=0.9 RISE=1
+.meas tran tcq_hl TRIG v(clk) VAL=0.9 RISE=3 TARG v(q) VAL=0.9 FALL=1 TD=9n
+.control
+run
+plot v(clk)+4 v(d)+2 v(q) title 'SahilSindiri_2025102065_P1_Q3_DFF'
+.endc
+.end

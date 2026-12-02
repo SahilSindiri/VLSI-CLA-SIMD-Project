@@ -1,0 +1,114 @@
+timestamp 1793716910
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use nand2 nand2_4 1 0 190 0 1 0
+use nand2 nand2_3 1 0 154 0 1 0
+use nand2 nand2_2 1 0 118 0 1 0
+use nand3 nand3_0 1 0 72 0 1 0
+use nand2 nand2_1 1 0 36 0 1 0
+use nand2 nand2_0 1 0 0 0 1 0
+port "qb" 4 228 106 228 106 m3
+port "q" 3 209 133 209 133 m3
+port "d" 1 147 133 147 133 m3
+port "clk" 2 111 133 111 133 m3
+port "gnd" 6 2 3 2 3 m1
+port "vdd" 5 2 89 2 89 m1
+node "qb" 5 1579.67 228 106 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 410 280 360 154 0 0 0 0 0 0
+node "m2_109_122#" 9 2961.98 109 122 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 777 528 520 218 0 0 0 0 0 0
+node "m2_8_104#" 8 2390.09 8 104 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 615 420 710 294 0 0 0 0 0 0
+node "m2_18_113#" 11 3567.28 18 113 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 928 632 795 328 0 0 0 0 0 0
+node "m2_27_122#" 5 1934.57 27 122 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 518 352 110 54 0 0 0 0 0 0
+node "q" 6 2142.66 209 133 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 572 388 170 78 0 0 0 0 0 0
+node "d" 3 1072.48 147 133 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 286 194 85 44 0 0 0 0 0 0
+node "clk" 6 2171.33 111 133 m3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 572 388 315 136 0 0 0 0 0 0
+node "gnd" 0 21.0864 2 3 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0 0 0 0 0 0 0
+node "vdd" 0 21.0864 2 89 m1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 16 16 0 0 0 0 0 0 0 0 0 0
+cap "m2_18_113#" "m2_27_122#" 330.444
+cap "clk" "m2_109_122#" 165.24
+cap "m2_8_104#" "m2_109_122#" 147.474
+cap "m2_18_113#" "m2_109_122#" 309.654
+cap "m2_109_122#" "d" 239.313
+cap "q" "m2_18_113#" 130.5
+cap "m2_18_113#" "qb" 207.698
+cap "q" "m2_109_122#" 348.825
+cap "clk" "m2_8_104#" 245.66
+cap "clk" "m2_18_113#" 277.974
+cap "m2_8_104#" "m2_18_113#" 732.402
+cap "m2_8_104#" "d" 188.577
+cap "m2_109_122#" "qb" 188.577
+cap "m2_18_113#" "d" 73.737
+cap "clk" "m2_27_122#" 125.031
+cap "m2_8_104#" "m2_27_122#" 147.474
+cap "q" "qb" 147.474
+cap "nand3_0/vdd" "nand2_0/A2" 267.015
+cap "nand2_0/A2" "nand2_0/Y" 235.228
+cap "nand3_0/A1" "nand3_0/vdd" 498.207
+cap "nand2_1/A2" "nand2_1/A1" -7.45714
+cap "nand2_0/A1" "nand2_0/A2" -7.45714
+cap "nand3_0/vdd" "nand2_1/A1" 498.207
+cap "nand2_1/Y" "nand3_0/vdd" 600.56
+cap "nand2_1/Y" "nand2_1/A2" 235.228
+cap "nand3_0/A2" "nand3_0/Y" 243.928
+cap "nand3_0/A3" "nand3_0/A2" -3.72857
+cap "nand3_0/A2" "nand3_0/vdd" 267.015
+cap "nand3_0/A3" "nand3_0/vdd" -20.16
+cap "nand2_1/A2" "nand3_0/vdd" 267.015
+cap "nand3_0/vdd" "nand2_0/Y" 600.56
+cap "nand3_0/A2" "nand3_0/A1" -7.45714
+cap "nand3_0/vdd" "nand2_0/A1" 498.207
+cap "nand2_3/Y" "nand2_4/vdd" 600.56
+cap "nand3_0/A3" "nand3_0/A2" -3.72857
+cap "nand2_4/vdd" "nand2_2/A1" 498.207
+cap "nand2_4/A1" "nand2_4/vdd" 319.676
+cap "nand2_2/A2" "nand2_2/A1" -7.45714
+cap "nand2_3/A2" "nand2_3/A1" -7.45714
+cap "nand2_4/vdd" "nand2_2/A2" 267.015
+cap "nand3_0/A3" "nand2_4/vdd" 486.844
+cap "nand2_4/vdd" "nand2_3/A1" 498.207
+cap "nand2_4/vdd" "nand3_0/Y" 378.174
+cap "nand2_3/Y" "nand2_3/A2" 235.228
+cap "nand2_4/vdd" "nand2_2/Y" 600.56
+cap "nand3_0/A3" "nand3_0/Y" 65.4564
+cap "nand2_3/A2" "nand2_4/vdd" 267.015
+cap "nand2_2/A2" "nand2_2/Y" 235.228
+cap "nand2_4/vdd" "nand2_4/A2" 267.015
+cap "nand2_4/vdd" "nand2_4/A1" 16.3358
+cap "nand2_4/Y" "nand2_4/A2" 235.228
+cap "nand2_4/A1" "nand2_4/A2" -7.45714
+cap "nand2_4/vdd" "nand2_4/Y" 600.56
+subcap "m2_109_122#" -2229.96
+subcap "qb" -1418.85
+merge "nand2_4/A2" "nand3_0/Y" -2024.98 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -136 -109 -65 -31 0 0 0 0 0 0
+merge "nand3_0/Y" "nand2_2/A1"
+merge "nand2_2/A1" "m2_109_122#"
+merge "nand2_4/Y" "nand2_3/A1" -1436.38 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -104 -82 -340 -146 0 0 0 0 0 0
+merge "nand2_3/A1" "qb"
+merge "nand2_2/Y" "nand2_0/A1" -1957.72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -27 -95 -225 -105 0 0 0 0 0 0
+merge "nand2_0/A1" "nand3_0/A2"
+merge "nand3_0/A2" "m2_8_104#"
+merge "nand2_3/A2" "nand2_0/A2" -2728.07 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -160 -140 -385 -159 0 0 0 0 0 0
+merge "nand2_0/A2" "nand2_1/Y"
+merge "nand2_1/Y" "nand3_0/A1"
+merge "nand3_0/A1" "m2_18_113#"
+merge "nand2_1/A2" "nand3_0/A3" -1608.54 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -136 -116 -34 -36 0 0 0 0 0 0
+merge "nand3_0/A3" "clk"
+merge "nand2_0/gnd" "gnd" -36.072 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 0 0 0 0 0 0 0 0 0 0
+merge "gnd" "nand2_1/gnd"
+merge "nand2_1/gnd" "nand3_0/gnd"
+merge "nand3_0/gnd" "nand2_2/gnd"
+merge "nand2_2/gnd" "nand2_3/gnd"
+merge "nand2_3/gnd" "nand2_4/gnd"
+merge "nand2_3/Y" "nand2_4/A1" -1803.91 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -236 -178 -58 -72 0 0 0 0 0 0
+merge "nand2_4/A1" "q"
+merge "nand2_0/vdd" "nand2_1/vdd" -36.072 0 0 0 0 0 -246 0 0 0 0 0 0 0 0 0 -36 0 0 0 0 0 0 0 0 0 0
+merge "nand2_1/vdd" "nand3_0/vdd"
+merge "nand3_0/vdd" "vdd"
+merge "vdd" "nand2_2/vdd"
+merge "nand2_2/vdd" "nand2_3/vdd"
+merge "nand2_3/vdd" "nand2_4/vdd"
+merge "nand2_0/Y" "nand2_1/A1" -1229.43 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -54 -54 0 0 0 0 0 0 0 0
+merge "nand2_1/A1" "m2_27_122#"
+merge "nand2_2/A2" "d" -979.017 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -118 -89 -34 -38 0 0 0 0 0 0

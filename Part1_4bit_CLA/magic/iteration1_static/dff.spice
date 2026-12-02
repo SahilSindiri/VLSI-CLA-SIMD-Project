@@ -1,0 +1,97 @@
+* NGSPICE file created from dff.ext - technology: scmos
+
+.subckt dff d clk q qb vdd gnd
+M1000 nand3_0/Y clk nand3_0/a_24_10# Gnd nfet w=1.62u l=0.18u
++  ad=0.8748p pd=4.32u as=1.1664p ps=4.68u
+M1001 nand3_0/Y clk vdd vdd pfet w=1.08u l=0.18u
++  ad=1.3608p pd=6.84u as=7.1928p ps=39.24u
+M1002 nand3_0/a_24_10# nand2_2/Y nand3_0/a_14_10# Gnd nfet w=1.62u l=0.18u
++  ad=0p pd=0u as=1.1664p ps=4.68u
+M1003 vdd nand2_2/Y nand3_0/Y vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 nand3_0/a_14_10# nand2_1/Y gnd Gnd nfet w=1.62u l=0.18u
++  ad=0p pd=0u as=3.7908p ps=20.52u
+M1005 nand3_0/Y nand2_1/Y vdd vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 nand2_0/Y nand2_1/Y nand2_0/a_14_10# Gnd nfet w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.7776p ps=3.6u
+M1007 vdd nand2_1/Y nand2_0/Y vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=3.6u
+M1008 nand2_0/a_14_10# nand2_2/Y gnd Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 nand2_0/Y nand2_2/Y vdd vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 nand2_1/Y clk nand2_1/a_14_10# Gnd nfet w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.7776p ps=3.6u
+M1011 vdd clk nand2_1/Y vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=3.6u
+M1012 nand2_1/a_14_10# nand2_0/Y gnd Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 nand2_1/Y nand2_0/Y vdd vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1014 nand2_2/Y d nand2_2/a_14_10# Gnd nfet w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.7776p ps=3.6u
+M1015 vdd d nand2_2/Y vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=3.6u
+M1016 nand2_2/a_14_10# nand3_0/Y gnd Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 nand2_2/Y nand3_0/Y vdd vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1018 q nand2_1/Y nand2_3/a_14_10# Gnd nfet w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.7776p ps=3.6u
+M1019 vdd nand2_1/Y q vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=3.6u
+M1020 nand2_3/a_14_10# qb gnd Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1021 q qb vdd vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1022 qb nand3_0/Y nand2_4/a_14_10# Gnd nfet w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0.7776p ps=3.6u
+M1023 vdd nand3_0/Y qb vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0.7776p ps=3.6u
+M1024 nand2_4/a_14_10# q gnd Gnd nfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1025 qb q vdd vdd pfet w=1.08u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 nand2_2/Y vdd 1.74fF
+C1 vdd clk 0.86fF
+C2 vdd q 1.24fF
+C3 gnd nand2_1/Y 0.04fF
+C4 nand2_2/Y d 0.75fF
+C5 qb q 0.15fF
+C6 nand2_0/Y gnd 0.04fF
+C7 gnd nand3_0/Y 0.04fF
+C8 nand2_2/Y nand2_1/Y 0.97fF
+C9 clk nand2_1/Y 0.84fF
+C10 qb vdd 1.41fF
+C11 q nand2_1/Y 0.69fF
+C12 nand2_2/Y nand2_0/Y 0.15fF
+C13 nand2_2/Y nand3_0/Y 0.54fF
+C14 d vdd 0.33fF
+C15 nand2_0/Y clk 0.25fF
+C16 nand3_0/Y clk 0.55fF
+C17 q nand3_0/Y 0.47fF
+C18 vdd nand2_1/Y 2.07fF
+C19 nand2_2/Y gnd 0.04fF
+C20 qb nand2_1/Y 0.33fF
+C21 vdd nand2_0/Y 1.41fF
+C22 vdd nand3_0/Y 1.64fF
+C23 q gnd 0.04fF
+C24 d nand2_1/Y 0.07fF
+C25 nand2_2/Y clk 0.37fF
+C26 qb nand3_0/Y 0.75fF
+C27 d nand3_0/Y 0.36fF
+C28 nand2_0/Y nand2_1/Y 0.89fF
+C29 nand3_0/Y nand2_1/Y 0.31fF
+C30 qb gnd 0.04fF
+C31 q Gnd 2.63fF
+C32 gnd Gnd 0.69fF
+C33 qb Gnd 0.65fF
+C34 vdd Gnd 9.40fF
+C35 d Gnd 1.39fF
+C36 nand3_0/Y Gnd 1.53fF
+C37 nand2_0/Y Gnd 2.42fF
+C38 clk Gnd 2.77fF
+C39 nand2_2/Y Gnd 3.16fF
+C40 nand2_1/Y Gnd 4.65fF
+.ends

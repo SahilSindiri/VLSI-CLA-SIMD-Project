@@ -1,0 +1,64 @@
+cla_pre test
+.include TSMC_180nm.txt
+.include cla.cir
+Vdd vdd 0 1.8
+Xcla p0 p1 p2 p3 g0 g1 g2 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd 0 cla
+Vp0 p0 0 PWL(0p 0 2000p 0 2050p 1.8 6000p 1.8 6050p 0 12000p 0 12050p 1.8 14000p 1.8
++ 14050p 0)
+Vp1 p1 0 PWL(0p 0 2000p 0 2050p 1.8 8000p 1.8 8050p 0 12000p 0 12050p 1.8 14000p 1.8
++ 14050p 0)
+Vp2 p2 0 PWL(0p 0 2000p 0 2050p 1.8 8000p 1.8 8050p 0 10000p 0 10050p 1.8 12000p 1.8
++ 12050p 0)
+Vp3 p3 0 PWL(0p 0 2000p 0 2050p 1.8 8000p 1.8 8050p 0 12000p 0 12050p 1.8 14000p 1.8
++ 14050p 0)
+Vg0 g0 0 PWL(0p 0 6000p 0 6050p 1.8 10000p 1.8 10050p 0)
+Vg1 g1 0 PWL(0p 0 8000p 0 8050p 1.8 12000p 1.8 12050p 0)
+Vg2 g2 0 PWL(0p 0 8000p 0 8050p 1.8 10000p 1.8 10050p 0)
+Vgb0 gb0 0 PWL(0p 1.8 6000p 1.8 6050p 0 10000p 0 10050p 1.8)
+Vgb1 gb1 0 PWL(0p 1.8 8000p 1.8 8050p 0 12000p 0 12050p 1.8)
+Vgb2 gb2 0 PWL(0p 1.8 8000p 1.8 8050p 0 10000p 0 10050p 1.8)
+Vgb3 gb3 0 PWL(0p 1.8 8000p 1.8 8050p 0 10000p 0 10050p 1.8)
+Vc0 c0 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 12000p 0 12050p 1.8)
+Cc1 c1 0 5f
+Cc2 c2 0 5f
+Cc3 c3 0 5f
+Cc4 c4 0 5f
+.tran 1p 16n
+.meas tran c1_0 FIND v(c1) AT=1.9n
+.meas tran c2_0 FIND v(c2) AT=1.9n
+.meas tran c3_0 FIND v(c3) AT=1.9n
+.meas tran c4_0 FIND v(c4) AT=1.9n
+.meas tran c1_1 FIND v(c1) AT=3.9n
+.meas tran c2_1 FIND v(c2) AT=3.9n
+.meas tran c3_1 FIND v(c3) AT=3.9n
+.meas tran c4_1 FIND v(c4) AT=3.9n
+.meas tran c1_2 FIND v(c1) AT=5.9n
+.meas tran c2_2 FIND v(c2) AT=5.9n
+.meas tran c3_2 FIND v(c3) AT=5.9n
+.meas tran c4_2 FIND v(c4) AT=5.9n
+.meas tran c1_3 FIND v(c1) AT=7.9n
+.meas tran c2_3 FIND v(c2) AT=7.9n
+.meas tran c3_3 FIND v(c3) AT=7.9n
+.meas tran c4_3 FIND v(c4) AT=7.9n
+.meas tran c1_4 FIND v(c1) AT=9.9n
+.meas tran c2_4 FIND v(c2) AT=9.9n
+.meas tran c3_4 FIND v(c3) AT=9.9n
+.meas tran c4_4 FIND v(c4) AT=9.9n
+.meas tran c1_5 FIND v(c1) AT=11.9n
+.meas tran c2_5 FIND v(c2) AT=11.9n
+.meas tran c3_5 FIND v(c3) AT=11.9n
+.meas tran c4_5 FIND v(c4) AT=11.9n
+.meas tran c1_6 FIND v(c1) AT=13.9n
+.meas tran c2_6 FIND v(c2) AT=13.9n
+.meas tran c3_6 FIND v(c3) AT=13.9n
+.meas tran c4_6 FIND v(c4) AT=13.9n
+.meas tran c1_7 FIND v(c1) AT=15.9n
+.meas tran c2_7 FIND v(c2) AT=15.9n
+.meas tran c3_7 FIND v(c3) AT=15.9n
+.meas tran c4_7 FIND v(c4) AT=15.9n
+.meas tran tp_c0_c4 TRIG v(c0) VAL=0.9 FALL=1 TARG v(c4) VAL=0.9 FALL=1
+.control
+run
+plot v(c0)+8 v(c1)+6 v(c2)+4 v(c3)+2 v(c4) title 'SahilSindiri_2025102065_P1_Q3_CLA'
+.endc
+.end

@@ -1,0 +1,87 @@
+DFF setup time characterisation
+.include TSMC_180nm.txt
+.include dff_ext.cir
+Vdd vdd 0 1.8
+X1 dr clk qr qbr vdd 0 dff
+X2 df clk qf qbf vdd 0 dff
+Cqr qr 0 10f
+Cqf qf 0 10f
+Vclk clk 0 PULSE(0 1.8 2n 50p 50p 1.95n 4n)
+Vdr dr 0 PULSE(0 1.8 5.7n 50p 50p 10n 20n)
+Vdf df 0 PULSE(1.8 0 5.7n 50p 50p 10n 20n)
+.tran 1p 9.6n
+.control
+let n = 0
+let npt = 126
+let tsu_ps_all = vector(126)
+let tr_all = vector(126)*0 - 1
+let tf_all = vector(126)*0 - 1
+foreach t 400 396 392 388 384 380 376 372 368 364 360 356 352 348 344 340 336 332 328 324 320 316 312 308 304 300 296 292 288 284 280 276 272 268 264 260 256 252 248 244 240 236 232 228 224 220 216 212 208 204 200 196 192 188 184 180 176 172 168 164 160 156 152 148 144 140 136 132 128 124 120 116 112 108 104 100 96 92 88 84 80 76 72 68 64 60 56 52 48 44 40 36 32 28 24 20 16 12 8 4 0 -4 -8 -12 -16 -20 -24 -28 -32 -36 -40 -44 -48 -52 -56 -60 -64 -68 -72 -76 -80 -84 -88 -92 -96 -100
+  let td = 6.025e-9 - $t*1e-12 - 25e-12
+  alter @vdr[pulse] = [ 0 1.8 $&td 50p 50p 10n 20n ]
+  alter @vdf[pulse] = [ 1.8 0 $&td 50p 50p 10n 20n ]
+  run
+  meas tran tqr trig v(clk) val=0.9 rise=2 targ v(qr) val=0.9 rise=1
+  meas tran tqf trig v(clk) val=0.9 rise=2 targ v(qf) val=0.9 fall=1
+  meas tran qr_end find v(qr) at=9.5n
+  meas tran qf_end find v(qf) at=9.5n
+  let const.tsu_ps_all[const.n] = $t
+  let const.tr_all[const.n] = tqr*1e12
+  let const.tf_all[const.n] = tqf*1e12
+  if qr_end < 0.9
+    let const.tr_all[const.n] = -1
+  end
+  if qf_end > 0.9
+    let const.tf_all[const.n] = -1
+  end
+  let const.n = const.n + 1
+  destroy
+end
+setplot const
+let nom_r = tr_all[0]
+let nom_f = tf_all[0]
+let b_r = tsu_ps_all[0]
+let b_f = tsu_ps_all[0]
+let ok_r = 1
+let ok_f = 1
+let m_r = 0
+let m_f = 0
+let i = 0
+while i < npt
+  if ok_r = 1
+    if tr_all[i] > 0 and tr_all[i] <= 1.1*nom_r
+      let b_r = tsu_ps_all[i]
+    else
+      let ok_r = 0
+    end
+  end
+  if ok_f = 1
+    if tf_all[i] > 0 and tf_all[i] <= 1.1*nom_f
+      let b_f = tsu_ps_all[i]
+    else
+      let ok_f = 0
+    end
+  end
+  if tr_all[i] > 0
+    let m_r = i
+  end
+  if tf_all[i] > 0
+    let m_f = i
+  end
+  let i = i + 1
+end
+let mm = m_r
+if m_f < m_r
+  let mm = m_f
+end
+let tsu_ps = tsu_ps_all[0,$&mm]
+let tcq_d_rise_ps = tr_all[0,$&mm]
+let tcq_d_fall_ps = tf_all[0,$&mm]
+print tsu_ps_all tr_all tf_all
+echo "NOMINAL_RISE_PS $&nom_r"
+echo "NOMINAL_FALL_PS $&nom_f"
+echo "BOUND_RISE_PS $&b_r"
+echo "BOUND_FALL_PS $&b_f"
+plot tcq_d_rise_ps tcq_d_fall_ps vs tsu_ps xlabel tsu_ps ylabel tcq_ps title 'SahilSindiri_2025102065_P1_Q5_DFF_setup_post'
+.endc
+.end

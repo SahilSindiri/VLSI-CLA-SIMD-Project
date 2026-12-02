@@ -1,0 +1,108 @@
+* cla4 subcircuit netlist - included by the tb_*.cir testbenches, not run on its own
+.subckt inv A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt nand2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 ns1 A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt nand3 A1 A2 A3 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP3 vdd A3 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN2 ns1 A2 ns2 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN3 ns2 A3 Y gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+.ends
+
+.subckt nand4 A1 A2 A3 A4 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP3 vdd A3 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP4 Y A4 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN2 ns1 A2 ns2 gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN3 ns2 A3 ns3 gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN4 ns3 A4 Y gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+.ends
+
+.subckt nand5 A1 A2 A3 A4 A5 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP3 vdd A3 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP4 Y A4 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP5 vdd A5 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN2 ns1 A2 ns2 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN3 ns2 A3 ns3 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN4 ns3 A4 ns4 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN5 ns4 A5 Y gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+.ends
+
+.subckt aoi22 A1 A2 A3 A4 Y vdd gnd
+MP1 vdd A1 pX vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP2 pX A3 Y vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP3 Y A4 pX vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP4 pX A2 vdd vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN1 nn1 A1 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 Y A3 nn2 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN3 nn2 A4 gnd gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN4 gnd A2 nn1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt pgbit a b p g gb vdd gnd
+Xia a an vdd gnd inv
+Xib b bn vdd gnd inv
+Xx a b an bn p vdd gnd aoi22
+Xn a b gb vdd gnd nand2
+Xi gb g vdd gnd inv
+.ends
+
+.subckt pg4 a0 a1 a2 a3 b0 b1 b2 b3 p0 p1 p2 p3 g0 g1 g2 g3 gb0 gb1 gb2 gb3 vdd gnd
+Xb0 a0 b0 p0 g0 gb0 vdd gnd pgbit
+Xb1 a1 b1 p1 g1 gb1 vdd gnd pgbit
+Xb2 a2 b2 p2 g2 gb2 vdd gnd pgbit
+Xb3 a3 b3 p3 g3 gb3 vdd gnd pgbit
+.ends
+
+.subckt cla p0 p1 p2 p3 g0 g1 g2 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd gnd
+Xt10 p0 c0 t10 vdd gnd nand2
+Xo1 gb0 t10 c1 vdd gnd nand2
+Xt21 p1 g0 t21 vdd gnd nand2
+Xt20 p1 p0 c0 t20 vdd gnd nand3
+Xo2 gb1 t21 t20 c2 vdd gnd nand3
+Xt32 p2 g1 t32 vdd gnd nand2
+Xt31 p2 p1 g0 t31 vdd gnd nand3
+Xt30 p2 p1 p0 c0 t30 vdd gnd nand4
+Xo3 gb2 t32 t31 t30 c3 vdd gnd nand4
+Xt43 p3 g2 t43 vdd gnd nand2
+Xt42 p3 p2 g1 t42 vdd gnd nand3
+Xt41 p3 p2 p1 g0 t41 vdd gnd nand4
+Xt40 p3 p2 p1 p0 c0 t40 vdd gnd nand5
+Xo4 gb3 t43 t42 t41 t40 c4 vdd gnd nand5
+.ends
+
+.subckt xor2 a b y vdd gnd
+Xia a an vdd gnd inv
+Xib b bn vdd gnd inv
+Xx a b an bn y vdd gnd aoi22
+.ends
+
+.subckt sum4 p0 p1 p2 p3 c0 c1 c2 c3 s0 s1 s2 s3 vdd gnd
+Xx0 c0 p0 s0 vdd gnd xor2
+Xx1 c1 p1 s1 vdd gnd xor2
+Xx2 c2 p2 s2 vdd gnd xor2
+Xx3 c3 p3 s3 vdd gnd xor2
+.ends
+
+.subckt cla4 a0 a1 a2 a3 b0 b1 b2 b3 c0 s0 s1 s2 s3 c4 vdd gnd
+Xpg a0 a1 a2 a3 b0 b1 b2 b3 p0 p1 p2 p3 g0 g1 g2 g3 gb0 gb1 gb2 gb3 vdd gnd pg4
+Xcl p0 p1 p2 p3 g0 g1 g2 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd gnd cla
+Xsm p0 p1 p2 p3 c0 c1 c2 c3 s0 s1 s2 s3 vdd gnd sum4
+.ends
+

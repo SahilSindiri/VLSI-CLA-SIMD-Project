@@ -1,0 +1,24 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_PG_bit0.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_PG_all.png 1400 974
+pg pre {'A': [0, 15, 0, 15, 5, 10, 3, 12], 'B': [0, 0, 15, 15, 10, 10, 6, 9], 'p': [0, 15, 15, 0, 15, 0, 5, 5], 'g': [0, 0, 0, 15, 0, 10, 2, 8], 'ok': True, 'tp_a0_p0': 1.264115e-10, 'tp_a0_g0': 8.476872e-11}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_PG_post_bit0.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_PG_post_all.png 1400 974
+pg post {'A': [0, 15, 0, 15, 5, 10, 3, 12], 'B': [0, 0, 15, 15, 10, 10, 6, 9], 'p': [0, 15, 15, 0, 15, 0, 5, 5], 'g': [0, 0, 0, 15, 0, 10, 2, 8], 'ok': True, 'tp_a0_p0': 1.385694e-10, 'tp_a0_g0': 8.669667e-11}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_CLA.png 1400 974
+cla pre {'c': [0, 15, 0, 15, 15, 6, 3, 0], 'exp': [0, 15, 0, 15, 15, 6, 3, 0], 'ok': True, 'tp_c0_c4': 1.5962e-10}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_CLA_post.png 1400 974
+cla post {'c': [0, 15, 0, 15, 15, 6, 3, 0], 'exp': [0, 15, 0, 15, 15, 6, 3, 0], 'ok': True, 'tp_c0_c4': 1.685088e-10}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_SUM_bit0.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_SUM_all.png 1400 974
+sum pre {'P': [0, 15, 0, 15, 5, 10, 3, 12], 'C': [0, 0, 15, 15, 10, 10, 6, 9], 's': [0, 15, 15, 0, 15, 0, 5, 5], 'exp': [0, 15, 15, 0, 15, 0, 5, 5], 'ok': True, 'tp_p0_s0': 1.24784e-10}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_SUM_post_bit0.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_SUM_post_all.png 1400 974
+sum post {'P': [0, 15, 0, 15, 5, 10, 3, 12], 'C': [0, 0, 15, 15, 10, 10, 6, 9], 's': [0, 15, 15, 0, 15, 0, 5, 5], 'exp': [0, 15, 15, 0, 15, 0, 5, 5], 'ok': True, 'tp_p0_s0': 1.325934e-10}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_ADDER4.png 1400 974
+adder pre {'out': [0, 2, 16, 16, 15, 31, 16, 15, 16, 15, 25, 16], 'exp': [0, 2, 16, 16, 15, 31, 16, 15, 16, 15, 25, 16], 'ok': True}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_ADDER4_post.png 1400 974
+adder post {'out': [0, 2, 16, 16, 15, 31, 16, 15, 16, 15, 25, 16], 'exp': [0, 2, 16, 16, 15, 31, 16, 15, 16, 15, 25, 16], 'ok': True}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q9_critical_pre.png 1400 974
+critical pre {'tphl_s0': 6.309722e-11, 'tplh_s0': 7.304724e-11, 'tphl_s1': 2.065334e-10, 'tplh_s1': 2.026071e-10, 'tphl_s2': 2.34744e-10, 'tplh_s2': 2.255349e-10, 'tphl_s3': 2.678726e-10, 'tplh_s3': 2.474353e-10, 'tplh_c4': 1.521814e-10, 'tphl_c4': 1.498627e-10, 'tpd_max': 2.678726e-10, 'worst': 'tphl_s3'}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q9_critical_post.png 1400 974
+critical post {'tphl_s0': 6.819804e-11, 'tplh_s0': 7.894517e-11, 'tphl_s1': 2.297526e-10, 'tplh_s1': 2.239037e-10, 'tphl_s2': 2.59766e-10, 'tplh_s2': 2.4914e-10, 'tphl_s3': 2.82869e-10, 'tplh_s3': 2.680872e-10, 'tplh_c4': 1.600455e-10, 'tphl_c4': 1.576471e-10, 'tpd_max': 2.82869e-10, 'worst': 'tphl_s3'}

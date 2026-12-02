@@ -1,0 +1,783 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\usetheme{default}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,tikz,amsmath,adjustbox}
+\usetikzlibrary{positioning,arrows.meta,calc}
+\definecolor{acc}{RGB}{20,60,120}
+\setbeamercolor{frametitle}{fg=white,bg=acc}
+\setbeamercolor{block title}{fg=white,bg=acc!80}
+\setbeamercolor{block body}{bg=acc!6}
+\setbeamercolor{structure}{fg=acc}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{frametitle}{\nointerlineskip\begin{beamercolorbox}[wd=\paperwidth,ht=2.4ex,dp=1.1ex,leftskip=.6em]{frametitle}\usebeamerfont{frametitle}\insertframetitle\end{beamercolorbox}}
+\setbeamertemplate{footline}{\hfill\scriptsize\color{gray}Sahil Sindiri, 2025102065\quad\insertframenumber\,/\,\inserttotalframenumber\hspace{1em}\vspace{1ex}}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+\newcommand{\tpd}{t_{\mathrm{pd}}}
+\newcommand{\tsu}{t_{\mathrm{setup}}}
+\newcommand{\thd}{t_{\mathrm{hold}}}
+\newcommand{\tcq}{t_{\mathrm{clk\text{-}q}}}
+\newcommand{\tHL}{t_{\mathrm{pHL}}}
+\newcommand{\tLH}{t_{\mathrm{pLH}}}
+\newcommand{\fmax}{f_{\max}}
+\newcommand{\Pavg}{P_{\mathrm{avg}}}
+\newcommand{\lam}{\lambda}
+\title{4-bit Carry Look-Ahead Adder and\\SIMD-Reconfigurable 8-bit Adder}
+\subtitle{VLSI Design Course Project -- Mid Lab Evaluation (Part I and Part II)}
+\author{Sahil Sindiri \quad 2025102065}
+\institute{International Institute of Information Technology, Hyderabad}
+\date{Monsoon 2026}
+\begin{document}
+\begin{frame}\titlepage
+\centering\footnotesize TSMC 180\,nm (VDD = 1.8\,V) \;$\cdot$\; NGSPICE \;$\cdot$\; MAGIC (SCN6M\_DEEP.09) \;$\cdot$\; design priority: \textbf{speed}
+\end{frame}
+\begin{frame}[t]{Outline}\small
+\begin{columns}[T]\begin{column}{0.48\textwidth}
+\textbf{Part I -- 4-bit CLA}
+\begin{enumerate}\setlength\itemsep{0pt}
+\item[Q1] Proposed structure
+\item[Q2] Topology and sizing
+\item[Q3] Pre-layout block simulations
+\item[Q4] DFF setup, hold, clock-to-Q
+\item[Q5] Stick diagrams, layouts, post-layout blocks
+\item[Q6] Full circuit, worst-case delay
+\item[Q7] Floor plan and pitches
+\item[Q8] Full layout, post-layout simulation
+\item[Q9] Critical path delay
+\item[Q10] Maximum clock frequency
+\item[Q11] Power and PDP
+\end{enumerate}
+\end{column}\begin{column}{0.48\textwidth}
+\textbf{Part II -- SIMD 8-bit adder}
+\begin{enumerate}\setlength\itemsep{0pt}
+\item[Q1] Architecture, layout, functionality
+\item[Q2] Carry-gating cell
+\item[Q3] Worst-case delay in both modes
+\item[Q4] Delay, power and EDP penalty
+\end{enumerate}
+\vspace{0.6em}\textbf{Verilog -- behavioural simulation}
+\begin{enumerate}\setlength\itemsep{0pt}
+\item[V1] Approach and self-checking results
+\item[V2] 4-bit CLA waveforms
+\item[V3] SIMD adder waveforms
+\item[V4] Registered adder of Fig.~1(i)
+\end{enumerate}
+\vspace{0.6em}\textbf{Summary of results}
+\end{column}\end{columns}
+\end{frame}
+
+\section{Part I: 4-bit Carry Look-Ahead Adder}
+\begin{frame}\centering\vfill{\Large\bfseries\color{acc} Part I: 4-bit Carry Look-Ahead Adder}\vfill\end{frame}
+
+\begin{frame}[t]{Q1 -- Proposed structure}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\footnotesize
+\textbf{Equations} ($i = 0\ldots3$):
+\[p_i = a_i \oplus b_i,\quad g_i = a_i b_i,\quad s_i = p_i \oplus c_i\]
+\[c_{i+1} = g_i + p_i c_i \;\Rightarrow\; \text{expanded in } p,g,c_0\]
+\[c_2 = g_1 + p_1 g_0 + p_1 p_0 c_0\]
+\[c_4 = g_3 + p_3g_2 + p_3p_2g_1 + p_3p_2p_1g_0 + p_3p_2p_1p_0c_0\]
+\begin{itemize}
+\item All carries computed \textbf{in parallel}: no ripple.
+\item Registered circuit of Fig.~1(i): 9 input DFFs ($a$, $b$, $c_0$) $\rightarrow$ CLA $\rightarrow$ 5 output DFFs ($s_3..s_0$, $c_4$).
+\item Every sum bit drives the specified 20$\lam$/10$\lam$ load inverter.
+\item Result appears at the output one clock after the inputs are captured.
+\end{itemize}
+\end{column}\begin{column}{0.48\textwidth}
+\centering
+\begin{tikzpicture}[font=\scriptsize,b/.style={draw,thick,fill=acc!10,minimum height=8mm,align=center},>=Stealth]
+\node[b,minimum height=26mm] (in) {Input\\DFFs\\(9)};
+\node[b,right=4mm of in,yshift=8mm] (pg) {PG block\\$p=a\oplus b$\\$g=ab$};
+\node[b,below=3mm of pg] (cla) {CLA block\\$c_1..c_4$};
+\node[b,right=4mm of pg] (sum) {Sum block\\$s=p\oplus c$};
+\node[b,right=4mm of sum,minimum height=26mm,yshift=-8mm] (out) {Output\\DFFs\\(5)};
+\draw[->] (in.east|-pg) -- (pg);
+\draw[->] (in.east|-cla) -- node[below]{$c_0$} (cla);
+\draw[->] (pg) -- (cla);
+\draw[->] (pg) -- (sum);
+\draw[->] (cla) -| (sum);
+\draw[->] (sum) -- (out.west|-sum);
+\draw[->] (cla.east) -- node[below,pos=.8]{$c_4$} (out.west|-cla);
+\draw[thick] (in.south) -- ++(0,-5mm) -| (out.south) node[pos=.25,below]{clk};
+\end{tikzpicture}
+
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q2 -- Topology (static CMOS, chosen for speed)}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\begin{itemize}
+\item \textbf{PG bit:} $p$ = XOR($a$,$b$); $\bar g$ = NAND2($a$,$b$); $g$ = INV($\bar g$).
+\item \textbf{XOR} = AOI22($a$, $b$, $\bar a$, $\bar b$) after two inverters $\Rightarrow$ \textbf{2 gate levels} instead of 3 for the four-NAND XOR.
+\item \textbf{Carry block:} NAND--NAND sum of products, e.g.\ $c_4$ = NAND5($\bar g_3$, NAND2($p_3$,$g_2$), NAND3, NAND4, NAND5($p_3p_2p_1p_0c_0$)) $\Rightarrow$ 2 levels for every carry.
+\item \textbf{Sum:} $s_i$ = XOR($c_i$, $p_i$), $c_i$ on the transistor nearest the output.
+\item \textbf{DFF:} six-NAND positive-edge-triggered flip-flop from the same cells.
+\item Latest-arriving input of every series stack placed next to the output.
+\end{itemize}
+\end{column}\begin{column}{0.48\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccc}\toprule
+\textbf{Cell} & \textbf{Function} & \textbf{Wn / Wp ($\lam$)} & \textbf{Euler order} \\ \midrule
+inv & inverter & 8 / 16 & A1 \\
+invl & load inverter & 10 / 20 & A1 \\
+nand2 & NAND2 & 16 / 16 & A1, A2 \\
+nand3 & NAND3 & 24 / 16 & A1, A2, A3 \\
+nand4 & NAND4 & 32 / 16 & A1, A2, A3, A4 \\
+nand5 & NAND5 & 40 / 16 & A1, A2, A3, A4, A5 \\
+aoi22 & AOI22 & 16 / 32 & A1, A3, A4, A2 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\vspace{1ex}\footnotesize NAND-$k$: series NMOS widened $k\times8\lam$; L = 2$\lam$, $\lam$ = 0.09\,$\mu$m.
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q2 -- Inverter sizing study (Wp/Wn sweep, FO4 load)}
+\begin{columns}[T]\begin{column}{0.52\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lcccc}\toprule
+\textbf{Wp/Wn} & \textbf{$V_M$ (V)} & \textbf{$\tHL$ (ps)} & \textbf{$\tLH$ (ps)} & \textbf{avg (ps)} \\ \midrule
+1.0 & 0.772 & 46.3 & 99.7 & 73.0 \\
+1.5 & 0.814 & 54.4 & 83.5 & 69.0 \\
+2.0 & 0.846 & 62.5 & 75.8 & 69.2 \\
+2.5 & 0.872 & 70.7 & 71.3 & 71.0 \\
+3.0 & 0.894 & 79.0 & 68.3 & 73.7 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize Average delay is flat and minimum between 1.5 and 2 (about 69\,ps). Wp/Wn = 1.5 has $\tLH$ 54\,\% larger than $\tHL$; 2.5 equalises the edges but is slower on average. \textbf{Wp/Wn = 2} is chosen (Wn = 8$\lam$, Wp = 16$\lam$): within 0.2\,ps of the fastest average, edges 62.5/75.8\,ps, $V_M$ = 0.846\,V $\approx$ VDD/2.\end{block}
+\end{column}\begin{column}{0.46\textwidth}
+\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q2_inverter_VTC.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q2_inverter_FO4.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q2 / Q5 -- Every cell characterised (FO4 load)}
+\begin{columns}[T]\begin{column}{0.55\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lccccc}\toprule
+\textbf{Cell} & \textbf{Wn/Wp} & \textbf{$\tHL$ pre} & \textbf{$\tHL$ post} & \textbf{$\tLH$ pre} & \textbf{$\tLH$ post} \\ \midrule
+inv & 8/16 & 62.5 & 65.0 & 75.8 & 78.7 \\
+invl & 10/20 & 55.7 & 57.9 & 65.5 & 68.0 \\
+nand2 & 16/16 & 61.3 & 62.2 & 88.5 & 89.9 \\
+nand3 & 24/16 & 62.6 & 64.6 & 101.1 & 103.3 \\
+nand4 & 32/16 & 62.9 & 64.2 & 113.3 & 113.8 \\
+nand5 & 40/16 & 61.3 & 64.3 & 125.1 & 126.5 \\
+aoi22 & 16/32 & 117.6 & 115.5 & 105.7 & 105.4 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize All delays in ps; inverter in two sizes (logic 8/16, load 10/20) and NAND in four sizes.
+\end{column}\begin{column}{0.43\textwidth}
+\begin{block}{Observation}\footnotesize Widening the series NMOS $k$ times keeps $\tHL$ of NAND2...NAND5 nearly constant (61--63\,ps), while $\tLH$ grows with the number of parallel PMOS drains on the output (89 $\rightarrow$ 125\,ps). AOI22 is the slowest cell (two series devices in both networks). Post-layout delays rise by only 0--5\,\% (junction and wire capacitance).\end{block}
+\centering \includegraphics[height=0.32\textheight,keepaspectratio]{figs/P1_Q5_cell_inv_post.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- D flip-flop (pre-layout)}
+\begin{columns}[T]\begin{column}{0.6\textwidth}
+\centering \includegraphics[width=\linewidth,keepaspectratio]{figs/P1_Q3_DFF.png}
+\end{column}\begin{column}{0.38\textwidth}
+\begin{itemize}
+\item Six-NAND positive-edge DFF, 10\,fF load.
+\item $q$ follows $d$ only at rising clock edges; stable between edges.
+\item $\tcq$ = 165.5\,ps ($q$ rise), 199.4\,ps ($q$ fall) in the functional run.
+\end{itemize}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- Propagate / generate block}
+\begin{columns}[T]\begin{column}{0.4\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{cccc}\toprule
+\textbf{A} & \textbf{B} & \textbf{p} & \textbf{g} \\ \midrule
+0 & 0 & 0 & 0 \\
+15 & 0 & 15 & 0 \\
+0 & 15 & 15 & 0 \\
+15 & 15 & 0 & 15 \\
+5 & 10 & 15 & 0 \\
+10 & 10 & 0 & 10 \\
+3 & 6 & 5 & 2 \\
+12 & 9 & 5 & 8 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize decimal, 4-bit buses\begin{block}{Observation}\footnotesize All vectors correct; $p = A \oplus B$, $g = A\cdot B$. Delay $a_0\rightarrow p_0$ = 126.4\,ps, $a_0\rightarrow g_0$ = 84.8\,ps: $p$ is slower (INV + AOI22).\end{block}
+\end{column}\begin{column}{0.58\textwidth}
+\centering \includegraphics[height=0.38\textheight,keepaspectratio]{figs/P1_Q3_PG_all.png}\\[2pt]\centering \includegraphics[height=0.33\textheight,keepaspectratio]{figs/P1_Q3_PG_bit0.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- Carry look-ahead block}
+\begin{columns}[T]\begin{column}{0.42\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{ccccc}\toprule
+\textbf{P} & \textbf{G} & \textbf{$c_0$} & \textbf{$c_4..c_1$} & \textbf{expected} \\ \midrule
+0 & 0 & 0 & 0 & 0 \\
+15 & 0 & 1 & 15 & 15 \\
+15 & 0 & 0 & 0 & 0 \\
+14 & 1 & 0 & 15 & 15 \\
+0 & 15 & 0 & 15 & 15 \\
+4 & 2 & 0 & 6 & 6 \\
+11 & 0 & 1 & 3 & 3 \\
+0 & 0 & 1 & 0 & 0 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize All carries correct (e.g.\ P = 15, $c_0$ = 1 sets every carry). $c_0 \rightarrow c_4$ = 159.6\,ps: only two gate levels (NAND5 -- NAND5).\end{block}
+\end{column}\begin{column}{0.56\textwidth}
+\centering \includegraphics[width=\linewidth,keepaspectratio]{figs/P1_Q3_CLA.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- Sum block}
+\begin{columns}[T]\begin{column}{0.4\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{cccc}\toprule
+\textbf{P} & \textbf{C} & \textbf{S} & \textbf{expected} \\ \midrule
+0 & 0 & 0 & 0 \\
+15 & 0 & 15 & 15 \\
+0 & 15 & 15 & 15 \\
+15 & 15 & 0 & 0 \\
+5 & 10 & 15 & 15 \\
+10 & 10 & 0 & 0 \\
+3 & 6 & 5 & 5 \\
+12 & 9 & 5 & 5 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize $S = P \oplus C$ for all vectors. $p_0 \rightarrow s_0$ = 124.8\,ps.\end{block}
+\end{column}\begin{column}{0.58\textwidth}
+\centering \includegraphics[height=0.38\textheight,keepaspectratio]{figs/P1_Q3_SUM_all.png}\\[2pt]\centering \includegraphics[height=0.33\textheight,keepaspectratio]{figs/P1_Q3_SUM_bit0.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- Complete 4-bit adder (with load inverters)}
+\begin{columns}[T]\begin{column}{0.4\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{ccccc}\toprule
+\textbf{A} & \textbf{B} & \textbf{$c_0$} & \textbf{expected} & \textbf{simulated} \\ \midrule
+0 & 0 & 0 & 0 & 0 \\
+1 & 1 & 0 & 2 & 2 \\
+15 & 1 & 0 & 16 & 16 \\
+5 & 10 & 1 & 16 & 16 \\
+7 & 8 & 0 & 15 & 15 \\
+15 & 15 & 1 & 31 & 31 \\
+9 & 6 & 1 & 16 & 16 \\
+3 & 12 & 0 & 15 & 15 \\
+15 & 0 & 1 & 16 & 16 \\
+6 & 9 & 0 & 15 & 15 \\
+11 & 13 & 1 & 25 & 25 \\
+8 & 8 & 0 & 16 & 16 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize All 12 vectors give the correct 5-bit result ($c_4 s_3..s_0$), including 15+15+1 = 31 and the full propagate case 15+0+1 = 16.\end{block}
+\end{column}\begin{column}{0.58\textwidth}
+\centering \includegraphics[width=\linewidth,keepaspectratio]{figs/P1_Q3_ADDER4.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q4 -- DFF setup time, hold time, clock-to-Q}
+\begin{columns}[T]\begin{column}{0.56\textwidth}
+\begin{itemize}
+\item Data edge swept against the rising clock edge in one NGSPICE \texttt{.control} loop (\texttt{foreach} + \texttt{alter}), \textbf{4\,ps steps}; 250\,MHz clock, 10\,fF load.
+\item Limit = point where $\tcq$ grows by \textbf{10\,\%} over its nominal value (or the capture fails).
+\item Both polarities characterised; the worse one is reported.
+\end{itemize}\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lcccccccc}\toprule
+\textbf{} & \textbf{$\tcq$ q$\uparrow$} & \textbf{$\tcq$ q$\downarrow$} & \textbf{$t_{su}$ d$\uparrow$} & \textbf{$t_{su}$ d$\downarrow$} & \textbf{$\tsu$} & \textbf{$t_h$ (1)} & \textbf{$t_h$ (0)} & \textbf{$\thd$} \\ \midrule
+pre & 165.5 & 199.4 & 156.0 & 108.0 & 156.0 & -64.0 & 8.0 & 8.0 \\
+post & 182.8 & 217.8 & 164.0 & 112.0 & 164.0 & -64.0 & 8.0 & 8.0 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize all values in ps\begin{block}{Observation}\footnotesize Data arriving later than $\tsu$ leaves the internal latch still resolving at the edge, so $\tcq$ rises sharply and finally the wrong value is stored. Hold is close to zero (negative when capturing a 1) because the feedback locks the input latches within one NAND delay after the edge.\end{block}
+\end{column}\begin{column}{0.42\textwidth}
+\centering \includegraphics[height=0.29\textheight,keepaspectratio]{figs/P1_Q4_DFF_setup_pre.png}\\[1pt]\centering \includegraphics[height=0.29\textheight,keepaspectratio]{figs/P1_Q4_DFF_hold_pre.png}\\[1pt]\centering \includegraphics[height=0.25\textheight,keepaspectratio]{figs/P1_Q4_DFF_setup_wave_pre.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q5 -- Stick diagrams (Euler-path method)}
+\begin{itemize}
+\item Pull-down and pull-up drawn as graphs (nodes = diffusion, edges = transistors); one input order that is an Euler path in \textbf{both} graphs gives one unbroken diffusion strip per network.
+\item AOI22 Euler order A1, A3, A4, A2; NAND gates A1...A$k$.
+\end{itemize}\centering \includegraphics[height=0.27\textheight,keepaspectratio]{figs/STICK_inv.png}\hfill\includegraphics[height=0.27\textheight,keepaspectratio]{figs/STICK_invl.png}\hfill\includegraphics[height=0.27\textheight,keepaspectratio]{figs/STICK_nand2.png}\hfill\includegraphics[height=0.27\textheight,keepaspectratio]{figs/STICK_nand3.png}\\[3pt]\includegraphics[height=0.29\textheight,keepaspectratio]{figs/STICK_nand4.png}\hfill\includegraphics[height=0.29\textheight,keepaspectratio]{figs/STICK_nand5.png}\hfill\includegraphics[height=0.29\textheight,keepaspectratio]{figs/STICK_aoi22.png}
+\end{frame}
+
+\begin{frame}[t]{Q5 -- Standard-cell layouts (MAGIC, DRC = 0)}
+\begin{itemize}
+\item Common template: GND rail bottom, VDD rail top in n-well, poly columns in Euler order, pins on a 10$\lam$ grid; cell height 132$\lam$ (11.9\,$\mu$m).
+\end{itemize}\centering \includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_inv.png}\hfill\includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_invl.png}\hfill\includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_nand2.png}\hfill\includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_nand3.png}\\[3pt]\includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_nand4.png}\hfill\includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_nand5.png}\hfill\includegraphics[height=0.3\textheight,keepaspectratio]{figs/MAG_aoi22.png}
+\end{frame}
+
+\begin{frame}[t]{Q5 -- Block layouts}
+\begin{columns}[T]\begin{column}{0.49\textwidth}
+\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/MAG_dff.png}\par\centering\scriptsize DFF 130$\times$302$\lam$ (11.7$\times$27.2\,$\mu$m)\\[3pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/MAG_cla.png}\par\centering\scriptsize CLA block 36.0$\times$45.2\,$\mu$m
+\end{column}\begin{column}{0.49\textwidth}
+\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/MAG_pg4.png}\par\centering\scriptsize PG block 66.6$\times$27.2\,$\mu$m\\[3pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/MAG_sum4.png}\par\centering\scriptsize Sum block 66.6$\times$11.9\,$\mu$m
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q5 -- 4-bit adder layout and extraction}
+\begin{columns}[T]\begin{column}{0.45\textwidth}
+\centering \includegraphics[height=0.72\textheight,keepaspectratio]{figs/MAG_add4l.png}\par\centering\scriptsize 99.0$\times$78.5\,$\mu$m, DRC = 0
+\end{column}\begin{column}{0.53\textwidth}
+\begin{itemize}
+\item Extraction: \texttt{extract all; ext2spice format ngspice; scale off; cthresh 0; rthresh 0; hierarchy off}; nfet/pfet mapped to CMOSN/CMOSP.
+\item Port order of every extracted subcircuit = schematic, so the \textbf{identical testbench} is reused (only the \texttt{.include} changes).
+\item Bands bottom to top: PG bits, carry groups $c_1..c_4$, sum bits + four 20/10 load inverters.
+\end{itemize}
+\centering \includegraphics[height=0.38\textheight,keepaspectratio]{figs/P1_Q5_ADDER4_post.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q5 -- Schematic vs post-layout: blocks}
+\begin{columns}[T]\begin{column}{0.58\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lccc}\toprule
+\textbf{Block / quantity} & \textbf{Pre (ps)} & \textbf{Post (ps)} & \textbf{Change} \\ \midrule
+DFF $\tcq$ (q rise) & 165.5 & 182.8 & +10.4\,\% \\
+DFF $\tcq$ (q fall) & 199.4 & 217.8 & +9.2\,\% \\
+DFF $\tsu$ & 156.0 & 164.0 & +5.1\,\% \\
+DFF $\thd$ & 8.0 & 8.0 & +0.0 ps \\
+PG: $a_0\rightarrow p_0$ & 126.4 & 137.6 & +8.9\,\% \\
+PG: $a_0\rightarrow g_0$ & 84.8 & 86.2 & +1.7\,\% \\
+CLA: $c_0\rightarrow c_4$ & 159.6 & 169.7 & +6.3\,\% \\
+Sum: $p_0\rightarrow s_0$ & 124.8 & 132.3 & +6.0\,\% \\
+Adder: $c_0\rightarrow s_3$ (A=1111, B=0000) & 267.9 & 284.3 & +6.1\,\% \\
+Functional checks (DFF, PG, CLA, Sum, adder) & pass & pass & -- \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize Every block stays functionally identical after layout. Delays rise by only 1--12\,\%: the extracted netlist adds wire, poly-extension and real junction capacitance, and compact grouping keeps wires short. The DFF changes most because its internal nodes fan out to gates in both rows.\end{block}
+\end{column}\begin{column}{0.40\textwidth}
+\centering \includegraphics[height=0.25\textheight,keepaspectratio]{figs/P1_Q5_DFF_post.png}\\[1pt]\centering \includegraphics[height=0.22\textheight,keepaspectratio]{figs/P1_Q5_PG_post_all.png}\\[1pt]\centering \includegraphics[height=0.22\textheight,keepaspectratio]{figs/P1_Q5_CLA_post.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q5 -- Post-layout DFF timing and blocks}
+\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q5_DFF_setup_post.png}\hfill\includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q5_DFF_hold_post.png}\hfill\includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q5_DFF_setup_wave_post.png}\\[3pt]\includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q5_PG_post_bit0.png}\hfill\includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q5_SUM_post_bit0.png}\hfill\includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q5_SUM_post_all.png}\par\footnotesize Post-layout DFF: $\tsu$ = 164.0\,ps, $\thd$ = 8.0\,ps, $\tcq$ = 182.8 / 217.8\,ps.
+\end{frame}
+
+\begin{frame}[t]{Q6 -- Full registered circuit (pre-layout)}
+\begin{columns}[T]\begin{column}{0.42\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{cccccc}\toprule
+\textbf{Cycle} & \textbf{a} & \textbf{b} & \textbf{cin} & \textbf{expected} & \textbf{registered} \\ \midrule
+0 & 0 & 0 & 0 & 0 & 0 \\
+1 & 9 & 0 & 0 & 9 & 9 \\
+2 & 13 & 11 & 1 & 25 & 25 \\
+3 & 15 & 0 & 1 & 16 & 16 \\
+4 & 15 & 0 & 0 & 15 & 15 \\
+5 & 7 & 8 & 1 & 16 & 16 \\
+6 & 9 & 9 & 0 & 18 & 18 \\
+7 & 3 & 12 & 1 & 16 & 16 \\
+8 & 10 & 5 & 0 & 15 & 15 \\
+9 & 15 & 15 & 1 & 31 & 31 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize $T_{clk}$ = 4\,ns\begin{block}{Observation}\footnotesize A vector applied in cycle $k$ is captured at edge $k$, added, and captured by the output DFFs at edge $k+1$: the result appears one clock period later, as in Fig.~1(iii). All results correct.\end{block}
+\end{column}\begin{column}{0.56\textwidth}
+\centering \includegraphics[width=\linewidth,keepaspectratio]{figs/P1_Q6_full_pre.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q6 -- Worst-case delay of the adder (random search in NGSPICE)}
+\begin{columns}[T]\begin{column}{0.56\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{cccccc}\toprule
+\textbf{Rank} & \textbf{From (a,b,c$_0$)} & \textbf{To (a,b,c$_0$)} & \textbf{Output} & \textbf{Pre (ps)} & \textbf{Post (ps)} \\ \midrule
+1 & (9, 0, 0) & (13, 11, 1) & s3 & 709.8 & 790.9 \\
+2 & (2, 11, 0) & (10, 14, 1) & s3 & 694.7 & 769.4 \\
+3 & (9, 2, 0) & (7, 3, 0) & s3 & 691.5 & 775.5 \\
+4 & (1, 0, 0) & (7, 1, 1) & s3 & 683.8 & 770.0 \\
+5 & (9, 6, 1) & (5, 0, 1) & s3 & 681.2 & 753.2 \\
+6 & (12, 7, 0) & (15, 11, 0) & s3 & 664.7 & 740.5 \\
+7 & (13, 8, 0) & (1, 7, 0) & s3 & 664.5 & 748.5 \\
+8 & (4, 5, 1) & (13, 10, 1) & s3 & 660.4 & 734.1 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize 300 random back-to-back vectors, 235 transitions changed an output; last 50\,\% crossing.\begin{block}{Observation}\footnotesize The $c_0$ hint vector (A=1111, B=0000) gives only 267.9\,ps because $c_0$ enters the CLA directly, while $a$, $b$ first pass the PG XOR. Operand transitions switch $p$, $g$ and carries together; $s_3$ glitches and settles last. \textbf{Worst case: (9, 0, 0) $\rightarrow$ (13, 11, 1), 709.8\,ps} (pre-layout).\end{block}
+\end{column}\begin{column}{0.42\textwidth}
+\centering \includegraphics[width=\linewidth,keepaspectratio]{figs/P1_Q6_clk_to_sum_pre.png}\par\footnotesize Inside the full circuit: clock edge $\rightarrow$ settled sum = \textbf{935.7\,ps}.\\ $T_{min}$ = 935.7 + 156.0 = 1091.7\,ps $\Rightarrow$ $\fmax \approx$ 909\,MHz (pre).
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q6 -- Clock-edge-to-sum readings and design iterations}
+\begin{columns}[T]\begin{column}{0.4\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lcc}\toprule
+\textbf{Path (from clk edge)} & \textbf{Pre (ps)} & \textbf{Post (ps)} \\ \midrule
+a,b $\rightarrow$ c4 & 525.5 & 570.9 \\
+a,b $\rightarrow$ s0 & -- & 545.8 \\
+a,b $\rightarrow$ s2 & 705.7 & -- \\
+a,b $\rightarrow$ s3 & 935.7 & 1083.6 \\
+$c_0$ $\rightarrow$ c4 & 479.6 & 560.3 \\
+$c_0$ $\rightarrow$ s0 & 404.3 & 490.0 \\
+$c_0$ $\rightarrow$ s1 & 528.1 & 621.9 \\
+$c_0$ $\rightarrow$ s2 & 556.5 & 650.8 \\
+$c_0$ $\rightarrow$ s3 & 587.8 & 674.5 \\
+\textbf{max} & 935.7 & 1083.6 \\
+\bottomrule\end{tabular}}\end{adjustbox}
+\end{column}\begin{column}{0.58\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccc}\toprule
+\textbf{Quantity} & \textbf{Iter.~1} & \textbf{Iter.~2} & \textbf{Change} \\ \midrule
+Adder $c_0$ vector, pre & 375.6 & 267.9 & -28.7\,\% \\
+Adder $c_0$ vector, post & 534.6 & 284.3 & -46.8\,\% \\
+Adder worst case, pre & 850.2 & 709.8 & -16.5\,\% \\
+Adder worst case, post & 1187.5 & 790.9 & -33.4\,\% \\
+DFF $\tcq$, post & 248.7 & 217.8 & -12.4\,\% \\
+DFF $\tsu$, post & 190.0 & 164.0 & -13.7\,\% \\
+$\fmax$ verified, post (MHz) & 585 & 800 & +36.8\,\% \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize Iter.~1: four-NAND2 XOR, minimum gates. Iter.~2: INV+AOI22 XOR, gates sized for speed.\begin{block}{Observation}\footnotesize The XOR sits twice on the critical path (PG and Sum), so the two-level XOR plus wider stacks gives the largest gain; the cells grow taller, accepted since speed is the priority.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q7 -- Floor plan of the complete circuit}
+\begin{columns}[T]\begin{column}{0.42\textwidth}
+\centering \includegraphics[height=0.8\textheight,keepaspectratio]{figs/FP_top4.png}
+\end{column}\begin{column}{0.56\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccc}\toprule
+\textbf{Regular structure} & \textbf{Dir.} & \textbf{$\lam$} & \textbf{$\mu$m} \\ \midrule
+Poly / contact column in cells & H & 10 & 0.90 \\
+Routing grid (wires, pins) & H, V & 10 & 0.90 \\
+Flip-flop groups & H & 190 & 17.1 \\
+PG bit groups & H & 200 & 18.0 \\
+Sum bit groups & H & 200 & 18.0 \\
+Cell row height & V & 132 & 11.9 \\
+Row pitch inside a group & V & 170 & 15.3 \\
+Register band pitch & V & 370 & 33.3 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{itemize}
+\item Six bands along the data flow: 2 input-DFF bands, PG, carry ($c_1..c_4$, growing with index), Sum + load inverters, output DFFs.
+\item Size 1100$\times$1982$\lam$ = 99.0$\times$178.4\,$\mu$m; 30 groups, 134 cells, 132 nets.
+\item Wire segments: metal1 377, metal2 3955, metal3 2027, metal4 265.
+\end{itemize}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q8 -- Layout of the complete circuit (DRC = 0)}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\centering \includegraphics[height=0.82\textheight,keepaspectratio]{figs/MAG_top4.png}
+\end{column}\begin{column}{0.48\textwidth}
+\centering \includegraphics[height=0.24\textheight,keepaspectratio]{figs/MAG_top4_zoom_inregs.png}\\[1pt]\centering \includegraphics[height=0.24\textheight,keepaspectratio]{figs/MAG_top4_zoom_pg_cla.png}\\[1pt]\centering \includegraphics[height=0.24\textheight,keepaspectratio]{figs/MAG_top4_zoom_sum_outregs.png}\par\scriptsize Zooms: input DFFs; PG bits and carry groups; sum bits, load inverters and output DFFs.
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q8 -- Post-layout simulation of the complete circuit}
+\begin{columns}[T]\begin{column}{0.45\textwidth}
+\centering \includegraphics[height=0.44\textheight,keepaspectratio]{figs/P1_Q8_full_post.png}\\[2pt]\centering \includegraphics[height=0.33\textheight,keepaspectratio]{figs/P1_Q8_clk_to_sum_post.png}
+\end{column}\begin{column}{0.53\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccc}\toprule
+\textbf{Quantity} & \textbf{Pre} & \textbf{Post} & \textbf{Change} \\ \midrule
+Functional test (all vectors) & pass & pass & -- \\
+DFF $\tcq$ max (ps) & 199.4 & 217.8 & +9.2\,\% \\
+DFF $\tsu$ (ps) & 156.0 & 164.0 & +5.1\,\% \\
+DFF $\thd$ (ps) & 8.0 & 8.0 & -- \\
+Adder, $c_0$ vector (ps) & 267.9 & 284.3 & +6.1\,\% \\
+Adder worst case $\tpd$ (ps) & 709.8 & 790.9 & +11.4\,\% \\
+clk $\rightarrow$ sum settled (ps) & 935.7 & 1083.6 & +15.8\,\% \\
+$T_{min}$ (ps) & 1100.0 & 1250.0 & +13.6\,\% \\
+$\fmax$ (MHz) & 909 & 800 & -12.0\,\% \\
+$\Pavg$ at own $\fmax$ (mW) & 3.34 & 3.32 & -0.7\,\% \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize Same registered results before and after layout. Wiring capacitance slows the register-to-register path by 15.8\,\%, so $\fmax$ drops from 909 to 800\,MHz.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q9 -- Critical path delay (A = 1111, B = 0000, $c_0$ toggling)}
+\begin{columns}[T]\begin{column}{0.52\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{ccccc}\toprule
+\textbf{Output} & \textbf{$\tHL$ pre} & \textbf{$\tLH$ pre} & \textbf{$\tHL$ post} & \textbf{$\tLH$ post} \\ \midrule
+$s_0$ & 63.1 & 73.0 & 73.7 & 83.1 \\
+$s_1$ & 206.5 & 202.6 & 239.1 & 232.4 \\
+$s_2$ & 234.7 & 225.5 & 267.6 & 255.5 \\
+$s_3$ & 267.9 & 247.4 & 284.3 & 268.0 \\
+$c_4$ & 149.9 & 152.2 & 161.2 & 162.0 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize ps, 50\,\% of $c_0$ to 50\,\% of each output\begin{block}{Observation}\footnotesize Slowest output $s_3$ ($\tHL$): \textbf{284.3\,ps post} (267.9\,ps pre). $c_4$ is faster (162.0\,ps) since it comes straight from the two-level CLA, while $s_3$ needs $c_3$ plus an XOR. $s_1..s_3$ are almost equal $\Rightarrow$ carries are parallel, no ripple.\end{block}
+\end{column}\begin{column}{0.46\textwidth}
+\centering \includegraphics[height=0.4\textheight,keepaspectratio]{figs/P1_Q9_critical_post.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q9_critical_pre.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q9 -- True worst case (worst vector from the search)}
+\begin{columns}[T]\begin{column}{0.48\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lcc}\toprule
+\textbf{Edge / output} & \textbf{Pre (ps)} & \textbf{Post (ps)} \\ \midrule
+forward c4 & 280.2 & 269.9 \\
+forward s0 & 313.1 & 354.4 \\
+forward s2 & 482.5 & -- \\
+forward s3 & 694.7 & 779.3 \\
+reverse c4 & 176.7 & 179.6 \\
+reverse s0 & 395.8 & 469.9 \\
+reverse s1 & 356.7 & 413.1 \\
+reverse s2 & 381.0 & 453.9 \\
+\textbf{max} & 694.7 & 779.3 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize Vector (9, 0, 0) $\rightarrow$ (13, 11, 1) and back. Re-simulated directly: 779.3\,ps post; the search found 790.9\,ps for the same pair. \textbf{$\tpd$,max = 790.9\,ps} is used for $\fmax$ (2.8$\times$ the $c_0$ hint-vector delay).\end{block}
+\end{column}\begin{column}{0.50\textwidth}
+\centering \includegraphics[height=0.4\textheight,keepaspectratio]{figs/P1_Q9_worstvec_post.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q9_worstvec_pre.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q10 -- Maximum clock frequency (post-layout)}
+\begin{columns}[T]\begin{column}{0.56\textwidth}
+\footnotesize Formula: $\fmax = 1/(\tpd + \tsu + \thd)$\par\vspace{2pt}\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccccc}\toprule
+\textbf{$\tpd$ used} & \textbf{$\tpd$} & \textbf{$\tsu$} & \textbf{$\thd$} & \textbf{$\fmax$ (MHz)} & \textbf{Sim.} \\ \midrule
+$c_0$ hint vector & 284.3 & 164.0 & 8.0 & 2192 & fails \\
+true worst case & 790.9 & 164.0 & 8.0 & 1039 & fails \\
+clk$\rightarrow$sum + $\tsu$ & 1083.6 & 164.0 & -- & 800 & pass \\
+\bottomrule\end{tabular}}\end{adjustbox}\vspace{3pt}\begin{block}{Observation}\footnotesize The formula omits the launching DFF's $\tcq$ (217.8\,ps): inputs reach the adder only $\tcq$ after the edge, so $T \geq \tcq + \tpd + \tsu$; hold limits the shortest path, not $T$. Errors at 1039\,MHz (cycles 2, 7). \textbf{Verified $\fmax$ = 800\,MHz} (T = 1250\,ps).\end{block}
+\end{column}\begin{column}{0.42\textwidth}
+\centering \includegraphics[height=0.4\textheight,keepaspectratio]{figs/P1_Q10_fmax_verified_post.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q10_formula_fmax_post.png}\par\centering\scriptsize top: 800 MHz, all correct; bottom: formula frequency, wrong results
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q10 -- Registered results at the three frequencies (post-layout)}
+\begin{columns}[T]\begin{column}{0.45\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{ccccc}\toprule
+\textbf{Cycle} & \textbf{expected} & \textbf{800 MHz} & \textbf{1039 MHz} & \textbf{2192 MHz} \\ \midrule
+0 & 0 & 0 & 0 & 0 \\
+1 & 9 & 9 & 9 & \textbf{\color{red}0} \\
+2 & 25 & 25 & \textbf{\color{red}17} & \textbf{\color{red}0} \\
+3 & 16 & 16 & 16 & \textbf{\color{red}1} \\
+4 & 15 & 15 & 15 & \textbf{\color{red}9} \\
+5 & 16 & 16 & 16 & \textbf{\color{red}15} \\
+6 & 18 & 18 & 18 & \textbf{\color{red}7} \\
+7 & 16 & 16 & \textbf{\color{red}24} & \textbf{\color{red}1} \\
+8 & 15 & 15 & 15 & \textbf{\color{red}9} \\
+9 & 31 & 31 & 31 & \textbf{\color{red}10} \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize wrong results in red\begin{block}{Observation}\footnotesize At 800\,MHz all 10 results are correct. At the formula value with the true worst case (1039\,MHz) cycles 2 and 7 fail (worst vector pair); with the $c_0$ hint-vector delay (2192\,MHz) almost every result is wrong.\end{block}
+\end{column}\begin{column}{0.53\textwidth}
+\centering \includegraphics[height=0.62\textheight,keepaspectratio]{figs/P1_Q10_formula_fmax_post.png}\par\centering\scriptsize Full post-layout circuit at 1039\,MHz
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q11 -- Average power and power-delay product}
+\begin{columns}[T]\begin{column}{0.52\textwidth}
+\begin{itemize}
+\item Full circuit clocked at its own $\fmax$, a new random vector every cycle; supply current averaged over \textbf{10 cycles}: \texttt{.meas tran iavg AVG i(vdd)}, $\Pavg$ = VDD$\cdot I_{avg}$.
+\end{itemize}\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lcc}\toprule
+\textbf{Quantity} & \textbf{Pre} & \textbf{Post} \\ \midrule
+Clock (MHz) & 909 & 800 \\
+$\Pavg$ (mW) & 3.340 & 3.316 \\
+$\tpd$,max (ps) & 709.8 & 790.9 \\
+PDP = $\Pavg\cdot\tpd$ (pJ) & 2.371 & 2.622 \\
+PDP with $c_0$-vector $\tpd$ (fJ) & 894.7 & 942.5 \\
+Energy per cycle $\Pavg T$ (pJ) & 3.674 & 4.144 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize $\Pavg$ is almost the same because the post-layout run is at a lower clock; the energy per cycle rises by 13\,\% from the extracted wiring capacitance. The 14 DFFs, switching every edge, take a large share of the power.\end{block}
+\end{column}\begin{column}{0.46\textwidth}
+\centering \includegraphics[height=0.4\textheight,keepaspectratio]{figs/P1_Q11_power_post.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P1_Q11_power_pre.png}
+\end{column}\end{columns}
+\end{frame}
+
+\section{Part II: SIMD-Reconfigurable 8-bit Adder}
+\begin{frame}\centering\vfill{\Large\bfseries\color{acc} Part II: SIMD-Reconfigurable 8-bit Adder}\vfill\end{frame}
+
+\begin{frame}[t]{Q1 -- Architecture}
+\begin{columns}[T]\begin{column}{0.48\textwidth}
+\begin{itemize}
+\item Two copies of the Part I CLA: CLA$_0$ (bits 3:0), CLA$_1$ (bits 7:4).
+\item Carry-gating cell: $c_{in,1} = c_{out,0}\cdot\overline{\mathrm{SIMD\_MODE}}$.
+\item \textbf{Mode 0}: one 8-bit adder. \textbf{Mode 1}: $c_{in,1}$ forced to 0, two independent 4-bit adders ($c_{out,0}$ = low-lane carry, $c_8$ = high-lane carry).
+\item All 8 sum bits drive 20/10$\lam$ load inverters.
+\item Baseline: the same circuit with $c_{out,0}$ wired directly to $c_{in,1}$.
+\end{itemize}
+\end{column}\begin{column}{0.50\textwidth}
+\centering
+\begin{tikzpicture}[font=\scriptsize,b/.style={draw,thick,fill=acc!10,minimum width=20mm,minimum height=10mm,align=center},>=Stealth]
+\node[b] (c1) {CLA$_1$\\bits 7:4};
+\node[b,right=14mm of c1] (c0) {CLA$_0$\\bits 3:0};
+\node[draw,thick,fill=orange!20,align=center,below=6mm of $(c1)!.5!(c0)$] (g) {AND gate\\INV+NAND2+INV};
+\draw[->] (c0.south) |- node[pos=.3,right]{$c_{out,0}$} (g.east);
+\draw[->] (g.west) -| node[pos=.7,left]{$c_{in,1}$} (c1.south);
+\draw[<-] (g.south) -- ++(0,-5mm) node[below]{SIMD\_MODE};
+\draw[<-] (c0.east) -- ++(5mm,0) node[right]{$c_0$};
+\draw[->] (c1.west) -- ++(-5mm,0) node[left]{$c_8$};
+\draw[<-] (c1.north) -- ++(0,4mm) node[above]{$a_{7:4}, b_{7:4}$};
+\draw[<-] (c0.north) -- ++(0,4mm) node[above]{$a_{3:0}, b_{3:0}$};
+\end{tikzpicture}\\[4pt]
+\includegraphics[height=0.36\textheight,keepaspectratio]{figs/FP_simd8.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q1 -- Layouts (DRC = 0)}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\centering \includegraphics[height=0.72\textheight,keepaspectratio]{figs/MAG_simd8.png}\par\centering\scriptsize SIMD adder 113.4$\times$163.1\,$\mu$m
+\end{column}\begin{column}{0.48\textwidth}
+\centering \includegraphics[height=0.72\textheight,keepaspectratio]{figs/MAG_base8.png}\par\centering\scriptsize Baseline 99.0$\times$163.1\,$\mu$m
+\end{column}\end{columns}\par\footnotesize The gating cell sits at the end of the low-nibble sum band next to $c_{out,0}$; area overhead +14.5\,\% (one extra routing column).
+\end{frame}
+
+\begin{frame}[t]{Q1 -- Functional verification (both modes)}
+\begin{columns}[T]\begin{column}{0.55\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{cccccccc}\toprule
+\textbf{A} & \textbf{B} & \textbf{$c_0$} & \textbf{mode} & \textbf{expected} & \textbf{pre} & \textbf{post} & \textbf{baseline} \\ \midrule
+0x00 & 0x00 & 0 & 0 & 0x000 & 0x000 & 0x000 & 0x000 \\
+0x0F & 0x01 & 0 & 0 & 0x010 & 0x010 & 0x010 & 0x010 \\
+0x0F & 0x01 & 0 & 1 & 0x000 & 0x000 & 0x000 & 0x010 \\
+0xFF & 0x00 & 1 & 0 & 0x100 & 0x100 & 0x100 & 0x100 \\
+0xFF & 0x00 & 1 & 1 & 0x0F0 & 0x0F0 & 0x0F0 & 0x100 \\
+0x37 & 0x29 & 0 & 0 & 0x060 & 0x060 & 0x060 & 0x060 \\
+0x37 & 0x29 & 0 & 1 & 0x050 & 0x050 & 0x050 & 0x060 \\
+0x88 & 0x88 & 1 & 0 & 0x111 & 0x111 & 0x111 & 0x111 \\
+0x88 & 0x88 & 1 & 1 & 0x101 & 0x101 & 0x101 & 0x111 \\
+0xA5 & 0x5A & 1 & 0 & 0x100 & 0x100 & 0x100 & 0x100 \\
+0xA5 & 0x5A & 1 & 1 & 0x0F0 & 0x0F0 & 0x0F0 & 0x100 \\
+0x00 & 0x00 & 0 & 0 & 0x000 & 0x000 & 0x000 & 0x000 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize 0x0F + 0x01 = 0x010 in mode 0 but 0x000 in mode 1 (low-lane carry not passed); 0xFF + 0x00 + 1 = 0x100 vs 0x0F0. All vectors correct pre and post; baseline ignores the mode.\end{block}
+\end{column}\begin{column}{0.43\textwidth}
+\centering \includegraphics[height=0.38\textheight,keepaspectratio]{figs/P2_Q1_simd8_func_post.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P2_Q1_base8_func_post.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q2 -- Carry-gating cell}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\begin{itemize}
+\item Static CMOS AND: INV(SIMD\_MODE) $\rightarrow$ NAND2 with $c_{out,0}$ (on the transistor next to the output) $\rightarrow$ INV.
+\item NOT(SIMD\_MODE) is constant during operation: off the critical path.
+\item Adds two gate delays to the inter-nibble carry.
+\end{itemize}\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lcc}\toprule
+\textbf{} & \textbf{Pre} & \textbf{Post} \\ \midrule
+$\tLH$ $c_4\rightarrow c_{in,1}$ (ps) & 92.9 & 99.3 \\
+$\tHL$ $c_4\rightarrow c_{in,1}$ (ps) & 102.2 & 109.6 \\
+max $c_{in,1}$ in mode 1 (mV) & 4.2 & 4.9 \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize Mode 0: $c_{in,1}$ follows $c_4$ (10\,fF load). Mode 1: $c_{in,1}$ stays at 0\,V (below 5\,mV) while $c_4$ toggles.\end{block}
+\end{column}\begin{column}{0.48\textwidth}
+\centering \includegraphics[height=0.33\textheight,keepaspectratio]{figs/P2_Q2_gate_post.png}\\[1pt]\centering \includegraphics[height=0.3\textheight,keepaspectratio]{figs/P2_Q2_gate_pre.png}\\[1pt]\centering \includegraphics[height=0.17\textheight,keepaspectratio]{figs/MAG_gate.png}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- Worst-case delay in both modes (post-layout, A = 0xFF, B = 0x00)}
+\begin{columns}[T]\begin{column}{0.55\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{ccccccc}\toprule
+\textbf{Out} & \textbf{m0 $\uparrow$} & \textbf{m0 $\downarrow$} & \textbf{m1 $\uparrow$} & \textbf{m1 $\downarrow$} & \textbf{base $\uparrow$} & \textbf{base $\downarrow$} \\ \midrule
+$s_0$ & 68.7 & 85.5 & 68.7 & 85.5 & 67.7 & 84.3 \\
+$s_1$ & 226.3 & 229.9 & 226.4 & 230.0 & 225.7 & 229.2 \\
+$s_2$ & 259.2 & 254.9 & 259.9 & 255.3 & 258.4 & 254.1 \\
+$s_3$ & 269.4 & 260.9 & 269.7 & 261.2 & 269.1 & 260.3 \\
+$s_4$ & 580.0 & 580.0 & -- & -- & 477.6 & 401.0 \\
+$s_5$ & 711.9 & 747.1 & -- & -- & 616.9 & 565.0 \\
+$s_6$ & 750.0 & 780.1 & -- & -- & 644.9 & 599.5 \\
+$s_7$ & 768.3 & 810.0 & -- & -- & 662.1 & 629.8 \\
+$c_8$ & 657.0 & 699.3 & -- & -- & 552.0 & 519.7 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize ps from $c_0$ rising ($\uparrow$) / falling ($\downarrow$); -- = output does not move\par\vspace{3pt}\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccc}\toprule
+\textbf{Mode} & \textbf{$c_0$ vector pre} & \textbf{$c_0$ vector post} & \textbf{Random search post} \\ \midrule
+SIMD\_MODE = 0 & 702.5 & 810.0 & 1236.9 \\
+SIMD\_MODE = 1 & 269.2 & 269.7 & 794.0 \\
+Baseline & 601.9 & 662.1 & 1122.3 \\
+\bottomrule\end{tabular}}\end{adjustbox}
+\end{column}\begin{column}{0.43\textwidth}
+\begin{block}{Observation}\footnotesize \textbf{Mode 0:} carry passes CLA$_0$, the gate and CLA$_1$; slowest $s_7$ = \textbf{810.0\,ps}. \textbf{Mode 1:} $s_4..s_7$ never move (min 1.800\,V); $\tpd$ = \textbf{269.7\,ps} ($s_3$) = one 4-bit CLA. Random search (200 transitions): mode 0 (121, 176, 1)$\rightarrow$(233, 215, 0), s6; mode 1 equals the 4-bit worst case.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q3 -- Waveforms in both modes (A = 0xFF, B = 0x00, $c_0$ pulsed)}
+\centering \includegraphics[height=0.38\textheight,keepaspectratio]{figs/P2_Q3_simd8_mode0_post.png}\hfill\includegraphics[height=0.38\textheight,keepaspectratio]{figs/P2_Q3_simd8_mode1_post.png}\\[3pt]\includegraphics[height=0.38\textheight,keepaspectratio]{figs/P2_Q3_simd8_mode0_pre.png}\hfill\includegraphics[height=0.38\textheight,keepaspectratio]{figs/P2_Q3_simd8_mode1_pre.png}\par\scriptsize left: SIMD\_MODE = 0 (carry reaches $s_7$, $c_8$); right: SIMD\_MODE = 1 ($s_4..s_7$ flat). Top: post-layout, bottom: pre-layout.
+\end{frame}
+
+\begin{frame}[t]{Q4 -- Delay penalty of reconfigurability}
+\begin{columns}[T]\begin{column}{0.52\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lcc}\toprule
+\textbf{Adder} & \textbf{$\tpd$ $c_0\rightarrow s_7$ pre} & \textbf{post} \\ \midrule
+Baseline 8-bit CLA & 601.9 & 662.1 \\
+SIMD adder, mode 0 & 702.5 & 810.0 \\
+Delay penalty (ps) & 100.5 & 147.9 \\
+Delay penalty (\%) & +16.7\,\% & +22.3\,\% \\
+Random search worst (ps) & -- & 1122.3 vs 1236.9 \\
+Random search penalty & -- & +10.2\,\% \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize $\Delta\tpd$ = \textbf{147.9\,ps (22.3\,\%)}: the extra NAND2 + INV on the inter-nibble carry plus the larger $c_4$ net. With the operand search the relative penalty is smaller (+10.2\,\%) because the fixed gate delay is added to a longer path.\end{block}
+\end{column}\begin{column}{0.46\textwidth}
+\centering \includegraphics[height=0.38\textheight,keepaspectratio]{figs/P2_Q4_base8_post.png}\\[2pt]\centering \includegraphics[height=0.36\textheight,keepaspectratio]{figs/P2_Q4_base8_pre.png}\par\centering\scriptsize baseline: post (top), pre (bottom)
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Q4 -- Power penalty and energy-delay product}
+\begin{columns}[T]\begin{column}{0.56\textwidth}
+\footnotesize Same 10 random vectors for all three, $c_0$ toggling, at $\fmax$ of the SIMD adder: 1/(1236.9 + 164.0 + 8.0)\,ps = 710\,MHz (T = 1410\,ps).\par\vspace{2pt}\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{lccccc}\toprule
+\textbf{Configuration} & \textbf{$\Pavg$ (mW)} & \textbf{vs base} & \textbf{$\tpd$ (ps)} & \textbf{EDP ($10^{-22}$\,J\,s)} & \textbf{vs base} \\ \midrule
+Baseline 8-bit & 1.861 & -- & 662.1 & 8.159 & -- \\
+SIMD mode 0 & 1.973 & +6.0\,\% & 810.0 & 12.948 & +58.7\,\% \\
+SIMD mode 1 & 1.741 & -6.4\,\% & 269.7 & 1.266 & -84.5\,\% \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize EDP = $\Pavg\cdot\tpd^2$\begin{block}{Observation}\footnotesize \textbf{Power penalty +6.0\,\%} (gating cell toggling with $c_{out,0}$, larger $c_4$ net). Mode 1 uses less power: carries from the low nibble no longer ripple into the high nibble. The EDP in mode 0 is +58.7\,\% worse (squared delay penalty), but mode 1 gives two 4-bit additions per cycle at only 269.7\,ps.\end{block}
+\end{column}\begin{column}{0.42\textwidth}
+\centering \includegraphics[height=0.26\textheight,keepaspectratio]{figs/P2_Q4_power_base8_m0_post.png}\\[1pt]\includegraphics[height=0.26\textheight,keepaspectratio]{figs/P2_Q4_power_simd8_m0_post.png}\\[1pt]\includegraphics[height=0.26\textheight,keepaspectratio]{figs/P2_Q4_power_simd8_m1_post.png}
+\end{column}\end{columns}
+\end{frame}
+
+\section{Verilog: Behavioural Simulation}
+\begin{frame}\centering\vfill{\Large\bfseries\color{acc} Verilog: Behavioural Simulation}\vfill\end{frame}
+
+\begin{frame}[t]{V1 -- Approach and self-checking results}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\begin{itemize}
+\item Modules: \texttt{cla4} (the same $p$, $g$ and expanded carry equations as the transistor design), \texttt{simd8} (two \texttt{cla4} + $c_{in,hi} = c_4\cdot\overline{\mathrm{mode}}$), \texttt{base8} (direct 8-bit chain), \texttt{reg\_cla4} (input and output registers of Fig.~1(i)).
+\item Simulated with Icarus Verilog; waveforms dumped to VCD and viewed in GTKWave.
+\item Every testbench is \textbf{self-checking}: it compares the DUT with Verilog's own $a+b+c_{in}$ and increments \texttt{errors} on any mismatch, so \texttt{errors} = 0 in every plot is the proof of correctness.
+\item A behavioural model has zero gate delay: outputs change at the same instant as the inputs. Timing and power come from the NGSPICE parts.
+\end{itemize}
+\end{column}\begin{column}{0.48\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{lcc}\toprule
+\textbf{Testbench} & \textbf{Vectors} & \textbf{Errors} \\ \midrule
+\texttt{cla4}: exhaustive $\{c_{in}, a, b\}$ & 512 & 0 \\
+\texttt{simd8}: directed, both modes & 11 & 0 \\
+\texttt{simd8}: exhaustive $\{$mode, $c_{in}$, $a$, $b\}$ & 262144 & 0 \\
+\texttt{simd8} vs \texttt{base8} in mode 0 & 131072 & 0 \\
+\texttt{reg\_cla4}: clocked, 10\,ns period & 6 & all correct \\
+\bottomrule\end{tabular}}\end{adjustbox}\begin{block}{Observation}\footnotesize The exhaustive tests cover every possible input, so the equations are verified completely, not just for selected vectors. The 262144-vector SIMD run is not dumped to VCD (it would be hundreds of MB); the plots show the directed vectors.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{V2 -- 4-bit CLA: complete exhaustive run (0 -- 2560 ns)}
+\centering\includegraphics[height=0.53\textheight,width=\linewidth,keepaspectratio]{figs/P3_Q1_cla4_wave_full_crop.png}\par\vspace{2pt}\begin{columns}[T]\begin{column}{0.45\textwidth}
+\begin{itemize}
+\item Loop index $i = \{c_{in}, a, b\}$, one vector per 5\,ns: $b$ counts fastest (solid band), $a$ steps every 16 vectors = 80\,ns, $c_{in}$ goes to 1 at 1280\,ns (after 256 vectors).
+\item \texttt{errors} stays 0 for all 512 vectors.
+\end{itemize}
+\end{column}\begin{column}{0.53\textwidth}
+\begin{block}{Observation}\footnotesize \textbf{cout pulses get wider as $a$ grows}: for fixed $a$, $c_{out} = 1$ when $b > 15 - a - c_{in}$. With $a = 0$, $c_{in} = 0$ it never rises; with $a = 15$ it is high for 15 of the 16 $b$ values. After $c_{in} = 1$ each pulse is one vector wider (one more $b$ overflows).\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{V2 -- 4-bit CLA: carries at work ($a$ = 7, $c_{in}$ = 0)}
+\centering\includegraphics[height=0.53\textheight,width=\linewidth,keepaspectratio]{figs/P3_Q1_cla4_wave_carry_crop.png}\par\vspace{2pt}\begin{columns}[T]\begin{column}{0.42\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{cccccc}\toprule
+\textbf{$b$} & \textbf{$p$} & \textbf{$g$} & \textbf{$c[4:0]$} & \textbf{sum} & \textbf{cout} \\ \midrule
+0 & 0111 & 0000 & 00000 & 7 & 0 \\
+1 & 0110 & 0001 & 01110 & 8 & 0 \\
+2 & 0101 & 0010 & 01100 & 9 & 0 \\
+8 & 1111 & 0000 & 00000 & 15 & 0 \\
+9 & 1110 & 0001 & 11110 & 0 & 1 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize $c[4:0]$ includes $c_0 = c_{in}$ as bit 0 (plot shows it in decimal)
+\end{column}\begin{column}{0.56\textwidth}
+\begin{block}{Observation}\footnotesize $p = a\oplus b$ falls as $g = a\cdot b$ rises. A generate at bit $k$ sets every carry above it while those bits propagate ($b$ = 1: $g_0$ sets $c_1..c_3$). $b$ = 8 gives $p$ = 1111 but with $c_{in}$ = 0 nothing propagates: all carries 0, sum 15. At $b$ = 9 the carry reaches $c_4$: cout = 1, sum = 0 (7 + 9 = 16).\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{V2 -- 4-bit CLA: carry-in = 1 ($a$ = 15)}
+\centering\includegraphics[height=0.53\textheight,width=\linewidth,keepaspectratio]{figs/P3_Q1_cla4_wave_cin1_crop.png}\par\vspace{2pt}\begin{columns}[T]\begin{column}{0.45\textwidth}
+\begin{itemize}
+\item $c[4:0]$ = 31 = 11111 for every $b$, so cout = 1 and sum = $b$ ($15 + b + 1 = 16 + b$).
+\item $p + g = 15$ always: $a$ = 1111, so each bit of $b$ makes either $p_i$ or $g_i$ high.
+\end{itemize}
+\end{column}\begin{column}{0.53\textwidth}
+\begin{block}{Observation}\footnotesize At every bit either $g_i = 1$ or $p_i = 1$ with an incoming carry, so all carries are 1. At $b$ = 0 ($p$ = 1111) this is the Part I critical-path vector ($A$ = 1111, $B$ = 0000, $c_0$ = 1): the longest logical carry chain, which the CLA computes in one step as $p_3p_2p_1p_0c_0$ instead of rippling.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{V3 -- SIMD adder: both modes (values in hex)}
+\centering\includegraphics[height=0.47\textheight,width=\linewidth,keepaspectratio]{figs/P3_Q1_simd8_wave_hex_crop.png}\par\vspace{2pt}\begin{columns}[T]\begin{column}{0.48\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{ccccccccc}\toprule
+\textbf{$a$} & \textbf{$b$} & \textbf{$c_{in}$} & \textbf{mode} & \textbf{$c_4$} & \textbf{$c_{in,hi}$} & \textbf{sum} & \textbf{cout\_lo} & \textbf{cout} \\ \midrule
+0F & 01 & 0 & 0 & 1 & 1 & 10 & 1 & 0 \\
+0F & 01 & 0 & 1 & 1 & 0 & 00 & 1 & 0 \\
+FF & 00 & 1 & 0 & 1 & 1 & 00 & 1 & 1 \\
+FF & 00 & 1 & 1 & 1 & 0 & F0 & 1 & 0 \\
+37 & 29 & 0 & 0 & 1 & 1 & 60 & 1 & 0 \\
+37 & 29 & 0 & 1 & 1 & 0 & 50 & 1 & 0 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize one vector per 10\,ns
+\end{column}\begin{column}{0.50\textwidth}
+\begin{block}{Observation}\footnotesize $c_4$ is the same in both modes, but $c_{in,hi}$ follows it only in mode 0 (AND with NOT mode). Mode 0: the low carry enters the high nibble (0x0F + 0x01 = 0x10). Mode 1: it is blocked, each nibble wraps on its own (0x37 + 0x29: low 7 + 9 = 0x10 $\rightarrow$ 0, high 3 + 2 = 5 $\rightarrow$ 0x50) and the lost carry appears on cout\_lo.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{V4 -- Registered adder of Fig.~1(i): latency}
+\centering\includegraphics[height=0.47\textheight,width=\linewidth,keepaspectratio]{figs/P3_Q2_reg_cla4_wave_crop.png}\par\vspace{2pt}\begin{columns}[T]\begin{column}{0.48\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\scriptsize\begin{tabular}{cccccccc}\toprule
+\textbf{Applied} & \textbf{$a$} & \textbf{$b$} & \textbf{$c_{in}$} & \textbf{$s$} & \textbf{sum\_q} & \textbf{cout\_q} & \textbf{$a+b+c$} \\ \midrule
+10 ns & 15 & 5 & 0 & 4 & 4 @ 25 ns & 1 & 20 \\
+20 ns & 6 & 11 & 0 & 1 & 1 @ 35 ns & 1 & 17 \\
+30 ns & 15 & 0 & 1 & 0 & 0 @ 45 ns & 1 & 16 \\
+40 ns & 7 & 8 & 1 & 0 & 0 @ 55 ns & 1 & 16 \\
+50 ns & 15 & 15 & 1 & 15 & 15 @ 65 ns & 1 & 31 \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\scriptsize clock period 10\,ns, rising edges at 5, 15, 25 ... ns; inputs change on falling edges
+\end{column}\begin{column}{0.50\textwidth}
+\begin{block}{Observation}\footnotesize Inputs are captured into $a_q$, $b_q$ at the next rising edge; the adder output $s$ changes at once (no gate delay in RTL) and sum\_q takes it at the following edge: the result appears \textbf{one clock after capture}, as in Fig.~1(iii). The red \texttt{XXX} at the start is the registers' unknown value before the first edge (no reset).\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}[t]{Summary of results}
+\begin{columns}[T]\begin{column}{0.5\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{ll}\toprule
+\textbf{Part I (post-layout)} & \textbf{Value} \\ \midrule
+Unit inverter Wp/Wn & 2 (8/16$\lam$) \\
+DFF $\tcq$ (rise / fall) & 182.8 / 217.8 ps \\
+DFF $\tsu$ / $\thd$ & 164.0 / 8.0 ps \\
+Critical path, $c_0$ vector & 284.3 ps ($s_3$) \\
+True worst case $\tpd$ & 790.9 ps \\
+$\fmax$ formula / verified & 1039 (fails) / \textbf{800} MHz \\
+$\Pavg$ at $\fmax$ / PDP & 3.32 mW / 2.62 pJ \\
+Layout area & 99.0$\times$178.4 $\mu$m \\
+\bottomrule\end{tabular}}\end{adjustbox}
+\end{column}\begin{column}{0.48\textwidth}
+\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{ll}\toprule
+\textbf{Part II (post-layout)} & \textbf{Value} \\ \midrule
+Gating cell $\tLH$ / $\tHL$ & 99.3 / 109.6 ps \\
+$\tpd$ mode 0 / mode 1 & 810.0 / 269.7 ps \\
+Baseline $\tpd$ & 662.1 ps \\
+Delay penalty & 147.9 ps (22.3\,\%) \\
+Power penalty & +6.0\,\% \\
+EDP mode 0 vs baseline & +58.7\,\% \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\vspace{4pt}\begin{adjustbox}{max width=\linewidth}{\footnotesize\begin{tabular}{ll}\toprule
+\textbf{Verilog} & \textbf{Value} \\ \midrule
+CLA4 exhaustive & 512 vectors, 0 errors \\
+SIMD8 exhaustive & 262144 vectors, 0 errors \\
+\bottomrule\end{tabular}}\end{adjustbox}\par\vspace{4pt}\begin{block}{Observation}\footnotesize Speed-first static CMOS (AOI22 XOR, NAND--NAND carries) gives parallel carries and a verified 800\,MHz after layout. Reconfigurability costs about 22\,\% delay and 6\,\% power in 8-bit mode.\end{block}
+\end{column}\end{columns}
+\end{frame}
+
+\begin{frame}\centering\vfill{\Large\bfseries\color{acc} Thank you}\\[1ex]Sahil Sindiri -- 2025102065\vfill\end{frame}
+\end{document}

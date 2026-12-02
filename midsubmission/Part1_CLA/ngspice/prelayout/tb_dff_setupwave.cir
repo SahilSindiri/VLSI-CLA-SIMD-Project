@@ -1,0 +1,20 @@
+DFF setup waveforms
+.include TSMC_180nm.txt
+.include dff.cir
+Vdd vdd 0 1.8
+X1 d clk q qb vdd 0 dff
+X2 d2 clk q2 qb2 vdd 0 dff
+X3 d3 clk q3 qb3 vdd 0 dff
+Cq q 0 10f
+Cq2 q2 0 10f
+Cq3 q3 0 10f
+Vclk clk 0 PULSE(0 1.8 2n 50p 50p 1.95n 4n)
+Vd d 0 PWL(0 0 5725p 0 5775p 1.8)
+Vd2 d2 0 PWL(0 0 5844p 0 5894p 1.8)
+Vd3 d3 0 PWL(0 0 5992p 0 6042p 1.8)
+.tran 1p 8n
+.control
+run
+plot v(clk)+12 v(d)+10 v(q)+8 v(d2)+6 v(q2)+4 v(d3)+2 v(q3) xlimit 5.5n 7n title 'SahilSindiri_2025102065_P1_Q4_DFF_setup_wave_pre'
+.endc
+.end

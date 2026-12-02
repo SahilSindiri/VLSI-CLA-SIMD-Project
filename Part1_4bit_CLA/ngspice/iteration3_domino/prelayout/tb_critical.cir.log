@@ -1,0 +1,650 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: domino cla critical path (hint vector)
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+xadd.xad.xpz.d0                            1.8
+xadd.xad.xpz.d1                    7.42427e-09
+xadd.xad.xpz.d2                            1.8
+xadd.xad.xpz.d3                    7.42427e-09
+xadd.xad.xpz.d4                            1.8
+xadd.xad.xpz.d5                    7.42427e-09
+xadd.xad.xpz.d6                            1.8
+xadd.xad.xpz.pb                            1.8
+xadd.xad.xpz.xpn.ns1               6.40808e-09
+xadd.xad.xpz.pbb                   5.23762e-09
+xadd.xad.ck                                1.8
+xadd.xad.xpg.xb0.gx                        1.8
+xadd.xad.xpg.xb0.xgd.nf            6.00343e-09
+bt0                                          0
+xadd.xad.xpg.xb0.xgd.nm1               1.41706
+at0                                        1.8
+xadd.xad.g0                        5.08257e-09
+xadd.xad.xpg.xb0.kx                        1.8
+xadd.xad.xpg.xb0.xkd.nf            7.44836e-09
+bf0                                        1.8
+xadd.xad.xpg.xb0.xkd.nm1           1.48967e-08
+af0                                          0
+xadd.xad.k0                        5.08257e-09
+xadd.xad.xpg.xb0.tx                1.37778e-08
+xadd.xad.xpg.xb0.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb0.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb0.xtd.nm2           9.15487e-09
+xadd.xad.pt0                               1.8
+xadd.xad.xpg.xb0.fx                        1.8
+xadd.xad.xpg.xb0.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb0.xfd.nm1               1.41706
+xadd.xad.xpg.xb0.xfd.nm2           2.09001e-08
+xadd.xad.pf0                       5.08258e-09
+xadd.xad.xpg.xb1.gx                        1.8
+xadd.xad.xpg.xb1.xgd.nf            6.00343e-09
+bt1                                          0
+xadd.xad.xpg.xb1.xgd.nm1               1.41706
+at1                                        1.8
+xadd.xad.g1                        5.08257e-09
+xadd.xad.xpg.xb1.kx                        1.8
+xadd.xad.xpg.xb1.xkd.nf            7.44836e-09
+bf1                                        1.8
+xadd.xad.xpg.xb1.xkd.nm1           1.48967e-08
+af1                                          0
+xadd.xad.k1                        5.08257e-09
+xadd.xad.xpg.xb1.tx                1.37778e-08
+xadd.xad.xpg.xb1.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb1.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb1.xtd.nm2           9.15487e-09
+xadd.xad.pt1                               1.8
+xadd.xad.xpg.xb1.fx                        1.8
+xadd.xad.xpg.xb1.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb1.xfd.nm1               1.41706
+xadd.xad.xpg.xb1.xfd.nm2           2.09001e-08
+xadd.xad.pf1                       5.08258e-09
+xadd.xad.xpg.xb2.gx                        1.8
+xadd.xad.xpg.xb2.xgd.nf            6.00343e-09
+bt2                                          0
+xadd.xad.xpg.xb2.xgd.nm1               1.41706
+at2                                        1.8
+xadd.xad.g2                        5.08257e-09
+xadd.xad.xpg.xb2.kx                        1.8
+xadd.xad.xpg.xb2.xkd.nf            7.44836e-09
+bf2                                        1.8
+xadd.xad.xpg.xb2.xkd.nm1           1.48967e-08
+af2                                          0
+xadd.xad.k2                        5.08257e-09
+xadd.xad.xpg.xb2.tx                1.37778e-08
+xadd.xad.xpg.xb2.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb2.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb2.xtd.nm2           9.15487e-09
+xadd.xad.pt2                               1.8
+xadd.xad.xpg.xb2.fx                        1.8
+xadd.xad.xpg.xb2.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb2.xfd.nm1               1.41706
+xadd.xad.xpg.xb2.xfd.nm2           2.09001e-08
+xadd.xad.pf2                       5.08258e-09
+xadd.xad.xpg.xb3.gx                        1.8
+xadd.xad.xpg.xb3.xgd.nf            6.00343e-09
+bt3                                          0
+xadd.xad.xpg.xb3.xgd.nm1               1.41706
+at3                                        1.8
+xadd.xad.g3                        5.08257e-09
+xadd.xad.xpg.xb3.kx                        1.8
+xadd.xad.xpg.xb3.xkd.nf            7.44836e-09
+bf3                                        1.8
+xadd.xad.xpg.xb3.xkd.nm1           1.48967e-08
+af3                                          0
+xadd.xad.k3                        5.08257e-09
+xadd.xad.xpg.xb3.tx                1.37778e-08
+xadd.xad.xpg.xb3.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb3.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb3.xtd.nm2           9.15487e-09
+xadd.xad.pt3                               1.8
+xadd.xad.xpg.xb3.fx                        1.8
+xadd.xad.xpg.xb3.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb3.xfd.nm1               1.41706
+xadd.xad.xpg.xb3.xfd.nm2           2.09001e-08
+xadd.xad.pf3                       9.91689e-09
+xadd.xad.xcl.t1x                           1.8
+xadd.xad.xcl.xt1d.nf               1.30165e-08
+xadd.xad.xcl.xt1d.nm1                  1.41495
+c0t                                          0
+xadd.xad.c1t                       9.91685e-09
+xadd.xad.xcl.f1x                   4.96731e-08
+xadd.xad.xcl.xf1d.nf               1.65577e-08
+xadd.xad.xcl.xf1d.nm1              3.31154e-08
+c0f                                        1.8
+xadd.xad.c1f                               1.8
+xadd.xad.xcl.t2x                      0.419606
+xadd.xad.xcl.xt2d.nf               8.25391e-09
+xadd.xad.xcl.xt2d.nm1                 0.419606
+xadd.xad.xcl.xt2d.nm2                 0.419606
+xadd.xad.xcl.xt2d.nm3                 0.419606
+xadd.xad.c2t                           1.79894
+xadd.xad.xcl.f2x                   5.23662e-08
+xadd.xad.xcl.xf2d.nf               1.30915e-08
+xadd.xad.xcl.xf2d.nm1              5.23662e-08
+xadd.xad.xcl.xf2d.nm2              2.61831e-08
+xadd.xad.xcl.xf2d.nm3              3.92746e-08
+xadd.xad.c2f                               1.8
+xadd.xad.xcl.t3x                           1.8
+xadd.xad.xcl.xt3d.nf               2.25752e-08
+xadd.xad.xcl.xt3d.nm1                  1.41591
+xadd.xad.xcl.xt3d.nm2                  1.39109
+xadd.xad.xcl.xt3d.nm3                  1.41221
+xadd.xad.xcl.xt3d.nm4                  1.40889
+xadd.xad.xcl.xt3d.nm5                  1.38746
+xadd.xad.xcl.xt3d.nm6                  1.37658
+xadd.xad.c3t                       1.03276e-08
+xadd.xad.xcl.f3x                   5.28592e-08
+xadd.xad.xcl.xf3d.nf               1.05719e-08
+xadd.xad.xcl.xf3d.nm1              5.28592e-08
+xadd.xad.xcl.xf3d.nm2              5.28592e-08
+xadd.xad.xcl.xf3d.nm3              5.28592e-08
+xadd.xad.xcl.xf3d.nm4              4.22874e-08
+xadd.xad.xcl.xf3d.nm5              3.17155e-08
+xadd.xad.xcl.xf3d.nm6              2.11437e-08
+xadd.xad.c3f                               1.8
+xadd.xad.xcl.t4x                     0.0396075
+xadd.xad.xcl.xt4d.nf               8.44534e-09
+xadd.xad.xcl.xt4d.nm1                0.0396075
+xadd.xad.xcl.xt4d.nm2                0.0396075
+xadd.xad.xcl.xt4d.nm3                0.0396075
+xadd.xad.xcl.xt4d.nm4                0.0396075
+xadd.xad.xcl.xt4d.nm5                0.0396075
+xadd.xad.xcl.xt4d.nm6                0.0396075
+xadd.xad.xcl.xt4d.nm7                0.0396075
+xadd.xad.xcl.xt4d.nm8                0.0396075
+xadd.xad.xcl.xt4d.nm9                0.0396075
+xadd.xad.xcl.xt4d.nm10               0.0396075
+c4t                                        1.8
+xadd.xad.xcl.f4x                   5.38574e-08
+xadd.xad.xcl.xf4d.nf               8.97625e-09
+xadd.xad.xcl.xf4d.nm1              5.38574e-08
+xadd.xad.xcl.xf4d.nm2              5.38574e-08
+xadd.xad.xcl.xf4d.nm3              5.38574e-08
+xadd.xad.xcl.xf4d.nm4              5.38574e-08
+xadd.xad.xcl.xf4d.nm5              5.38574e-08
+xadd.xad.xcl.xf4d.nm6              5.38574e-08
+xadd.xad.xcl.xf4d.nm7              1.79525e-08
+xadd.xad.xcl.xf4d.nm8              2.69287e-08
+xadd.xad.xcl.xf4d.nm9               3.5905e-08
+xadd.xad.xcl.xf4d.nm10             4.48812e-08
+c4f                                        1.8
+xadd.xad.xsm.x0x                   2.69288e-08
+xadd.xad.xsm.xx0d.nf               8.97625e-09
+xadd.xad.xsm.xx0d.nm1              1.79525e-08
+xadd.xad.xsm.xx0d.nm2              1.78827e-08
+s0                                         1.8
+xadd.xad.xsm.x1x                   2.69288e-08
+xadd.xad.xsm.xx1d.nf               8.97625e-09
+xadd.xad.xsm.xx1d.nm1              1.79525e-08
+xadd.xad.xsm.xx1d.nm2              1.78751e-08
+s1                                         1.8
+xadd.xad.xsm.x2x                   2.69288e-08
+xadd.xad.xsm.xx2d.nf               8.97625e-09
+xadd.xad.xsm.xx2d.nm1              1.79525e-08
+xadd.xad.xsm.xx2d.nm2              2.69288e-08
+s2                                         1.8
+xadd.xad.xsm.x3x                   2.69288e-08
+xadd.xad.xsm.xx3d.nf               8.97625e-09
+xadd.xad.xsm.xx3d.nm1              1.79525e-08
+xadd.xad.xsm.xx3d.nm2              1.78827e-08
+s3                                         1.8
+xadd.lo0                           7.11605e-09
+xadd.lo1                           7.11605e-09
+xadd.lo2                           7.11605e-09
+xadd.lo3                           7.11605e-09
+vc0f#branch                                  0
+vc0t#branch                                  0
+vbf3#branch                                  0
+vbf2#branch                                  0
+vbf1#branch                                  0
+vbf0#branch                                  0
+vbt3#branch                                  0
+vbt2#branch                                  0
+vbt1#branch                                  0
+vbt0#branch                                  0
+vaf3#branch                                  0
+vaf2#branch                                  0
+vaf1#branch                                  0
+vaf0#branch                                  0
+vat3#branch                                  0
+vat2#branch                                  0
+vat1#branch                                  0
+vat0#branch                                  0
+vclk#branch                                  0
+vdd#branch                        -7.09445e-07
+
+ Reference value :  1.12280e-10
+ Reference value :  2.80280e-10
+ Reference value :  4.49280e-10
+ Reference value :  6.15280e-10
+ Reference value :  7.84280e-10
+ Reference value :  9.42280e-10
+ Reference value :  1.07850e-09
+ Reference value :  1.23050e-09
+ Reference value :  1.39550e-09
+ Reference value :  1.55650e-09
+ Reference value :  1.71350e-09
+ Reference value :  1.87950e-09
+ Reference value :  2.03450e-09
+ Reference value :  2.18650e-09
+ Reference value :  2.32650e-09
+ Reference value :  2.48850e-09
+ Reference value :  2.65250e-09
+ Reference value :  2.80350e-09
+ Reference value :  2.97050e-09
+ Reference value :  3.12650e-09
+ Reference value :  3.29650e-09
+ Reference value :  3.46850e-09
+ Reference value :  3.63550e-09
+ Reference value :  3.79950e-09
+ Reference value :  3.95750e-09
+ Reference value :  4.11550e-09
+ Reference value :  4.28250e-09
+ Reference value :  4.43850e-09
+ Reference value :  4.60450e-09
+ Reference value :  4.77050e-09
+ Reference value :  4.93150e-09
+ Reference value :  5.07850e-09
+ Reference value :  5.25010e-09
+ Reference value :  5.40750e-09
+ Reference value :  5.56750e-09
+ Reference value :  5.73050e-09
+ Reference value :  5.88150e-09
+ Reference value :  6.04050e-09
+ Reference value :  6.20150e-09
+ Reference value :  6.36250e-09
+ Reference value :  6.53550e-09
+ Reference value :  6.70450e-09
+ Reference value :  6.86350e-09
+ Reference value :  7.02450e-09
+ Reference value :  7.17950e-09
+ Reference value :  7.33650e-09
+ Reference value :  7.48950e-09
+ Reference value :  7.64750e-09
+ Reference value :  7.81050e-09
+ Reference value :  7.97350e-09
+ Reference value :  8.12550e-09
+ Reference value :  8.29650e-09
+ Reference value :  8.46650e-09
+ Reference value :  8.63550e-09
+ Reference value :  8.80550e-09
+ Reference value :  8.97050e-09
+ Reference value :  9.12050e-09
+ Reference value :  9.27150e-09
+ Reference value :  9.42650e-09
+ Reference value :  9.58350e-09
+ Reference value :  9.74950e-09
+ Reference value :  9.91350e-09
+ Reference value :  1.00675e-08
+ Reference value :  1.02205e-08
+ Reference value :  1.03815e-08
+ Reference value :  1.05445e-08
+ Reference value :  1.07095e-08
+ Reference value :  1.08745e-08
+No. of Data Rows : 11086
+
+  Measurements for Transient Analysis
+
+ck_c4t              =  5.226480e-10 targ=  6.102876e-09 trig=  5.580228e-09
+c0_c4t              =  8.278757e-10 targ=  6.102876e-09 trig=  5.275000e-09
+ck_s0               =  2.970380e-10 targ=  7.876866e-09 trig=  7.579828e-09
+c0_s0               =  6.018659e-10 targ=  7.876866e-09 trig=  7.275000e-09
+rst_s0              =  3.253723e-10 targ=  5.350372e-09 trig=  5.025000e-09
+ck_s1               =  4.404328e-10 targ=  8.020261e-09 trig=  7.579828e-09
+c0_s1               =  7.452606e-10 targ=  8.020261e-09 trig=  7.275000e-09
+rst_s1              =  3.428745e-10 targ=  5.367874e-09 trig=  5.025000e-09
+ck_s2               =  4.994532e-10 targ=  8.079281e-09 trig=  7.579828e-09
+c0_s2               =  8.042811e-10 targ=  8.079281e-09 trig=  7.275000e-09
+rst_s2              =  3.465494e-10 targ=  5.371549e-09 trig=  5.025000e-09
+ck_s3               =  5.665041e-10 targ=  8.146332e-09 trig=  7.579828e-09
+c0_s3               =  8.713319e-10 targ=  8.146332e-09 trig=  7.275000e-09
+rst_s3              =  3.466179e-10 targ=  5.371618e-09 trig=  5.025000e-09
+rst_c4t             =  4.657571e-10 targ=  7.490757e-09 trig=  7.025000e-09
+pre_win             =  3.608657e-10 targ=  5.580228e-09 trig=  5.219362e-09
+clk_ck              =  5.552277e-10 targ=  5.580228e-09 trig=  5.025000e-09
+clk_ckf             =  1.943620e-10 targ=  5.219362e-09 trig=  5.025000e-09
+
+binary raw file "tb_critical.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+clk                                          0
+xadd.xad.xpz.d0                            1.8
+xadd.xad.xpz.d1                    7.42427e-09
+xadd.xad.xpz.d2                            1.8
+xadd.xad.xpz.d3                    7.42427e-09
+xadd.xad.xpz.d4                            1.8
+xadd.xad.xpz.d5                    7.42427e-09
+xadd.xad.xpz.d6                            1.8
+xadd.xad.xpz.pb                            1.8
+xadd.xad.xpz.xpn.ns1               6.40808e-09
+xadd.xad.xpz.pbb                   5.23762e-09
+xadd.xad.ck                                1.8
+xadd.xad.xpg.xb0.gx                        1.8
+xadd.xad.xpg.xb0.xgd.nf            6.00343e-09
+bt0                                          0
+xadd.xad.xpg.xb0.xgd.nm1               1.41706
+at0                                        1.8
+xadd.xad.g0                        5.08257e-09
+xadd.xad.xpg.xb0.kx                        1.8
+xadd.xad.xpg.xb0.xkd.nf            7.44836e-09
+bf0                                        1.8
+xadd.xad.xpg.xb0.xkd.nm1           1.48967e-08
+af0                                          0
+xadd.xad.k0                        5.08257e-09
+xadd.xad.xpg.xb0.tx                1.37778e-08
+xadd.xad.xpg.xb0.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb0.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb0.xtd.nm2           9.15487e-09
+xadd.xad.pt0                               1.8
+xadd.xad.xpg.xb0.fx                        1.8
+xadd.xad.xpg.xb0.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb0.xfd.nm1               1.41706
+xadd.xad.xpg.xb0.xfd.nm2           2.09001e-08
+xadd.xad.pf0                       5.08258e-09
+xadd.xad.xpg.xb1.gx                        1.8
+xadd.xad.xpg.xb1.xgd.nf            6.00343e-09
+bt1                                          0
+xadd.xad.xpg.xb1.xgd.nm1               1.41706
+at1                                        1.8
+xadd.xad.g1                        5.08257e-09
+xadd.xad.xpg.xb1.kx                        1.8
+xadd.xad.xpg.xb1.xkd.nf            7.44836e-09
+bf1                                        1.8
+xadd.xad.xpg.xb1.xkd.nm1           1.48967e-08
+af1                                          0
+xadd.xad.k1                        5.08257e-09
+xadd.xad.xpg.xb1.tx                1.37778e-08
+xadd.xad.xpg.xb1.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb1.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb1.xtd.nm2           9.15487e-09
+xadd.xad.pt1                               1.8
+xadd.xad.xpg.xb1.fx                        1.8
+xadd.xad.xpg.xb1.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb1.xfd.nm1               1.41706
+xadd.xad.xpg.xb1.xfd.nm2           2.09001e-08
+xadd.xad.pf1                       5.08258e-09
+xadd.xad.xpg.xb2.gx                        1.8
+xadd.xad.xpg.xb2.xgd.nf            6.00343e-09
+bt2                                          0
+xadd.xad.xpg.xb2.xgd.nm1               1.41706
+at2                                        1.8
+xadd.xad.g2                        5.08257e-09
+xadd.xad.xpg.xb2.kx                        1.8
+xadd.xad.xpg.xb2.xkd.nf            7.44836e-09
+bf2                                        1.8
+xadd.xad.xpg.xb2.xkd.nm1           1.48967e-08
+af2                                          0
+xadd.xad.k2                        5.08257e-09
+xadd.xad.xpg.xb2.tx                1.37778e-08
+xadd.xad.xpg.xb2.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb2.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb2.xtd.nm2           9.15487e-09
+xadd.xad.pt2                               1.8
+xadd.xad.xpg.xb2.fx                        1.8
+xadd.xad.xpg.xb2.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb2.xfd.nm1               1.41706
+xadd.xad.xpg.xb2.xfd.nm2           2.09001e-08
+xadd.xad.pf2                       5.08258e-09
+xadd.xad.xpg.xb3.gx                        1.8
+xadd.xad.xpg.xb3.xgd.nf            6.00343e-09
+bt3                                          0
+xadd.xad.xpg.xb3.xgd.nm1               1.41706
+at3                                        1.8
+xadd.xad.g3                        5.08257e-09
+xadd.xad.xpg.xb3.kx                        1.8
+xadd.xad.xpg.xb3.xkd.nf            7.44836e-09
+bf3                                        1.8
+xadd.xad.xpg.xb3.xkd.nm1           1.48967e-08
+af3                                          0
+xadd.xad.k3                        5.08257e-09
+xadd.xad.xpg.xb3.tx                1.37778e-08
+xadd.xad.xpg.xb3.xtd.nf             4.5926e-09
+xadd.xad.xpg.xb3.xtd.nm1           9.18519e-09
+xadd.xad.xpg.xb3.xtd.nm2           9.15487e-09
+xadd.xad.pt3                               1.8
+xadd.xad.xpg.xb3.fx                        1.8
+xadd.xad.xpg.xb3.xfd.nf            1.34518e-08
+xadd.xad.xpg.xb3.xfd.nm1               1.41706
+xadd.xad.xpg.xb3.xfd.nm2           2.09001e-08
+xadd.xad.pf3                       9.91689e-09
+xadd.xad.xcl.t1x                           1.8
+xadd.xad.xcl.xt1d.nf               1.30165e-08
+xadd.xad.xcl.xt1d.nm1                  1.41495
+c0t                                          0
+xadd.xad.c1t                       9.91685e-09
+xadd.xad.xcl.f1x                   4.96731e-08
+xadd.xad.xcl.xf1d.nf               1.65577e-08
+xadd.xad.xcl.xf1d.nm1              3.31154e-08
+c0f                                        1.8
+xadd.xad.c1f                               1.8
+xadd.xad.xcl.t2x                      0.419606
+xadd.xad.xcl.xt2d.nf               8.25391e-09
+xadd.xad.xcl.xt2d.nm1                 0.419606
+xadd.xad.xcl.xt2d.nm2                 0.419606
+xadd.xad.xcl.xt2d.nm3                 0.419606
+xadd.xad.c2t                           1.79894
+xadd.xad.xcl.f2x                   5.23662e-08
+xadd.xad.xcl.xf2d.nf               1.30915e-08
+xadd.xad.xcl.xf2d.nm1              5.23662e-08
+xadd.xad.xcl.xf2d.nm2              2.61831e-08
+xadd.xad.xcl.xf2d.nm3              3.92746e-08
+xadd.xad.c2f                               1.8
+xadd.xad.xcl.t3x                           1.8
+xadd.xad.xcl.xt3d.nf               2.25752e-08
+xadd.xad.xcl.xt3d.nm1                  1.41591
+xadd.xad.xcl.xt3d.nm2                  1.39109
+xadd.xad.xcl.xt3d.nm3                  1.41221
+xadd.xad.xcl.xt3d.nm4                  1.40889
+xadd.xad.xcl.xt3d.nm5                  1.38746
+xadd.xad.xcl.xt3d.nm6                  1.37658
+xadd.xad.c3t                       1.03276e-08
+xadd.xad.xcl.f3x                   5.28592e-08
+xadd.xad.xcl.xf3d.nf               1.05719e-08
+xadd.xad.xcl.xf3d.nm1              5.28592e-08
+xadd.xad.xcl.xf3d.nm2              5.28592e-08
+xadd.xad.xcl.xf3d.nm3              5.28592e-08
+xadd.xad.xcl.xf3d.nm4              4.22874e-08
+xadd.xad.xcl.xf3d.nm5              3.17155e-08
+xadd.xad.xcl.xf3d.nm6              2.11437e-08
+xadd.xad.c3f                               1.8
+xadd.xad.xcl.t4x                     0.0396075
+xadd.xad.xcl.xt4d.nf               8.44534e-09
+xadd.xad.xcl.xt4d.nm1                0.0396075
+xadd.xad.xcl.xt4d.nm2                0.0396075
+xadd.xad.xcl.xt4d.nm3                0.0396075
+xadd.xad.xcl.xt4d.nm4                0.0396075
+xadd.xad.xcl.xt4d.nm5                0.0396075
+xadd.xad.xcl.xt4d.nm6                0.0396075
+xadd.xad.xcl.xt4d.nm7                0.0396075
+xadd.xad.xcl.xt4d.nm8                0.0396075
+xadd.xad.xcl.xt4d.nm9                0.0396075
+xadd.xad.xcl.xt4d.nm10               0.0396075
+c4t                                        1.8
+xadd.xad.xcl.f4x                   5.38574e-08
+xadd.xad.xcl.xf4d.nf               8.97625e-09
+xadd.xad.xcl.xf4d.nm1              5.38574e-08
+xadd.xad.xcl.xf4d.nm2              5.38574e-08
+xadd.xad.xcl.xf4d.nm3              5.38574e-08
+xadd.xad.xcl.xf4d.nm4              5.38574e-08
+xadd.xad.xcl.xf4d.nm5              5.38574e-08
+xadd.xad.xcl.xf4d.nm6              5.38574e-08
+xadd.xad.xcl.xf4d.nm7              1.79525e-08
+xadd.xad.xcl.xf4d.nm8              2.69287e-08
+xadd.xad.xcl.xf4d.nm9               3.5905e-08
+xadd.xad.xcl.xf4d.nm10             4.48812e-08
+c4f                                        1.8
+xadd.xad.xsm.x0x                   2.69288e-08
+xadd.xad.xsm.xx0d.nf               8.97625e-09
+xadd.xad.xsm.xx0d.nm1              1.79525e-08
+xadd.xad.xsm.xx0d.nm2              1.78827e-08
+s0                                         1.8
+xadd.xad.xsm.x1x                   2.69288e-08
+xadd.xad.xsm.xx1d.nf               8.97625e-09
+xadd.xad.xsm.xx1d.nm1              1.79525e-08
+xadd.xad.xsm.xx1d.nm2              1.78751e-08
+s1                                         1.8
+xadd.xad.xsm.x2x                   2.69288e-08
+xadd.xad.xsm.xx2d.nf               8.97625e-09
+xadd.xad.xsm.xx2d.nm1              1.79525e-08
+xadd.xad.xsm.xx2d.nm2              2.69288e-08
+s2                                         1.8
+xadd.xad.xsm.x3x                   2.69288e-08
+xadd.xad.xsm.xx3d.nf               8.97625e-09
+xadd.xad.xsm.xx3d.nm1              1.79525e-08
+xadd.xad.xsm.xx3d.nm2              1.78827e-08
+s3                                         1.8
+xadd.lo0                           7.11605e-09
+xadd.lo1                           7.11605e-09
+xadd.lo2                           7.11605e-09
+xadd.lo3                           7.11605e-09
+vc0f#branch                                  0
+vc0t#branch                                  0
+vbf3#branch                                  0
+vbf2#branch                                  0
+vbf1#branch                                  0
+vbf0#branch                                  0
+vbt3#branch                                  0
+vbt2#branch                                  0
+vbt1#branch                                  0
+vbt0#branch                                  0
+vaf3#branch                                  0
+vaf2#branch                                  0
+vaf1#branch                                  0
+vaf0#branch                                  0
+vat3#branch                                  0
+vat2#branch                                  0
+vat1#branch                                  0
+vat0#branch                                  0
+vclk#branch                                  0
+vdd#branch                        -7.09445e-07
+
+ Reference value :  0.00000e+00
+ Reference value :  1.62280e-10
+ Reference value :  3.32280e-10
+ Reference value :  4.83280e-10
+ Reference value :  6.43280e-10
+ Reference value :  8.05280e-10
+ Reference value :  9.57280e-10
+ Reference value :  1.10550e-09
+ Reference value :  1.27350e-09
+ Reference value :  1.42450e-09
+ Reference value :  1.58950e-09
+ Reference value :  1.76050e-09
+ Reference value :  1.93250e-09
+ Reference value :  2.09450e-09
+ Reference value :  2.24150e-09
+ Reference value :  2.40450e-09
+ Reference value :  2.54450e-09
+ Reference value :  2.70250e-09
+ Reference value :  2.84750e-09
+ Reference value :  2.99050e-09
+ Reference value :  3.14050e-09
+ Reference value :  3.30250e-09
+ Reference value :  3.44850e-09
+ Reference value :  3.59450e-09
+ Reference value :  3.75850e-09
+ Reference value :  3.89850e-09
+ Reference value :  4.06150e-09
+ Reference value :  4.23050e-09
+ Reference value :  4.38950e-09
+ Reference value :  4.55850e-09
+ Reference value :  4.71750e-09
+ Reference value :  4.88550e-09
+ Reference value :  5.03750e-09
+ Reference value :  5.19150e-09
+ Reference value :  5.34750e-09
+ Reference value :  5.51550e-09
+ Reference value :  5.67750e-09
+ Reference value :  5.83550e-09
+ Reference value :  5.99950e-09
+ Reference value :  6.15150e-09
+ Reference value :  6.31350e-09
+ Reference value :  6.46650e-09
+ Reference value :  6.63250e-09
+ Reference value :  6.78450e-09
+ Reference value :  6.92350e-09
+ Reference value :  7.07350e-09
+ Reference value :  7.21650e-09
+ Reference value :  7.36550e-09
+ Reference value :  7.51450e-09
+ Reference value :  7.66750e-09
+ Reference value :  7.81950e-09
+ Reference value :  7.97850e-09
+ Reference value :  8.11450e-09
+ Reference value :  8.27050e-09
+ Reference value :  8.41850e-09
+ Reference value :  8.57850e-09
+ Reference value :  8.73950e-09
+ Reference value :  8.88550e-09
+ Reference value :  9.03550e-09
+ Reference value :  9.18550e-09
+ Reference value :  9.33550e-09
+ Reference value :  9.48450e-09
+ Reference value :  9.63850e-09
+ Reference value :  9.80050e-09
+ Reference value :  9.93650e-09
+ Reference value :  1.00865e-08
+ Reference value :  1.02395e-08
+ Reference value :  1.03915e-08
+ Reference value :  1.05165e-08
+ Reference value :  1.06645e-08
+ Reference value :  1.08145e-08
+ Reference value :  1.09715e-08
+No. of Data Rows : 11086
+
+  Measurements for Transient Analysis
+
+ck_c4t              =  5.226480e-10 targ=  6.102876e-09 trig=  5.580228e-09
+c0_c4t              =  8.278757e-10 targ=  6.102876e-09 trig=  5.275000e-09
+ck_s0               =  2.970380e-10 targ=  7.876866e-09 trig=  7.579828e-09
+c0_s0               =  6.018659e-10 targ=  7.876866e-09 trig=  7.275000e-09
+rst_s0              =  3.253723e-10 targ=  5.350372e-09 trig=  5.025000e-09
+ck_s1               =  4.404328e-10 targ=  8.020261e-09 trig=  7.579828e-09
+c0_s1               =  7.452606e-10 targ=  8.020261e-09 trig=  7.275000e-09
+rst_s1              =  3.428745e-10 targ=  5.367874e-09 trig=  5.025000e-09
+ck_s2               =  4.994532e-10 targ=  8.079281e-09 trig=  7.579828e-09
+c0_s2               =  8.042811e-10 targ=  8.079281e-09 trig=  7.275000e-09
+rst_s2              =  3.465494e-10 targ=  5.371549e-09 trig=  5.025000e-09
+ck_s3               =  5.665041e-10 targ=  8.146332e-09 trig=  7.579828e-09
+c0_s3               =  8.713319e-10 targ=  8.146332e-09 trig=  7.275000e-09
+rst_s3              =  3.466179e-10 targ=  5.371618e-09 trig=  5.025000e-09
+rst_c4t             =  4.657571e-10 targ=  7.490757e-09 trig=  7.025000e-09
+pre_win             =  3.608657e-10 targ=  5.580228e-09 trig=  5.219362e-09
+clk_ck              =  5.552277e-10 targ=  5.580228e-09 trig=  5.025000e-09
+clk_ckf             =  1.943620e-10 targ=  5.219362e-09 trig=  5.025000e-09
+
+
+Total analysis time (seconds) = 20.8926
+
+Total elapsed time (seconds) = 21.097 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available =  857.059 MB.
+Maximum ngspice program size =  133.664 MB.
+Current ngspice program size =   68.707 MB.
+
+Shared ngspice pages =   11.391 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =  113.457 MB.
+

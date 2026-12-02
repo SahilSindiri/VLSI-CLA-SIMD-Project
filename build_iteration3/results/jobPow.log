@@ -1,0 +1,8 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q11_power_pre.png 1400 974
+power_pre {"Tc": 1.16e-09, "pavg": 0.0067843925999999995, "ok": true, "vec": [[7, 4, 1], [15, 2, 0], [15, 8, 0], [6, 15, 1], [12, 4, 0], [4, 12, 0], [2, 5, 0], [9, 0, 1], [15, 12, 1], [12, 14, 0], [11, 3, 0], [4, 15, 0]], "pdp": 7.869895415999998e-12}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q10_fmax_verified_pre.png 1400 974
+fmax_verify_pre {"Tc": 1.16e-09, "got": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "exp": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q11_power_post.png 1400 974
+power_post {"Tc": 1.4e-09, "pavg": 0.0065351898, "ok": true, "vec": [[7, 4, 1], [15, 2, 0], [15, 8, 0], [6, 15, 1], [12, 4, 0], [4, 12, 0], [2, 5, 0], [9, 0, 1], [15, 12, 1], [12, 14, 0], [11, 3, 0], [4, 15, 0]], "pdp": 9.149265719999999e-12}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q10_fmax_verified_post.png 1400 974
+fmax_verify_post {"Tc": 1.4e-09, "got": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "exp": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "ok": true}

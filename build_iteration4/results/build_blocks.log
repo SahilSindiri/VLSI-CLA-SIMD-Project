@@ -1,0 +1,33 @@
+xor2: cells=3 clusters=1 140L x 132L (12.6 x 11.9 um) nets=6 wire segments {'metal1': 0, 'metal2': 8, 'metal3': 29, 'metal4': 0} ['DRCCOUNT xor2 0']
+xor2 []
+pgbit: cells=5 clusters=1 140L x 302L (12.6 x 27.2 um) nets=7 wire segments {'metal1': 0, 'metal2': 16, 'metal3': 38, 'metal4': 58} ['DRCCOUNT pgbit 0']
+pgbit []
+ldinv: cells=1 clusters=1 30L x 132L (2.7 x 11.9 um) nets=2 wire segments {'metal1': 0, 'metal2': 0, 'metal3': 0, 'metal4': 0} ['DRCCOUNT ldinv 0']
+ldinv []
+gate: cells=3 clusters=1 100L x 132L (9.0 x 11.9 um) nets=4 wire segments {'metal1': 0, 'metal2': 4, 'metal3': 4, 'metal4': 0} ['DRCCOUNT gate 0']
+gate []
+pg4: cells=20 clusters=4 740L x 302L (66.6 x 27.2 um) nets=22 wire segments {'metal1': 0, 'metal2': 64, 'metal3': 380, 'metal4': 148} ['DRCCOUNT pg4 0']
+pg4 []
+cla: cells=14 clusters=4 400L x 502L (36.0 x 45.2 um) nets=19 wire segments {'metal1': 0, 'metal2': 69, 'metal3': 427, 'metal4': 332} ['DRCCOUNT cla 0']
+cla []
+sum4: cells=12 clusters=4 740L x 132L (66.6 x 11.9 um) nets=18 wire segments {'metal1': 0, 'metal2': 40, 'metal3': 236, 'metal4': 0} ['DRCCOUNT sum4 0']
+sum4 []
+cla4: cells=46 clusters=12 1100L x 532L (99.0 x 47.9 um) nets=51 wire segments {'metal1': 4, 'metal2': 197, 'metal3': 1355, 'metal4': 525} ['DRCCOUNT cla4 0']
+cla4 []
+add4l: cells=50 clusters=16 1160L x 532L (104.4 x 47.9 um) nets=55 wire segments {'metal1': 1, 'metal2': 211, 'metal3': 1505, 'metal4': 517} ['DRCCOUNT add4l 0']
+add4l []
+simd8: cells=103 clusters=33 1320L x 1132L (118.8 x 101.9 um) nets=111 wire segments {'metal1': 2, 'metal2': 439, 'metal3': 2972, 'metal4': 1369} ['DRCCOUNT simd8 0']
+simd8 []
+base8: cells=100 clusters=32 1160L x 1132L (104.4 x 101.9 um) nets=108 wire segments {'metal1': 2, 'metal2': 431, 'metal3': 2870, 'metal4': 1369} ['DRCCOUNT base8 0']
+base8 []
+xor2: devices 12/12 nets 10/10 sizes match graph MATCH
+pgbit: devices 18/18 nets 13/13 sizes match graph MATCH
+ldinv: devices 2/2 nets 4/4 sizes match graph MATCH
+gate: devices 8/8 nets 8/8 sizes match graph MATCH
+pg4: devices 72/72 nets 46/46 sizes match graph MATCH
+cla: devices 88/88 nets 58/58 sizes match graph MATCH
+sum4: devices 48/48 nets 34/34 sizes match graph MATCH
+cla4: devices 208/208 nets 115/115 sizes match graph MATCH
+add4l: devices 216/216 nets 119/119 sizes match graph MATCH
+simd8: devices 440/440 nets 240/240 sizes match graph MATCH
+base8: devices 432/432 nets 235/235 sizes match graph MATCH

@@ -1,0 +1,13 @@
+.meas tran s2_10 FIND v(s2) AT=22960p
+.meas tran s3_10 FIND v(s3) AT=22960p
+.meas tran c4t_10 FIND v(c4t) AT=22960p
+.meas tran s0_11 FIND v(s0) AT=24960p
+.meas tran s1_11 FIND v(s1) AT=24960p
+.meas tran s2_11 FIND v(s2) AT=24960p
+.meas tran s3_11 FIND v(s3) AT=24960p
+.meas tran c4t_11 FIND v(c4t) AT=24960p
+.control
+run
+write tb_adder_pre.raw
+.endc
+.end

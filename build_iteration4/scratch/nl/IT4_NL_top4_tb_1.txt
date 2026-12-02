@@ -1,0 +1,28 @@
+.meas tran sq2_5 FIND v(sq2) AT=29680p
+.meas tran sq3_5 FIND v(sq3) AT=29680p
+.meas tran cq4_5 FIND v(cq4) AT=29680p
+.meas tran sq0_6 FIND v(sq0) AT=33680p
+.meas tran sq1_6 FIND v(sq1) AT=33680p
+.meas tran sq2_6 FIND v(sq2) AT=33680p
+.meas tran sq3_6 FIND v(sq3) AT=33680p
+.meas tran cq4_6 FIND v(cq4) AT=33680p
+.meas tran sq0_7 FIND v(sq0) AT=37680p
+.meas tran sq1_7 FIND v(sq1) AT=37680p
+.meas tran sq2_7 FIND v(sq2) AT=37680p
+.meas tran sq3_7 FIND v(sq3) AT=37680p
+.meas tran cq4_7 FIND v(cq4) AT=37680p
+.meas tran sq0_8 FIND v(sq0) AT=41680p
+.meas tran sq1_8 FIND v(sq1) AT=41680p
+.meas tran sq2_8 FIND v(sq2) AT=41680p
+.meas tran sq3_8 FIND v(sq3) AT=41680p
+.meas tran cq4_8 FIND v(cq4) AT=41680p
+.meas tran sq0_9 FIND v(sq0) AT=45680p
+.meas tran sq1_9 FIND v(sq1) AT=45680p
+.meas tran sq2_9 FIND v(sq2) AT=45680p
+.meas tran sq3_9 FIND v(sq3) AT=45680p
+.meas tran cq4_9 FIND v(cq4) AT=45680p
+.control
+run
+write tb_top_P1_Q6_full_pre.raw
+.endc
+.end

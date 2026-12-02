@@ -1,0 +1,7 @@
+
+3. Executing LTP pass (find longest path).
+
+Longest topological path in cla_4bit_comb (length=2):
+    0: \cin
+    1: $techmap20876$auto$abc_ops_reintegrate.cc:694:reintegrate$20868.A [4] (via $abc$20867$lut$aiger20866$14)
+    2: \cout (via $auto$abc_ops_reintegrate.cc:694:reintegrate$20868)

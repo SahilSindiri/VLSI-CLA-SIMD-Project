@@ -1,0 +1,599 @@
+tspc sizing
+.include ../spice/TSMC_180nm.txt
+.subckt ts1 A1 A2 Y vdd gnd
+MP1 vdd A1 ps1 vdd CMOSP W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MP2 ps1 A2 Y vdd CMOSP W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN1 gnd A1 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt ts2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.08u L=0.18u AS=0.486p AD=0.486p PS=3.06u PD=3.06u
+MN1 gnd A1 ns1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 ns1 A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt ts3 A1 A2 Y vdd gnd
+MP2 vdd A2 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 ns1 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN2 ns1 A2 Y gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+.ends
+
+.subckt inv2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.52u L=0.18u AS=1.134p AD=1.134p PS=5.94u PD=5.94u
+MP2 Y A2 vdd vdd CMOSP W=2.52u L=0.18u AS=1.134p AD=1.134p PS=5.94u PD=5.94u
+MN1 gnd A1 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 Y A2 gnd gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt dff d clk q qb vdd gnd
+Xs1 d clk x vdd gnd ts1
+Xs2 clk x y vdd gnd ts2
+Xs3 clk y qb vdd gnd ts3
+Xo qb qb q vdd gnd inv2
+.ends
+
+.subckt inv A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt nand2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 ns1 A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt aoi22 A1 A2 A3 A4 Y vdd gnd
+MP1 vdd A1 pX vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP2 pX A3 Y vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP3 Y A4 pX vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP4 pX A2 vdd vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN1 nn1 A1 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 Y A3 nn2 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN3 nn2 A4 gnd gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN4 gnd A2 nn1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt pgbit a b p g gb vdd gnd
+Xia a an vdd gnd inv
+Xib b bn vdd gnd inv
+Xx a b an bn p vdd gnd aoi22
+Xn a b gb vdd gnd nand2
+Xi gb g vdd gnd inv
+.ends
+
+Vdd vdd 0 1.8
+Vclk clk 0 PULSE(0 1.8 2n 50p 50p 1.95n 4n)
+Vdr0 dr0 0 PWL(0 0 6000.0p 0 6050.0p 1.8)
+Xr0 dr0 clk qr0 qbr0 vdd 0 dff
+Xlr0 qr0 qr0 pr0 gr0 gbr0 vdd 0 pgbit
+Vdf0 df0 0 PWL(0 1.8 6000.0p 1.8 6050.0p 0)
+Xf0 df0 clk qf0 qbf0 vdd 0 dff
+Xlf0 qf0 qf0 pf0 gf0 gbf0 vdd 0 pgbit
+Vdr5 dr5 0 PWL(0 0 5995.0p 0 6045.0p 1.8)
+Xr5 dr5 clk qr5 qbr5 vdd 0 dff
+Xlr5 qr5 qr5 pr5 gr5 gbr5 vdd 0 pgbit
+Vdf5 df5 0 PWL(0 1.8 5995.0p 1.8 6045.0p 0)
+Xf5 df5 clk qf5 qbf5 vdd 0 dff
+Xlf5 qf5 qf5 pf5 gf5 gbf5 vdd 0 pgbit
+Vdr10 dr10 0 PWL(0 0 5990.0p 0 6040.0p 1.8)
+Xr10 dr10 clk qr10 qbr10 vdd 0 dff
+Xlr10 qr10 qr10 pr10 gr10 gbr10 vdd 0 pgbit
+Vdf10 df10 0 PWL(0 1.8 5990.0p 1.8 6040.0p 0)
+Xf10 df10 clk qf10 qbf10 vdd 0 dff
+Xlf10 qf10 qf10 pf10 gf10 gbf10 vdd 0 pgbit
+Vdr15 dr15 0 PWL(0 0 5985.0p 0 6035.0p 1.8)
+Xr15 dr15 clk qr15 qbr15 vdd 0 dff
+Xlr15 qr15 qr15 pr15 gr15 gbr15 vdd 0 pgbit
+Vdf15 df15 0 PWL(0 1.8 5985.0p 1.8 6035.0p 0)
+Xf15 df15 clk qf15 qbf15 vdd 0 dff
+Xlf15 qf15 qf15 pf15 gf15 gbf15 vdd 0 pgbit
+Vdr20 dr20 0 PWL(0 0 5980.0p 0 6030.0p 1.8)
+Xr20 dr20 clk qr20 qbr20 vdd 0 dff
+Xlr20 qr20 qr20 pr20 gr20 gbr20 vdd 0 pgbit
+Vdf20 df20 0 PWL(0 1.8 5980.0p 1.8 6030.0p 0)
+Xf20 df20 clk qf20 qbf20 vdd 0 dff
+Xlf20 qf20 qf20 pf20 gf20 gbf20 vdd 0 pgbit
+Vdr25 dr25 0 PWL(0 0 5975.0p 0 6025.0p 1.8)
+Xr25 dr25 clk qr25 qbr25 vdd 0 dff
+Xlr25 qr25 qr25 pr25 gr25 gbr25 vdd 0 pgbit
+Vdf25 df25 0 PWL(0 1.8 5975.0p 1.8 6025.0p 0)
+Xf25 df25 clk qf25 qbf25 vdd 0 dff
+Xlf25 qf25 qf25 pf25 gf25 gbf25 vdd 0 pgbit
+Vdr30 dr30 0 PWL(0 0 5970.0p 0 6020.0p 1.8)
+Xr30 dr30 clk qr30 qbr30 vdd 0 dff
+Xlr30 qr30 qr30 pr30 gr30 gbr30 vdd 0 pgbit
+Vdf30 df30 0 PWL(0 1.8 5970.0p 1.8 6020.0p 0)
+Xf30 df30 clk qf30 qbf30 vdd 0 dff
+Xlf30 qf30 qf30 pf30 gf30 gbf30 vdd 0 pgbit
+Vdr35 dr35 0 PWL(0 0 5965.0p 0 6015.0p 1.8)
+Xr35 dr35 clk qr35 qbr35 vdd 0 dff
+Xlr35 qr35 qr35 pr35 gr35 gbr35 vdd 0 pgbit
+Vdf35 df35 0 PWL(0 1.8 5965.0p 1.8 6015.0p 0)
+Xf35 df35 clk qf35 qbf35 vdd 0 dff
+Xlf35 qf35 qf35 pf35 gf35 gbf35 vdd 0 pgbit
+Vdr40 dr40 0 PWL(0 0 5960.0p 0 6010.0p 1.8)
+Xr40 dr40 clk qr40 qbr40 vdd 0 dff
+Xlr40 qr40 qr40 pr40 gr40 gbr40 vdd 0 pgbit
+Vdf40 df40 0 PWL(0 1.8 5960.0p 1.8 6010.0p 0)
+Xf40 df40 clk qf40 qbf40 vdd 0 dff
+Xlf40 qf40 qf40 pf40 gf40 gbf40 vdd 0 pgbit
+Vdr45 dr45 0 PWL(0 0 5955.0p 0 6005.0p 1.8)
+Xr45 dr45 clk qr45 qbr45 vdd 0 dff
+Xlr45 qr45 qr45 pr45 gr45 gbr45 vdd 0 pgbit
+Vdf45 df45 0 PWL(0 1.8 5955.0p 1.8 6005.0p 0)
+Xf45 df45 clk qf45 qbf45 vdd 0 dff
+Xlf45 qf45 qf45 pf45 gf45 gbf45 vdd 0 pgbit
+Vdr50 dr50 0 PWL(0 0 5950.0p 0 6000.0p 1.8)
+Xr50 dr50 clk qr50 qbr50 vdd 0 dff
+Xlr50 qr50 qr50 pr50 gr50 gbr50 vdd 0 pgbit
+Vdf50 df50 0 PWL(0 1.8 5950.0p 1.8 6000.0p 0)
+Xf50 df50 clk qf50 qbf50 vdd 0 dff
+Xlf50 qf50 qf50 pf50 gf50 gbf50 vdd 0 pgbit
+Vdr55 dr55 0 PWL(0 0 5945.0p 0 5995.0p 1.8)
+Xr55 dr55 clk qr55 qbr55 vdd 0 dff
+Xlr55 qr55 qr55 pr55 gr55 gbr55 vdd 0 pgbit
+Vdf55 df55 0 PWL(0 1.8 5945.0p 1.8 5995.0p 0)
+Xf55 df55 clk qf55 qbf55 vdd 0 dff
+Xlf55 qf55 qf55 pf55 gf55 gbf55 vdd 0 pgbit
+Vdr60 dr60 0 PWL(0 0 5940.0p 0 5990.0p 1.8)
+Xr60 dr60 clk qr60 qbr60 vdd 0 dff
+Xlr60 qr60 qr60 pr60 gr60 gbr60 vdd 0 pgbit
+Vdf60 df60 0 PWL(0 1.8 5940.0p 1.8 5990.0p 0)
+Xf60 df60 clk qf60 qbf60 vdd 0 dff
+Xlf60 qf60 qf60 pf60 gf60 gbf60 vdd 0 pgbit
+Vdr65 dr65 0 PWL(0 0 5935.0p 0 5985.0p 1.8)
+Xr65 dr65 clk qr65 qbr65 vdd 0 dff
+Xlr65 qr65 qr65 pr65 gr65 gbr65 vdd 0 pgbit
+Vdf65 df65 0 PWL(0 1.8 5935.0p 1.8 5985.0p 0)
+Xf65 df65 clk qf65 qbf65 vdd 0 dff
+Xlf65 qf65 qf65 pf65 gf65 gbf65 vdd 0 pgbit
+Vdr70 dr70 0 PWL(0 0 5930.0p 0 5980.0p 1.8)
+Xr70 dr70 clk qr70 qbr70 vdd 0 dff
+Xlr70 qr70 qr70 pr70 gr70 gbr70 vdd 0 pgbit
+Vdf70 df70 0 PWL(0 1.8 5930.0p 1.8 5980.0p 0)
+Xf70 df70 clk qf70 qbf70 vdd 0 dff
+Xlf70 qf70 qf70 pf70 gf70 gbf70 vdd 0 pgbit
+Vdr75 dr75 0 PWL(0 0 5925.0p 0 5975.0p 1.8)
+Xr75 dr75 clk qr75 qbr75 vdd 0 dff
+Xlr75 qr75 qr75 pr75 gr75 gbr75 vdd 0 pgbit
+Vdf75 df75 0 PWL(0 1.8 5925.0p 1.8 5975.0p 0)
+Xf75 df75 clk qf75 qbf75 vdd 0 dff
+Xlf75 qf75 qf75 pf75 gf75 gbf75 vdd 0 pgbit
+Vdr80 dr80 0 PWL(0 0 5920.0p 0 5970.0p 1.8)
+Xr80 dr80 clk qr80 qbr80 vdd 0 dff
+Xlr80 qr80 qr80 pr80 gr80 gbr80 vdd 0 pgbit
+Vdf80 df80 0 PWL(0 1.8 5920.0p 1.8 5970.0p 0)
+Xf80 df80 clk qf80 qbf80 vdd 0 dff
+Xlf80 qf80 qf80 pf80 gf80 gbf80 vdd 0 pgbit
+Vdr85 dr85 0 PWL(0 0 5915.0p 0 5965.0p 1.8)
+Xr85 dr85 clk qr85 qbr85 vdd 0 dff
+Xlr85 qr85 qr85 pr85 gr85 gbr85 vdd 0 pgbit
+Vdf85 df85 0 PWL(0 1.8 5915.0p 1.8 5965.0p 0)
+Xf85 df85 clk qf85 qbf85 vdd 0 dff
+Xlf85 qf85 qf85 pf85 gf85 gbf85 vdd 0 pgbit
+Vdr90 dr90 0 PWL(0 0 5910.0p 0 5960.0p 1.8)
+Xr90 dr90 clk qr90 qbr90 vdd 0 dff
+Xlr90 qr90 qr90 pr90 gr90 gbr90 vdd 0 pgbit
+Vdf90 df90 0 PWL(0 1.8 5910.0p 1.8 5960.0p 0)
+Xf90 df90 clk qf90 qbf90 vdd 0 dff
+Xlf90 qf90 qf90 pf90 gf90 gbf90 vdd 0 pgbit
+Vdr95 dr95 0 PWL(0 0 5905.0p 0 5955.0p 1.8)
+Xr95 dr95 clk qr95 qbr95 vdd 0 dff
+Xlr95 qr95 qr95 pr95 gr95 gbr95 vdd 0 pgbit
+Vdf95 df95 0 PWL(0 1.8 5905.0p 1.8 5955.0p 0)
+Xf95 df95 clk qf95 qbf95 vdd 0 dff
+Xlf95 qf95 qf95 pf95 gf95 gbf95 vdd 0 pgbit
+Vdr100 dr100 0 PWL(0 0 5900.0p 0 5950.0p 1.8)
+Xr100 dr100 clk qr100 qbr100 vdd 0 dff
+Xlr100 qr100 qr100 pr100 gr100 gbr100 vdd 0 pgbit
+Vdf100 df100 0 PWL(0 1.8 5900.0p 1.8 5950.0p 0)
+Xf100 df100 clk qf100 qbf100 vdd 0 dff
+Xlf100 qf100 qf100 pf100 gf100 gbf100 vdd 0 pgbit
+Vdr105 dr105 0 PWL(0 0 5895.0p 0 5945.0p 1.8)
+Xr105 dr105 clk qr105 qbr105 vdd 0 dff
+Xlr105 qr105 qr105 pr105 gr105 gbr105 vdd 0 pgbit
+Vdf105 df105 0 PWL(0 1.8 5895.0p 1.8 5945.0p 0)
+Xf105 df105 clk qf105 qbf105 vdd 0 dff
+Xlf105 qf105 qf105 pf105 gf105 gbf105 vdd 0 pgbit
+Vdr110 dr110 0 PWL(0 0 5890.0p 0 5940.0p 1.8)
+Xr110 dr110 clk qr110 qbr110 vdd 0 dff
+Xlr110 qr110 qr110 pr110 gr110 gbr110 vdd 0 pgbit
+Vdf110 df110 0 PWL(0 1.8 5890.0p 1.8 5940.0p 0)
+Xf110 df110 clk qf110 qbf110 vdd 0 dff
+Xlf110 qf110 qf110 pf110 gf110 gbf110 vdd 0 pgbit
+Vdr115 dr115 0 PWL(0 0 5885.0p 0 5935.0p 1.8)
+Xr115 dr115 clk qr115 qbr115 vdd 0 dff
+Xlr115 qr115 qr115 pr115 gr115 gbr115 vdd 0 pgbit
+Vdf115 df115 0 PWL(0 1.8 5885.0p 1.8 5935.0p 0)
+Xf115 df115 clk qf115 qbf115 vdd 0 dff
+Xlf115 qf115 qf115 pf115 gf115 gbf115 vdd 0 pgbit
+Vdr120 dr120 0 PWL(0 0 5880.0p 0 5930.0p 1.8)
+Xr120 dr120 clk qr120 qbr120 vdd 0 dff
+Xlr120 qr120 qr120 pr120 gr120 gbr120 vdd 0 pgbit
+Vdf120 df120 0 PWL(0 1.8 5880.0p 1.8 5930.0p 0)
+Xf120 df120 clk qf120 qbf120 vdd 0 dff
+Xlf120 qf120 qf120 pf120 gf120 gbf120 vdd 0 pgbit
+Vdr125 dr125 0 PWL(0 0 5875.0p 0 5925.0p 1.8)
+Xr125 dr125 clk qr125 qbr125 vdd 0 dff
+Xlr125 qr125 qr125 pr125 gr125 gbr125 vdd 0 pgbit
+Vdf125 df125 0 PWL(0 1.8 5875.0p 1.8 5925.0p 0)
+Xf125 df125 clk qf125 qbf125 vdd 0 dff
+Xlf125 qf125 qf125 pf125 gf125 gbf125 vdd 0 pgbit
+Vdr130 dr130 0 PWL(0 0 5870.0p 0 5920.0p 1.8)
+Xr130 dr130 clk qr130 qbr130 vdd 0 dff
+Xlr130 qr130 qr130 pr130 gr130 gbr130 vdd 0 pgbit
+Vdf130 df130 0 PWL(0 1.8 5870.0p 1.8 5920.0p 0)
+Xf130 df130 clk qf130 qbf130 vdd 0 dff
+Xlf130 qf130 qf130 pf130 gf130 gbf130 vdd 0 pgbit
+Vdr135 dr135 0 PWL(0 0 5865.0p 0 5915.0p 1.8)
+Xr135 dr135 clk qr135 qbr135 vdd 0 dff
+Xlr135 qr135 qr135 pr135 gr135 gbr135 vdd 0 pgbit
+Vdf135 df135 0 PWL(0 1.8 5865.0p 1.8 5915.0p 0)
+Xf135 df135 clk qf135 qbf135 vdd 0 dff
+Xlf135 qf135 qf135 pf135 gf135 gbf135 vdd 0 pgbit
+Vdr140 dr140 0 PWL(0 0 5860.0p 0 5910.0p 1.8)
+Xr140 dr140 clk qr140 qbr140 vdd 0 dff
+Xlr140 qr140 qr140 pr140 gr140 gbr140 vdd 0 pgbit
+Vdf140 df140 0 PWL(0 1.8 5860.0p 1.8 5910.0p 0)
+Xf140 df140 clk qf140 qbf140 vdd 0 dff
+Xlf140 qf140 qf140 pf140 gf140 gbf140 vdd 0 pgbit
+Vdr145 dr145 0 PWL(0 0 5855.0p 0 5905.0p 1.8)
+Xr145 dr145 clk qr145 qbr145 vdd 0 dff
+Xlr145 qr145 qr145 pr145 gr145 gbr145 vdd 0 pgbit
+Vdf145 df145 0 PWL(0 1.8 5855.0p 1.8 5905.0p 0)
+Xf145 df145 clk qf145 qbf145 vdd 0 dff
+Xlf145 qf145 qf145 pf145 gf145 gbf145 vdd 0 pgbit
+Vdr150 dr150 0 PWL(0 0 5850.0p 0 5900.0p 1.8)
+Xr150 dr150 clk qr150 qbr150 vdd 0 dff
+Xlr150 qr150 qr150 pr150 gr150 gbr150 vdd 0 pgbit
+Vdf150 df150 0 PWL(0 1.8 5850.0p 1.8 5900.0p 0)
+Xf150 df150 clk qf150 qbf150 vdd 0 dff
+Xlf150 qf150 qf150 pf150 gf150 gbf150 vdd 0 pgbit
+Vdr155 dr155 0 PWL(0 0 5845.0p 0 5895.0p 1.8)
+Xr155 dr155 clk qr155 qbr155 vdd 0 dff
+Xlr155 qr155 qr155 pr155 gr155 gbr155 vdd 0 pgbit
+Vdf155 df155 0 PWL(0 1.8 5845.0p 1.8 5895.0p 0)
+Xf155 df155 clk qf155 qbf155 vdd 0 dff
+Xlf155 qf155 qf155 pf155 gf155 gbf155 vdd 0 pgbit
+Vdr160 dr160 0 PWL(0 0 5840.0p 0 5890.0p 1.8)
+Xr160 dr160 clk qr160 qbr160 vdd 0 dff
+Xlr160 qr160 qr160 pr160 gr160 gbr160 vdd 0 pgbit
+Vdf160 df160 0 PWL(0 1.8 5840.0p 1.8 5890.0p 0)
+Xf160 df160 clk qf160 qbf160 vdd 0 dff
+Xlf160 qf160 qf160 pf160 gf160 gbf160 vdd 0 pgbit
+Vdr165 dr165 0 PWL(0 0 5835.0p 0 5885.0p 1.8)
+Xr165 dr165 clk qr165 qbr165 vdd 0 dff
+Xlr165 qr165 qr165 pr165 gr165 gbr165 vdd 0 pgbit
+Vdf165 df165 0 PWL(0 1.8 5835.0p 1.8 5885.0p 0)
+Xf165 df165 clk qf165 qbf165 vdd 0 dff
+Xlf165 qf165 qf165 pf165 gf165 gbf165 vdd 0 pgbit
+Vdr170 dr170 0 PWL(0 0 5830.0p 0 5880.0p 1.8)
+Xr170 dr170 clk qr170 qbr170 vdd 0 dff
+Xlr170 qr170 qr170 pr170 gr170 gbr170 vdd 0 pgbit
+Vdf170 df170 0 PWL(0 1.8 5830.0p 1.8 5880.0p 0)
+Xf170 df170 clk qf170 qbf170 vdd 0 dff
+Xlf170 qf170 qf170 pf170 gf170 gbf170 vdd 0 pgbit
+Vdr175 dr175 0 PWL(0 0 5825.0p 0 5875.0p 1.8)
+Xr175 dr175 clk qr175 qbr175 vdd 0 dff
+Xlr175 qr175 qr175 pr175 gr175 gbr175 vdd 0 pgbit
+Vdf175 df175 0 PWL(0 1.8 5825.0p 1.8 5875.0p 0)
+Xf175 df175 clk qf175 qbf175 vdd 0 dff
+Xlf175 qf175 qf175 pf175 gf175 gbf175 vdd 0 pgbit
+Vdr180 dr180 0 PWL(0 0 5820.0p 0 5870.0p 1.8)
+Xr180 dr180 clk qr180 qbr180 vdd 0 dff
+Xlr180 qr180 qr180 pr180 gr180 gbr180 vdd 0 pgbit
+Vdf180 df180 0 PWL(0 1.8 5820.0p 1.8 5870.0p 0)
+Xf180 df180 clk qf180 qbf180 vdd 0 dff
+Xlf180 qf180 qf180 pf180 gf180 gbf180 vdd 0 pgbit
+Vdr185 dr185 0 PWL(0 0 5815.0p 0 5865.0p 1.8)
+Xr185 dr185 clk qr185 qbr185 vdd 0 dff
+Xlr185 qr185 qr185 pr185 gr185 gbr185 vdd 0 pgbit
+Vdf185 df185 0 PWL(0 1.8 5815.0p 1.8 5865.0p 0)
+Xf185 df185 clk qf185 qbf185 vdd 0 dff
+Xlf185 qf185 qf185 pf185 gf185 gbf185 vdd 0 pgbit
+Vdr190 dr190 0 PWL(0 0 5810.0p 0 5860.0p 1.8)
+Xr190 dr190 clk qr190 qbr190 vdd 0 dff
+Xlr190 qr190 qr190 pr190 gr190 gbr190 vdd 0 pgbit
+Vdf190 df190 0 PWL(0 1.8 5810.0p 1.8 5860.0p 0)
+Xf190 df190 clk qf190 qbf190 vdd 0 dff
+Xlf190 qf190 qf190 pf190 gf190 gbf190 vdd 0 pgbit
+Vdr195 dr195 0 PWL(0 0 5805.0p 0 5855.0p 1.8)
+Xr195 dr195 clk qr195 qbr195 vdd 0 dff
+Xlr195 qr195 qr195 pr195 gr195 gbr195 vdd 0 pgbit
+Vdf195 df195 0 PWL(0 1.8 5805.0p 1.8 5855.0p 0)
+Xf195 df195 clk qf195 qbf195 vdd 0 dff
+Xlf195 qf195 qf195 pf195 gf195 gbf195 vdd 0 pgbit
+Vdr200 dr200 0 PWL(0 0 5800.0p 0 5850.0p 1.8)
+Xr200 dr200 clk qr200 qbr200 vdd 0 dff
+Xlr200 qr200 qr200 pr200 gr200 gbr200 vdd 0 pgbit
+Vdf200 df200 0 PWL(0 1.8 5800.0p 1.8 5850.0p 0)
+Xf200 df200 clk qf200 qbf200 vdd 0 dff
+Xlf200 qf200 qf200 pf200 gf200 gbf200 vdd 0 pgbit
+Vdr205 dr205 0 PWL(0 0 5795.0p 0 5845.0p 1.8)
+Xr205 dr205 clk qr205 qbr205 vdd 0 dff
+Xlr205 qr205 qr205 pr205 gr205 gbr205 vdd 0 pgbit
+Vdf205 df205 0 PWL(0 1.8 5795.0p 1.8 5845.0p 0)
+Xf205 df205 clk qf205 qbf205 vdd 0 dff
+Xlf205 qf205 qf205 pf205 gf205 gbf205 vdd 0 pgbit
+Vdr210 dr210 0 PWL(0 0 5790.0p 0 5840.0p 1.8)
+Xr210 dr210 clk qr210 qbr210 vdd 0 dff
+Xlr210 qr210 qr210 pr210 gr210 gbr210 vdd 0 pgbit
+Vdf210 df210 0 PWL(0 1.8 5790.0p 1.8 5840.0p 0)
+Xf210 df210 clk qf210 qbf210 vdd 0 dff
+Xlf210 qf210 qf210 pf210 gf210 gbf210 vdd 0 pgbit
+Vdr215 dr215 0 PWL(0 0 5785.0p 0 5835.0p 1.8)
+Xr215 dr215 clk qr215 qbr215 vdd 0 dff
+Xlr215 qr215 qr215 pr215 gr215 gbr215 vdd 0 pgbit
+Vdf215 df215 0 PWL(0 1.8 5785.0p 1.8 5835.0p 0)
+Xf215 df215 clk qf215 qbf215 vdd 0 dff
+Xlf215 qf215 qf215 pf215 gf215 gbf215 vdd 0 pgbit
+Vdr220 dr220 0 PWL(0 0 5780.0p 0 5830.0p 1.8)
+Xr220 dr220 clk qr220 qbr220 vdd 0 dff
+Xlr220 qr220 qr220 pr220 gr220 gbr220 vdd 0 pgbit
+Vdf220 df220 0 PWL(0 1.8 5780.0p 1.8 5830.0p 0)
+Xf220 df220 clk qf220 qbf220 vdd 0 dff
+Xlf220 qf220 qf220 pf220 gf220 gbf220 vdd 0 pgbit
+Vdr225 dr225 0 PWL(0 0 5775.0p 0 5825.0p 1.8)
+Xr225 dr225 clk qr225 qbr225 vdd 0 dff
+Xlr225 qr225 qr225 pr225 gr225 gbr225 vdd 0 pgbit
+Vdf225 df225 0 PWL(0 1.8 5775.0p 1.8 5825.0p 0)
+Xf225 df225 clk qf225 qbf225 vdd 0 dff
+Xlf225 qf225 qf225 pf225 gf225 gbf225 vdd 0 pgbit
+Vdr230 dr230 0 PWL(0 0 5770.0p 0 5820.0p 1.8)
+Xr230 dr230 clk qr230 qbr230 vdd 0 dff
+Xlr230 qr230 qr230 pr230 gr230 gbr230 vdd 0 pgbit
+Vdf230 df230 0 PWL(0 1.8 5770.0p 1.8 5820.0p 0)
+Xf230 df230 clk qf230 qbf230 vdd 0 dff
+Xlf230 qf230 qf230 pf230 gf230 gbf230 vdd 0 pgbit
+Vdr235 dr235 0 PWL(0 0 5765.0p 0 5815.0p 1.8)
+Xr235 dr235 clk qr235 qbr235 vdd 0 dff
+Xlr235 qr235 qr235 pr235 gr235 gbr235 vdd 0 pgbit
+Vdf235 df235 0 PWL(0 1.8 5765.0p 1.8 5815.0p 0)
+Xf235 df235 clk qf235 qbf235 vdd 0 dff
+Xlf235 qf235 qf235 pf235 gf235 gbf235 vdd 0 pgbit
+Vdr240 dr240 0 PWL(0 0 5760.0p 0 5810.0p 1.8)
+Xr240 dr240 clk qr240 qbr240 vdd 0 dff
+Xlr240 qr240 qr240 pr240 gr240 gbr240 vdd 0 pgbit
+Vdf240 df240 0 PWL(0 1.8 5760.0p 1.8 5810.0p 0)
+Xf240 df240 clk qf240 qbf240 vdd 0 dff
+Xlf240 qf240 qf240 pf240 gf240 gbf240 vdd 0 pgbit
+Vdr245 dr245 0 PWL(0 0 5755.0p 0 5805.0p 1.8)
+Xr245 dr245 clk qr245 qbr245 vdd 0 dff
+Xlr245 qr245 qr245 pr245 gr245 gbr245 vdd 0 pgbit
+Vdf245 df245 0 PWL(0 1.8 5755.0p 1.8 5805.0p 0)
+Xf245 df245 clk qf245 qbf245 vdd 0 dff
+Xlf245 qf245 qf245 pf245 gf245 gbf245 vdd 0 pgbit
+Vdr250 dr250 0 PWL(0 0 5750.0p 0 5800.0p 1.8)
+Xr250 dr250 clk qr250 qbr250 vdd 0 dff
+Xlr250 qr250 qr250 pr250 gr250 gbr250 vdd 0 pgbit
+Vdf250 df250 0 PWL(0 1.8 5750.0p 1.8 5800.0p 0)
+Xf250 df250 clk qf250 qbf250 vdd 0 dff
+Xlf250 qf250 qf250 pf250 gf250 gbf250 vdd 0 pgbit
+Vdr255 dr255 0 PWL(0 0 5745.0p 0 5795.0p 1.8)
+Xr255 dr255 clk qr255 qbr255 vdd 0 dff
+Xlr255 qr255 qr255 pr255 gr255 gbr255 vdd 0 pgbit
+Vdf255 df255 0 PWL(0 1.8 5745.0p 1.8 5795.0p 0)
+Xf255 df255 clk qf255 qbf255 vdd 0 dff
+Xlf255 qf255 qf255 pf255 gf255 gbf255 vdd 0 pgbit
+Vdr1000 dr1000 0 PWL(0 0 5000.0p 0 5050.0p 1.8)
+Xr1000 dr1000 clk qr1000 qbr1000 vdd 0 dff
+Xlr1000 qr1000 qr1000 pr1000 gr1000 gbr1000 vdd 0 pgbit
+Vdf1000 df1000 0 PWL(0 1.8 5000.0p 1.8 5050.0p 0)
+Xf1000 df1000 clk qf1000 qbf1000 vdd 0 dff
+Xlf1000 qf1000 qf1000 pf1000 gf1000 gbf1000 vdd 0 pgbit
+.tran 1p 8n
+.meas tran tr0 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr0) VAL=0.9 RISE=1
+.meas tran er0 FIND v(qr0) AT=7.9n
+.meas tran tf0 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf0) VAL=0.9 FALL=1
+.meas tran ef0 FIND v(qf0) AT=7.9n
+.meas tran tr5 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr5) VAL=0.9 RISE=1
+.meas tran er5 FIND v(qr5) AT=7.9n
+.meas tran tf5 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf5) VAL=0.9 FALL=1
+.meas tran ef5 FIND v(qf5) AT=7.9n
+.meas tran tr10 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr10) VAL=0.9 RISE=1
+.meas tran er10 FIND v(qr10) AT=7.9n
+.meas tran tf10 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf10) VAL=0.9 FALL=1
+.meas tran ef10 FIND v(qf10) AT=7.9n
+.meas tran tr15 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr15) VAL=0.9 RISE=1
+.meas tran er15 FIND v(qr15) AT=7.9n
+.meas tran tf15 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf15) VAL=0.9 FALL=1
+.meas tran ef15 FIND v(qf15) AT=7.9n
+.meas tran tr20 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr20) VAL=0.9 RISE=1
+.meas tran er20 FIND v(qr20) AT=7.9n
+.meas tran tf20 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf20) VAL=0.9 FALL=1
+.meas tran ef20 FIND v(qf20) AT=7.9n
+.meas tran tr25 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr25) VAL=0.9 RISE=1
+.meas tran er25 FIND v(qr25) AT=7.9n
+.meas tran tf25 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf25) VAL=0.9 FALL=1
+.meas tran ef25 FIND v(qf25) AT=7.9n
+.meas tran tr30 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr30) VAL=0.9 RISE=1
+.meas tran er30 FIND v(qr30) AT=7.9n
+.meas tran tf30 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf30) VAL=0.9 FALL=1
+.meas tran ef30 FIND v(qf30) AT=7.9n
+.meas tran tr35 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr35) VAL=0.9 RISE=1
+.meas tran er35 FIND v(qr35) AT=7.9n
+.meas tran tf35 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf35) VAL=0.9 FALL=1
+.meas tran ef35 FIND v(qf35) AT=7.9n
+.meas tran tr40 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr40) VAL=0.9 RISE=1
+.meas tran er40 FIND v(qr40) AT=7.9n
+.meas tran tf40 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf40) VAL=0.9 FALL=1
+.meas tran ef40 FIND v(qf40) AT=7.9n
+.meas tran tr45 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr45) VAL=0.9 RISE=1
+.meas tran er45 FIND v(qr45) AT=7.9n
+.meas tran tf45 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf45) VAL=0.9 FALL=1
+.meas tran ef45 FIND v(qf45) AT=7.9n
+.meas tran tr50 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr50) VAL=0.9 RISE=1
+.meas tran er50 FIND v(qr50) AT=7.9n
+.meas tran tf50 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf50) VAL=0.9 FALL=1
+.meas tran ef50 FIND v(qf50) AT=7.9n
+.meas tran tr55 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr55) VAL=0.9 RISE=1
+.meas tran er55 FIND v(qr55) AT=7.9n
+.meas tran tf55 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf55) VAL=0.9 FALL=1
+.meas tran ef55 FIND v(qf55) AT=7.9n
+.meas tran tr60 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr60) VAL=0.9 RISE=1
+.meas tran er60 FIND v(qr60) AT=7.9n
+.meas tran tf60 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf60) VAL=0.9 FALL=1
+.meas tran ef60 FIND v(qf60) AT=7.9n
+.meas tran tr65 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr65) VAL=0.9 RISE=1
+.meas tran er65 FIND v(qr65) AT=7.9n
+.meas tran tf65 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf65) VAL=0.9 FALL=1
+.meas tran ef65 FIND v(qf65) AT=7.9n
+.meas tran tr70 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr70) VAL=0.9 RISE=1
+.meas tran er70 FIND v(qr70) AT=7.9n
+.meas tran tf70 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf70) VAL=0.9 FALL=1
+.meas tran ef70 FIND v(qf70) AT=7.9n
+.meas tran tr75 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr75) VAL=0.9 RISE=1
+.meas tran er75 FIND v(qr75) AT=7.9n
+.meas tran tf75 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf75) VAL=0.9 FALL=1
+.meas tran ef75 FIND v(qf75) AT=7.9n
+.meas tran tr80 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr80) VAL=0.9 RISE=1
+.meas tran er80 FIND v(qr80) AT=7.9n
+.meas tran tf80 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf80) VAL=0.9 FALL=1
+.meas tran ef80 FIND v(qf80) AT=7.9n
+.meas tran tr85 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr85) VAL=0.9 RISE=1
+.meas tran er85 FIND v(qr85) AT=7.9n
+.meas tran tf85 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf85) VAL=0.9 FALL=1
+.meas tran ef85 FIND v(qf85) AT=7.9n
+.meas tran tr90 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr90) VAL=0.9 RISE=1
+.meas tran er90 FIND v(qr90) AT=7.9n
+.meas tran tf90 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf90) VAL=0.9 FALL=1
+.meas tran ef90 FIND v(qf90) AT=7.9n
+.meas tran tr95 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr95) VAL=0.9 RISE=1
+.meas tran er95 FIND v(qr95) AT=7.9n
+.meas tran tf95 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf95) VAL=0.9 FALL=1
+.meas tran ef95 FIND v(qf95) AT=7.9n
+.meas tran tr100 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr100) VAL=0.9 RISE=1
+.meas tran er100 FIND v(qr100) AT=7.9n
+.meas tran tf100 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf100) VAL=0.9 FALL=1
+.meas tran ef100 FIND v(qf100) AT=7.9n
+.meas tran tr105 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr105) VAL=0.9 RISE=1
+.meas tran er105 FIND v(qr105) AT=7.9n
+.meas tran tf105 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf105) VAL=0.9 FALL=1
+.meas tran ef105 FIND v(qf105) AT=7.9n
+.meas tran tr110 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr110) VAL=0.9 RISE=1
+.meas tran er110 FIND v(qr110) AT=7.9n
+.meas tran tf110 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf110) VAL=0.9 FALL=1
+.meas tran ef110 FIND v(qf110) AT=7.9n
+.meas tran tr115 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr115) VAL=0.9 RISE=1
+.meas tran er115 FIND v(qr115) AT=7.9n
+.meas tran tf115 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf115) VAL=0.9 FALL=1
+.meas tran ef115 FIND v(qf115) AT=7.9n
+.meas tran tr120 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr120) VAL=0.9 RISE=1
+.meas tran er120 FIND v(qr120) AT=7.9n
+.meas tran tf120 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf120) VAL=0.9 FALL=1
+.meas tran ef120 FIND v(qf120) AT=7.9n
+.meas tran tr125 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr125) VAL=0.9 RISE=1
+.meas tran er125 FIND v(qr125) AT=7.9n
+.meas tran tf125 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf125) VAL=0.9 FALL=1
+.meas tran ef125 FIND v(qf125) AT=7.9n
+.meas tran tr130 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr130) VAL=0.9 RISE=1
+.meas tran er130 FIND v(qr130) AT=7.9n
+.meas tran tf130 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf130) VAL=0.9 FALL=1
+.meas tran ef130 FIND v(qf130) AT=7.9n
+.meas tran tr135 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr135) VAL=0.9 RISE=1
+.meas tran er135 FIND v(qr135) AT=7.9n
+.meas tran tf135 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf135) VAL=0.9 FALL=1
+.meas tran ef135 FIND v(qf135) AT=7.9n
+.meas tran tr140 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr140) VAL=0.9 RISE=1
+.meas tran er140 FIND v(qr140) AT=7.9n
+.meas tran tf140 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf140) VAL=0.9 FALL=1
+.meas tran ef140 FIND v(qf140) AT=7.9n
+.meas tran tr145 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr145) VAL=0.9 RISE=1
+.meas tran er145 FIND v(qr145) AT=7.9n
+.meas tran tf145 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf145) VAL=0.9 FALL=1
+.meas tran ef145 FIND v(qf145) AT=7.9n
+.meas tran tr150 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr150) VAL=0.9 RISE=1
+.meas tran er150 FIND v(qr150) AT=7.9n
+.meas tran tf150 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf150) VAL=0.9 FALL=1
+.meas tran ef150 FIND v(qf150) AT=7.9n
+.meas tran tr155 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr155) VAL=0.9 RISE=1
+.meas tran er155 FIND v(qr155) AT=7.9n
+.meas tran tf155 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf155) VAL=0.9 FALL=1
+.meas tran ef155 FIND v(qf155) AT=7.9n
+.meas tran tr160 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr160) VAL=0.9 RISE=1
+.meas tran er160 FIND v(qr160) AT=7.9n
+.meas tran tf160 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf160) VAL=0.9 FALL=1
+.meas tran ef160 FIND v(qf160) AT=7.9n
+.meas tran tr165 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr165) VAL=0.9 RISE=1
+.meas tran er165 FIND v(qr165) AT=7.9n
+.meas tran tf165 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf165) VAL=0.9 FALL=1
+.meas tran ef165 FIND v(qf165) AT=7.9n
+.meas tran tr170 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr170) VAL=0.9 RISE=1
+.meas tran er170 FIND v(qr170) AT=7.9n
+.meas tran tf170 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf170) VAL=0.9 FALL=1
+.meas tran ef170 FIND v(qf170) AT=7.9n
+.meas tran tr175 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr175) VAL=0.9 RISE=1
+.meas tran er175 FIND v(qr175) AT=7.9n
+.meas tran tf175 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf175) VAL=0.9 FALL=1
+.meas tran ef175 FIND v(qf175) AT=7.9n
+.meas tran tr180 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr180) VAL=0.9 RISE=1
+.meas tran er180 FIND v(qr180) AT=7.9n
+.meas tran tf180 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf180) VAL=0.9 FALL=1
+.meas tran ef180 FIND v(qf180) AT=7.9n
+.meas tran tr185 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr185) VAL=0.9 RISE=1
+.meas tran er185 FIND v(qr185) AT=7.9n
+.meas tran tf185 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf185) VAL=0.9 FALL=1
+.meas tran ef185 FIND v(qf185) AT=7.9n
+.meas tran tr190 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr190) VAL=0.9 RISE=1
+.meas tran er190 FIND v(qr190) AT=7.9n
+.meas tran tf190 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf190) VAL=0.9 FALL=1
+.meas tran ef190 FIND v(qf190) AT=7.9n
+.meas tran tr195 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr195) VAL=0.9 RISE=1
+.meas tran er195 FIND v(qr195) AT=7.9n
+.meas tran tf195 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf195) VAL=0.9 FALL=1
+.meas tran ef195 FIND v(qf195) AT=7.9n
+.meas tran tr200 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr200) VAL=0.9 RISE=1
+.meas tran er200 FIND v(qr200) AT=7.9n
+.meas tran tf200 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf200) VAL=0.9 FALL=1
+.meas tran ef200 FIND v(qf200) AT=7.9n
+.meas tran tr205 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr205) VAL=0.9 RISE=1
+.meas tran er205 FIND v(qr205) AT=7.9n
+.meas tran tf205 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf205) VAL=0.9 FALL=1
+.meas tran ef205 FIND v(qf205) AT=7.9n
+.meas tran tr210 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr210) VAL=0.9 RISE=1
+.meas tran er210 FIND v(qr210) AT=7.9n
+.meas tran tf210 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf210) VAL=0.9 FALL=1
+.meas tran ef210 FIND v(qf210) AT=7.9n
+.meas tran tr215 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr215) VAL=0.9 RISE=1
+.meas tran er215 FIND v(qr215) AT=7.9n
+.meas tran tf215 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf215) VAL=0.9 FALL=1
+.meas tran ef215 FIND v(qf215) AT=7.9n
+.meas tran tr220 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr220) VAL=0.9 RISE=1
+.meas tran er220 FIND v(qr220) AT=7.9n
+.meas tran tf220 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf220) VAL=0.9 FALL=1
+.meas tran ef220 FIND v(qf220) AT=7.9n
+.meas tran tr225 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr225) VAL=0.9 RISE=1
+.meas tran er225 FIND v(qr225) AT=7.9n
+.meas tran tf225 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf225) VAL=0.9 FALL=1
+.meas tran ef225 FIND v(qf225) AT=7.9n
+.meas tran tr230 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr230) VAL=0.9 RISE=1
+.meas tran er230 FIND v(qr230) AT=7.9n
+.meas tran tf230 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf230) VAL=0.9 FALL=1
+.meas tran ef230 FIND v(qf230) AT=7.9n
+.meas tran tr235 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr235) VAL=0.9 RISE=1
+.meas tran er235 FIND v(qr235) AT=7.9n
+.meas tran tf235 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf235) VAL=0.9 FALL=1
+.meas tran ef235 FIND v(qf235) AT=7.9n
+.meas tran tr240 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr240) VAL=0.9 RISE=1
+.meas tran er240 FIND v(qr240) AT=7.9n
+.meas tran tf240 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf240) VAL=0.9 FALL=1
+.meas tran ef240 FIND v(qf240) AT=7.9n
+.meas tran tr245 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr245) VAL=0.9 RISE=1
+.meas tran er245 FIND v(qr245) AT=7.9n
+.meas tran tf245 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf245) VAL=0.9 FALL=1
+.meas tran ef245 FIND v(qf245) AT=7.9n
+.meas tran tr250 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr250) VAL=0.9 RISE=1
+.meas tran er250 FIND v(qr250) AT=7.9n
+.meas tran tf250 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf250) VAL=0.9 FALL=1
+.meas tran ef250 FIND v(qf250) AT=7.9n
+.meas tran tr255 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr255) VAL=0.9 RISE=1
+.meas tran er255 FIND v(qr255) AT=7.9n
+.meas tran tf255 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf255) VAL=0.9 FALL=1
+.meas tran ef255 FIND v(qf255) AT=7.9n
+.meas tran tr1000 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qr1000) VAL=0.9 RISE=1
+.meas tran er1000 FIND v(qr1000) AT=7.9n
+.meas tran tf1000 TRIG v(clk) VAL=0.9 RISE=2 TARG v(qf1000) VAL=0.9 FALL=1
+.meas tran ef1000 FIND v(qf1000) AT=7.9n
+.end

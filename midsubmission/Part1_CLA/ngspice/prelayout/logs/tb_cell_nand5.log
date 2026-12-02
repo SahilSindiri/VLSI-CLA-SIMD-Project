@@ -1,0 +1,103 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: nand5 delay with fan-out of 4 inverters
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a1                                         1.8
+y                                          1.8
+a2                                         1.8
+a3                                         1.8
+a4                                         1.8
+in                                           0
+x1.ns1                             6.40807e-09
+x1.ns2                             1.28161e-08
+x1.ns3                             1.92242e-08
+x1.ns4                             2.56323e-08
+l0                                 7.42465e-09
+l1                                 7.42465e-09
+l2                                 7.42465e-09
+l3                                 7.42465e-09
+vin#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+vdd#branch                        -7.19338e-11
+
+ Reference value :  1.77450e-09
+ Reference value :  3.55250e-09
+No. of Data Rows : 4520
+
+  Measurements for Transient Analysis
+
+tphl                =  6.129134e-11 targ=  5.862913e-10 trig=  5.250000e-10
+tplh                =  1.251025e-10 targ=  2.650103e-09 trig=  2.525000e-09
+
+binary raw file "tb_cell_nand5.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+a1                                         1.8
+y                                          1.8
+a2                                         1.8
+a3                                         1.8
+a4                                         1.8
+in                                           0
+x1.ns1                             6.40807e-09
+x1.ns2                             1.28161e-08
+x1.ns3                             1.92242e-08
+x1.ns4                             2.56323e-08
+l0                                 7.42465e-09
+l1                                 7.42465e-09
+l2                                 7.42465e-09
+l3                                 7.42465e-09
+vin#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+vdd#branch                        -7.19338e-11
+
+ Reference value :  8.10500e-10
+ Reference value :  2.60750e-09
+ Reference value :  4.21950e-09
+No. of Data Rows : 4520
+
+  Measurements for Transient Analysis
+
+tphl                =  6.129134e-11 targ=  5.862913e-10 trig=  5.250000e-10
+tplh                =  1.251025e-10 targ=  2.650103e-09 trig=  2.525000e-09
+
+
+Total analysis time (seconds) = 0.5176
+
+Total elapsed time (seconds) = 0.525 
+
+Total DRAM available = 14898.059 MB.
+DRAM currently available =  542.266 MB.
+Maximum ngspice program size =   80.711 MB.
+Current ngspice program size =   15.555 MB.
+
+Shared ngspice pages =   11.195 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   60.504 MB.
+

@@ -1,0 +1,136 @@
+magic
+tech scmos
+timestamp 1796189562
+<< checkpaint >>
+rect -67 370 137 372
+rect -79 360 137 370
+rect -89 221 137 360
+rect -88 210 137 221
+rect -89 202 137 210
+rect -89 71 207 202
+rect -79 -67 207 71
+rect -79 -69 71 -67
+<< nwell >>
+rect 0 248 70 305
+rect 0 78 140 135
+<< metal1 >>
+rect -7 302 4 303
+rect -7 298 70 302
+rect -12 296 70 298
+rect -12 173 70 176
+rect -7 170 70 173
+rect -7 168 4 170
+rect -7 132 4 133
+rect -7 128 140 132
+rect -12 126 140 128
+rect -12 3 140 6
+rect -7 0 140 3
+rect -7 -2 4 0
+<< m2contact >>
+rect -12 298 -7 303
+rect -12 168 -7 173
+rect -12 128 -7 133
+rect -12 -2 -7 3
+<< metal2 >>
+rect -11 293 -8 298
+rect 9 233 12 242
+rect 19 233 22 242
+rect 29 233 32 242
+rect 49 233 52 242
+rect 59 239 62 242
+rect -11 163 -8 168
+rect -11 133 -8 138
+rect 9 63 12 72
+rect 19 69 22 78
+rect 39 63 42 72
+rect 49 63 52 72
+rect 63 69 72 72
+rect 89 69 92 78
+rect 99 63 102 72
+rect 109 63 112 72
+rect 129 69 132 72
+rect -11 3 -8 8
+<< m3contact >>
+rect -12 288 -7 293
+rect 8 228 13 233
+rect 18 228 23 233
+rect 28 228 33 233
+rect 48 228 53 233
+rect -12 158 -7 163
+rect -12 138 -7 143
+rect 18 78 23 83
+rect 88 78 93 83
+rect 58 68 63 73
+rect 8 58 13 63
+rect 38 58 43 63
+rect 48 58 53 63
+rect 98 58 103 63
+rect 108 58 113 63
+rect -12 8 -7 13
+<< metal3 >>
+rect -17 289 -12 292
+rect 33 229 48 232
+rect 9 223 12 228
+rect 19 223 22 228
+rect -11 153 -8 158
+rect -17 139 -12 142
+rect 23 79 88 82
+rect 9 72 12 78
+rect 9 69 58 72
+rect 9 63 12 69
+rect 23 59 38 62
+rect 53 59 98 62
+rect 39 52 42 58
+rect 109 52 112 58
+rect 39 49 112 52
+rect -11 13 -8 18
+<< m4contact >>
+rect -22 288 -17 293
+rect 8 218 13 223
+rect 18 218 23 223
+rect -12 148 -7 153
+rect -22 138 -17 143
+rect 8 78 13 83
+rect 18 58 23 63
+rect -12 18 -7 23
+<< metal4 >>
+rect -21 143 -18 288
+rect -11 23 -8 148
+rect 9 83 12 218
+rect 19 63 22 218
+use inv  inv_2
+timestamp 1796188801
+transform 1 0 40 0 1 170
+box 0 0 27 135
+use nand2  nand2_0
+timestamp 1796188801
+transform 1 0 0 0 1 170
+box 0 0 37 135
+use aoi22  aoi22_0
+timestamp 1796188801
+transform 1 0 60 0 1 0
+box 0 0 77 135
+use inv  inv_1
+timestamp 1796188801
+transform 1 0 30 0 1 0
+box 0 0 27 135
+use inv  inv_0
+timestamp 1796188801
+transform 1 0 0 0 1 0
+box 0 0 27 135
+<< labels >>
+rlabel metal2 10 70 10 70 0 a
+port 1 nsew
+rlabel metal2 40 70 40 70 0 b
+port 2 nsew
+rlabel metal2 130 70 130 70 0 p
+port 3 nsew
+rlabel metal2 60 240 60 240 0 g
+port 4 nsew
+rlabel metal2 30 240 30 240 0 gb
+port 5 nsew
+rlabel m2contact -10 130 -10 130 0 vdd
+port 6 nsew
+rlabel m2contact -10 0 -10 0 0 gnd
+port 7 nsew
+<< end >>

@@ -1,0 +1,18 @@
+.subckt inv A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt nand2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 ns1 A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt gate c4 mode cin1 vdd gnd
+Xmi mode modeb vdd gnd inv
+Xgn modeb c4 c4gb vdd gnd nand2
+Xgi c4gb cin1 vdd gnd inv
+.ends
+

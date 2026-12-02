@@ -1,0 +1,107 @@
+magic
+tech scmos
+timestamp 1793716910
+<< checkpaint >>
+rect -13 194 282 203
+rect -40 185 282 194
+rect -49 176 282 185
+rect -59 162 301 176
+rect -67 37 301 162
+rect -67 -67 293 37
+<< metal1 >>
+rect 0 87 4 91
+rect 0 1 4 5
+<< metal2 >>
+rect 9 44 12 104
+rect 19 44 22 113
+rect 28 44 31 122
+rect 45 44 48 122
+rect 55 44 58 131
+rect 64 44 67 113
+rect 81 44 84 113
+rect 91 44 94 104
+rect 101 44 104 131
+rect 110 44 113 122
+rect 127 44 130 122
+rect 137 44 140 131
+rect 146 44 149 104
+rect 163 44 166 104
+rect 173 44 176 113
+rect 182 44 185 131
+rect 199 44 202 131
+rect 209 44 212 122
+rect 218 44 221 104
+<< m3contact >>
+rect 54 131 59 136
+rect 100 131 105 136
+rect 136 131 141 136
+rect 181 131 186 136
+rect 198 131 203 136
+rect 27 122 32 127
+rect 44 122 49 127
+rect 18 113 23 118
+rect 8 104 13 109
+rect 63 113 68 118
+rect 80 113 85 118
+rect 90 104 95 109
+rect 109 122 114 127
+rect 126 122 131 127
+rect 172 113 177 118
+rect 145 104 150 109
+rect 162 104 167 109
+rect 208 122 213 127
+rect 217 104 222 109
+<< metal3 >>
+rect 59 131 100 136
+rect 105 131 117 136
+rect 141 131 153 136
+rect 186 131 198 136
+rect 203 131 215 136
+rect 32 122 44 127
+rect 114 122 126 127
+rect 131 122 208 127
+rect 23 113 63 118
+rect 68 113 80 118
+rect 85 113 172 118
+rect 13 104 90 109
+rect 95 104 145 109
+rect 167 104 217 109
+rect 222 104 234 109
+use nand2  nand2_4
+timestamp 1793715276
+transform 1 0 190 0 1 0
+box 0 0 36 95
+use nand2  nand2_3
+timestamp 1793715276
+transform 1 0 154 0 1 0
+box 0 0 36 95
+use nand2  nand2_2
+timestamp 1793715276
+transform 1 0 118 0 1 0
+box 0 0 36 95
+use nand3  nand3_0
+timestamp 1793715276
+transform 1 0 72 0 1 0
+box 0 0 46 95
+use nand2  nand2_1
+timestamp 1793715276
+transform 1 0 36 0 1 0
+box 0 0 36 95
+use nand2  nand2_0
+timestamp 1793715276
+transform 1 0 0 0 1 0
+box 0 0 36 95
+<< labels >>
+rlabel metal3 147 133 147 133 0 d
+port 1 nsew
+rlabel metal3 111 133 111 133 0 clk
+port 2 nsew
+rlabel metal3 209 133 209 133 0 q
+port 3 nsew
+rlabel metal3 228 106 228 106 0 qb
+port 4 nsew
+rlabel metal1 2 89 2 89 0 vdd
+port 5 nsew
+rlabel metal1 2 3 2 3 0 gnd
+port 6 nsew
+<< end >>

@@ -1,0 +1,514 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: simd8 worst case carry
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+x1.inv_41/y                        8.18259e-09
+s7                                         1.8
+x1.inv_41/a1                               1.8
+x1.nand4_4/y                       3.43198e-08
+x1.inv_40/y                                1.8
+x1.invl_6/y                        7.84538e-09
+s6                                         1.8
+x1.inv_15/a1                               1.8
+x1.inv_2/y                         7.16827e-09
+x1.nand2_6/y                               1.8
+x1.inv_30/y                        8.18258e-09
+x1.nand5_3/a2                              1.8
+x1.invl_7/y                        7.84538e-09
+x1.inv_17/a1                               1.8
+x1.inv_5/y                         7.16827e-09
+x1.nand2_7/y                               1.8
+x1.inv_19/a1                               1.8
+x1.inv_8/y                         7.16827e-09
+x1.nand2_8/y                               1.8
+x1.inv_20/y                        8.18258e-09
+x1.nand5_1/y                       4.38629e-08
+x1.nand2_9/y                               1.8
+x1.inv_30/a1                               1.8
+mode                                       1.8
+x1.inv_31/y                        8.18258e-09
+a7                                         1.8
+x1.inv_10/y                                1.8
+b3                                           0
+x1.inv_21/y                        8.18258e-09
+x1.inv_32/y                                1.8
+b7                                           0
+x1.inv_11/y                        8.18258e-09
+x1.nand2_3/y                               1.8
+x1.inv_13/a1                               1.8
+x1.nand5_0/y                               1.8
+c0                                           0
+x1.inv_22/y                        8.18258e-09
+a4                                         1.8
+x1.inv_33/y                        8.18258e-09
+x1.inv_33/a1                               1.8
+x1.nand4_2/y                               1.8
+x1.nand3_3/y                               1.8
+x1.inv_12/y                                1.8
+x1.inv_23/y                                1.8
+b4                                           0
+x1.inv_34/y                                1.8
+x1.inv_35/a1                               1.8
+x1.nand5_2/y                               1.8
+x1.inv_37/a1                               1.8
+x1.inv_39/a1                               1.8
+x1.inv_13/y                        8.18259e-09
+x1.inv_24/y                        8.18258e-09
+x1.inv_24/a1                               1.8
+x1.inv_35/y                        8.18259e-09
+x1.nand3_0/y                               1.8
+x1.inv_14/y                                1.8
+x1.nand2_5/y                       1.65361e-08
+x1.inv_25/y                        8.18258e-09
+a5                                         1.8
+x1.nand4_5/y                               1.8
+c8                                 4.38629e-08
+x1.nand3_7/y                               1.8
+x1.inv_36/y                                1.8
+x1.inv_36/a1                       1.52699e-08
+x1.inv_5/a1                                1.8
+x1.nand3_1/y                         2.502e-08
+x1.inv_15/y                         7.9928e-09
+x1.inv_26/y                                1.8
+b5                                           0
+x1.inv_37/y                         7.9928e-09
+x1.nand3_2/y                               1.8
+x1.inv_16/y                                1.8
+x1.inv_27/y                        7.99279e-09
+x1.inv_27/a1                               1.8
+x1.inv_38/y                                1.8
+x1.nand3_5/y                         2.502e-08
+x1.inv_17/y                         7.9928e-09
+x1.inv_28/y                        7.99279e-09
+a6                                         1.8
+x1.inv_39/y                        7.99279e-09
+x1.inv_18/y                                1.8
+x1.nand4_1/y                       3.09145e-08
+x1.inv_29/y                                1.8
+b6                                           0
+x1.nand3_4/y                               1.8
+x1.inv_19/y                         7.9928e-09
+x1.nand3_5/a2                              1.8
+x1.nand3_6/y                               1.8
+x1.inv_1/y                                 1.8
+b0                                           0
+a0                                         1.8
+x1.inv_0/y                         7.16827e-09
+x1.inv_4/y                                 1.8
+b1                                           0
+a1                                         1.8
+x1.inv_3/y                         7.16827e-09
+x1.inv_7/y                                 1.8
+b2                                           0
+a2                                         1.8
+x1.inv_6/y                         7.16827e-09
+a3                                         1.8
+x1.inv_9/y                         7.16827e-09
+s0                                         1.8
+x1.inv_2/a1                                1.8
+s1                                         1.8
+s2                                         1.8
+s3                                         1.8
+x1.nand4_0/y                               1.8
+x1.inv_8/a1                                1.8
+x1.invl_0/y                        6.90488e-09
+x1.nand4_3/y                               1.8
+x1.invl_1/y                        7.77835e-09
+x1.nand4_4/a2                              1.8
+x1.invl_2/y                        7.77835e-09
+x1.nand2_14/y                              1.8
+s4                                         1.8
+x1.invl_3/y                        7.11607e-09
+s5                                         1.8
+x1.invl_4/y                        7.11607e-09
+x1.nand2_4/y                               1.8
+x1.invl_5/y                        7.11607e-09
+vmode#branch                                 0
+vc0#branch                                   0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -2.01274e-09
+
+ Reference value :  7.02800e-11
+ Reference value :  2.01280e-10
+ Reference value :  3.32280e-10
+ Reference value :  4.62280e-10
+ Reference value :  5.93280e-10
+ Reference value :  7.15280e-10
+ Reference value :  8.53280e-10
+ Reference value :  9.77280e-10
+ Reference value :  1.05250e-09
+ Reference value :  1.18350e-09
+ Reference value :  1.31450e-09
+ Reference value :  1.43150e-09
+ Reference value :  1.56350e-09
+ Reference value :  1.69750e-09
+ Reference value :  1.83350e-09
+ Reference value :  1.98150e-09
+ Reference value :  2.12950e-09
+ Reference value :  2.25650e-09
+ Reference value :  2.40050e-09
+ Reference value :  2.55050e-09
+ Reference value :  2.68350e-09
+ Reference value :  2.83050e-09
+ Reference value :  2.97350e-09
+ Reference value :  3.11350e-09
+ Reference value :  3.25950e-09
+ Reference value :  3.40250e-09
+ Reference value :  3.54150e-09
+ Reference value :  3.67950e-09
+ Reference value :  3.82750e-09
+ Reference value :  3.97150e-09
+ Reference value :  4.11150e-09
+ Reference value :  4.25750e-09
+ Reference value :  4.40850e-09
+ Reference value :  4.55150e-09
+ Reference value :  4.69750e-09
+ Reference value :  4.84050e-09
+ Reference value :  4.97750e-09
+ Reference value :  5.12050e-09
+ Reference value :  5.25850e-09
+ Reference value :  5.38650e-09
+ Reference value :  5.51250e-09
+ Reference value :  5.64750e-09
+ Reference value :  5.78450e-09
+ Reference value :  5.90750e-09
+No. of Data Rows : 6020
+
+  Measurements for Transient Analysis
+
+r_s0                =  6.870955e-11 targ=  1.093710e-09 trig=  1.025000e-09
+f_s0                =  8.554313e-11 targ=  3.610543e-09 trig=  3.525000e-09
+r_s1                =  2.264164e-10 targ=  1.251416e-09 trig=  1.025000e-09
+f_s1                =  2.299879e-10 targ=  3.754988e-09 trig=  3.525000e-09
+r_s2                =  2.598742e-10 targ=  1.284874e-09 trig=  1.025000e-09
+f_s2                =  2.552819e-10 targ=  3.780282e-09 trig=  3.525000e-09
+r_s3                =  2.696841e-10 targ=  1.294684e-09 trig=  1.025000e-09
+f_s3                =  2.611518e-10 targ=  3.786152e-09 trig=  3.525000e-09
+min_s4              =  1.799901e+00 at=  1.264500e-09
+min_s5              =  1.799997e+00 at=  3.806500e-09
+min_s6              =  1.799998e+00 at=  3.801500e-09
+min_s7              =  1.799997e+00 at=  3.804500e-09
+
+binary raw file "tb_simd8_tpd_m1.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+x1.inv_41/y                        8.18259e-09
+s7                                         1.8
+x1.inv_41/a1                               1.8
+x1.nand4_4/y                       3.43198e-08
+x1.inv_40/y                                1.8
+x1.invl_6/y                        7.84538e-09
+s6                                         1.8
+x1.inv_15/a1                               1.8
+x1.inv_2/y                         7.16827e-09
+x1.nand2_6/y                               1.8
+x1.inv_30/y                        8.18258e-09
+x1.nand5_3/a2                              1.8
+x1.invl_7/y                        7.84538e-09
+x1.inv_17/a1                               1.8
+x1.inv_5/y                         7.16827e-09
+x1.nand2_7/y                               1.8
+x1.inv_19/a1                               1.8
+x1.inv_8/y                         7.16827e-09
+x1.nand2_8/y                               1.8
+x1.inv_20/y                        8.18258e-09
+x1.nand5_1/y                       4.38629e-08
+x1.nand2_9/y                               1.8
+x1.inv_30/a1                               1.8
+mode                                       1.8
+x1.inv_31/y                        8.18258e-09
+a7                                         1.8
+x1.inv_10/y                                1.8
+b3                                           0
+x1.inv_21/y                        8.18258e-09
+x1.inv_32/y                                1.8
+b7                                           0
+x1.inv_11/y                        8.18258e-09
+x1.nand2_3/y                               1.8
+x1.inv_13/a1                               1.8
+x1.nand5_0/y                               1.8
+c0                                           0
+x1.inv_22/y                        8.18258e-09
+a4                                         1.8
+x1.inv_33/y                        8.18258e-09
+x1.inv_33/a1                               1.8
+x1.nand4_2/y                               1.8
+x1.nand3_3/y                               1.8
+x1.inv_12/y                                1.8
+x1.inv_23/y                                1.8
+b4                                           0
+x1.inv_34/y                                1.8
+x1.inv_35/a1                               1.8
+x1.nand5_2/y                               1.8
+x1.inv_37/a1                               1.8
+x1.inv_39/a1                               1.8
+x1.inv_13/y                        8.18259e-09
+x1.inv_24/y                        8.18258e-09
+x1.inv_24/a1                               1.8
+x1.inv_35/y                        8.18259e-09
+x1.nand3_0/y                               1.8
+x1.inv_14/y                                1.8
+x1.nand2_5/y                       1.65361e-08
+x1.inv_25/y                        8.18258e-09
+a5                                         1.8
+x1.nand4_5/y                               1.8
+c8                                 4.38629e-08
+x1.nand3_7/y                               1.8
+x1.inv_36/y                                1.8
+x1.inv_36/a1                       1.52699e-08
+x1.inv_5/a1                                1.8
+x1.nand3_1/y                         2.502e-08
+x1.inv_15/y                         7.9928e-09
+x1.inv_26/y                                1.8
+b5                                           0
+x1.inv_37/y                         7.9928e-09
+x1.nand3_2/y                               1.8
+x1.inv_16/y                                1.8
+x1.inv_27/y                        7.99279e-09
+x1.inv_27/a1                               1.8
+x1.inv_38/y                                1.8
+x1.nand3_5/y                         2.502e-08
+x1.inv_17/y                         7.9928e-09
+x1.inv_28/y                        7.99279e-09
+a6                                         1.8
+x1.inv_39/y                        7.99279e-09
+x1.inv_18/y                                1.8
+x1.nand4_1/y                       3.09145e-08
+x1.inv_29/y                                1.8
+b6                                           0
+x1.nand3_4/y                               1.8
+x1.inv_19/y                         7.9928e-09
+x1.nand3_5/a2                              1.8
+x1.nand3_6/y                               1.8
+x1.inv_1/y                                 1.8
+b0                                           0
+a0                                         1.8
+x1.inv_0/y                         7.16827e-09
+x1.inv_4/y                                 1.8
+b1                                           0
+a1                                         1.8
+x1.inv_3/y                         7.16827e-09
+x1.inv_7/y                                 1.8
+b2                                           0
+a2                                         1.8
+x1.inv_6/y                         7.16827e-09
+a3                                         1.8
+x1.inv_9/y                         7.16827e-09
+s0                                         1.8
+x1.inv_2/a1                                1.8
+s1                                         1.8
+s2                                         1.8
+s3                                         1.8
+x1.nand4_0/y                               1.8
+x1.inv_8/a1                                1.8
+x1.invl_0/y                        6.90488e-09
+x1.nand4_3/y                               1.8
+x1.invl_1/y                        7.77835e-09
+x1.nand4_4/a2                              1.8
+x1.invl_2/y                        7.77835e-09
+x1.nand2_14/y                              1.8
+s4                                         1.8
+x1.invl_3/y                        7.11607e-09
+s5                                         1.8
+x1.invl_4/y                        7.11607e-09
+x1.nand2_4/y                               1.8
+x1.invl_5/y                        7.11607e-09
+vmode#branch                                 0
+vc0#branch                                   0
+vb7#branch                                   0
+vb6#branch                                   0
+vb5#branch                                   0
+vb4#branch                                   0
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va7#branch                                   0
+va6#branch                                   0
+va5#branch                                   0
+va4#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -2.01274e-09
+
+ Reference value :  0.00000e+00
+ Reference value :  1.22280e-10
+ Reference value :  2.46280e-10
+ Reference value :  3.62280e-10
+ Reference value :  4.61280e-10
+ Reference value :  5.68280e-10
+ Reference value :  6.69280e-10
+ Reference value :  7.66280e-10
+ Reference value :  8.62280e-10
+ Reference value :  9.86280e-10
+ Reference value :  1.10750e-09
+ Reference value :  1.24750e-09
+ Reference value :  1.38850e-09
+ Reference value :  1.48950e-09
+ Reference value :  1.62450e-09
+ Reference value :  1.77550e-09
+ Reference value :  1.92050e-09
+ Reference value :  2.07150e-09
+ Reference value :  2.22150e-09
+ Reference value :  2.36950e-09
+ Reference value :  2.50750e-09
+ Reference value :  2.59650e-09
+ Reference value :  2.70450e-09
+ Reference value :  2.83450e-09
+ Reference value :  2.94350e-09
+ Reference value :  3.07250e-09
+ Reference value :  3.19650e-09
+ Reference value :  3.29050e-09
+ Reference value :  3.39050e-09
+ Reference value :  3.51250e-09
+ Reference value :  3.64350e-09
+ Reference value :  3.78550e-09
+ Reference value :  3.92550e-09
+ Reference value :  4.07150e-09
+ Reference value :  4.20650e-09
+ Reference value :  4.34250e-09
+ Reference value :  4.48250e-09
+ Reference value :  4.61650e-09
+ Reference value :  4.74250e-09
+ Reference value :  4.88350e-09
+ Reference value :  5.01750e-09
+ Reference value :  5.16250e-09
+ Reference value :  5.30550e-09
+ Reference value :  5.43350e-09
+ Reference value :  5.57150e-09
+ Reference value :  5.69650e-09
+ Reference value :  5.79350e-09
+ Reference value :  5.90550e-09
+No. of Data Rows : 6020
+
+  Measurements for Transient Analysis
+
+r_s0                =  6.870955e-11 targ=  1.093710e-09 trig=  1.025000e-09
+f_s0                =  8.554313e-11 targ=  3.610543e-09 trig=  3.525000e-09
+r_s1                =  2.264164e-10 targ=  1.251416e-09 trig=  1.025000e-09
+f_s1                =  2.299879e-10 targ=  3.754988e-09 trig=  3.525000e-09
+r_s2                =  2.598742e-10 targ=  1.284874e-09 trig=  1.025000e-09
+f_s2                =  2.552819e-10 targ=  3.780282e-09 trig=  3.525000e-09
+r_s3                =  2.696841e-10 targ=  1.294684e-09 trig=  1.025000e-09
+f_s3                =  2.611518e-10 targ=  3.786152e-09 trig=  3.525000e-09
+min_s4              =  1.799901e+00 at=  1.264500e-09
+min_s5              =  1.799997e+00 at=  3.806500e-09
+min_s6              =  1.799998e+00 at=  3.801500e-09
+min_s7              =  1.799997e+00 at=  3.804500e-09
+
+
+Total analysis time (seconds) = 12.7596
+
+Total elapsed time (seconds) = 12.858 
+
+Total DRAM available = 14898.059 MB.
+DRAM currently available =  681.969 MB.
+Maximum ngspice program size =  117.125 MB.
+Current ngspice program size =   52.340 MB.
+
+Shared ngspice pages =   11.477 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   96.918 MB.
+
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Ps = 0 is less than W.

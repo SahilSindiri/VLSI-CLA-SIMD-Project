@@ -1,0 +1,26 @@
+.subckt inv A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt nand2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 ns1 A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt nor2 A1 A2 Y vdd gnd
+MP1 vdd A1 ps1 vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP2 ps1 A2 Y vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN1 Y A1 gnd gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+MN2 gnd A2 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt gate c4t c4f mode cin1t cin1f vdd gnd
+Xmi mode modeb vdd gnd inv
+Xgn modeb c4t gtb vdd gnd nand2
+Xgi gtb cin1t vdd gnd inv
+Xgr mode c4f gfb vdd gnd nor2
+Xgj gfb cin1f vdd gnd inv
+.ends

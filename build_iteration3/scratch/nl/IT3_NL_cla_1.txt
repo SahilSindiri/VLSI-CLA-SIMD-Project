@@ -1,0 +1,56 @@
+Cc4t c4t 0 5f
+Cc1f c1f 0 5f
+Cc2f c2f 0 5f
+Cc3f c3f 0 5f
+Cc4f c4f 0 5f
+.tran 1p 18000p
+.meas tran c1t_0 FIND v(c1t) AT=1900p
+.meas tran c2t_0 FIND v(c2t) AT=1900p
+.meas tran c3t_0 FIND v(c3t) AT=1900p
+.meas tran c4t_0 FIND v(c4t) AT=1900p
+.meas tran c1f_0 FIND v(c1f) AT=1900p
+.meas tran c2f_0 FIND v(c2f) AT=1900p
+.meas tran c3f_0 FIND v(c3f) AT=1900p
+.meas tran c4f_0 FIND v(c4f) AT=1900p
+.meas tran c1t_1 FIND v(c1t) AT=3900p
+.meas tran c2t_1 FIND v(c2t) AT=3900p
+.meas tran c3t_1 FIND v(c3t) AT=3900p
+.meas tran c4t_1 FIND v(c4t) AT=3900p
+.meas tran c1f_1 FIND v(c1f) AT=3900p
+.meas tran c2f_1 FIND v(c2f) AT=3900p
+.meas tran c3f_1 FIND v(c3f) AT=3900p
+.meas tran c4f_1 FIND v(c4f) AT=3900p
+.meas tran c1t_2 FIND v(c1t) AT=5900p
+.meas tran c2t_2 FIND v(c2t) AT=5900p
+.meas tran c3t_2 FIND v(c3t) AT=5900p
+.meas tran c4t_2 FIND v(c4t) AT=5900p
+.meas tran c1f_2 FIND v(c1f) AT=5900p
+.meas tran c2f_2 FIND v(c2f) AT=5900p
+.meas tran c3f_2 FIND v(c3f) AT=5900p
+.meas tran c4f_2 FIND v(c4f) AT=5900p
+.meas tran c1t_3 FIND v(c1t) AT=7900p
+.meas tran c2t_3 FIND v(c2t) AT=7900p
+.meas tran c3t_3 FIND v(c3t) AT=7900p
+.meas tran c4t_3 FIND v(c4t) AT=7900p
+.meas tran c1f_3 FIND v(c1f) AT=7900p
+.meas tran c2f_3 FIND v(c2f) AT=7900p
+.meas tran c3f_3 FIND v(c3f) AT=7900p
+.meas tran c4f_3 FIND v(c4f) AT=7900p
+.meas tran c1t_4 FIND v(c1t) AT=9900p
+.meas tran c2t_4 FIND v(c2t) AT=9900p
+.meas tran c3t_4 FIND v(c3t) AT=9900p
+.meas tran c4t_4 FIND v(c4t) AT=9900p
+.meas tran c1f_4 FIND v(c1f) AT=9900p
+.meas tran c2f_4 FIND v(c2f) AT=9900p
+.meas tran c3f_4 FIND v(c3f) AT=9900p
+.meas tran c4f_4 FIND v(c4f) AT=9900p
+.meas tran c1t_5 FIND v(c1t) AT=11900p
+.meas tran c2t_5 FIND v(c2t) AT=11900p
+.meas tran c3t_5 FIND v(c3t) AT=11900p
+.meas tran c4t_5 FIND v(c4t) AT=11900p
+.meas tran c1f_5 FIND v(c1f) AT=11900p
+.meas tran c2f_5 FIND v(c2f) AT=11900p
+.meas tran c3f_5 FIND v(c3f) AT=11900p
+.meas tran c4f_5 FIND v(c4f) AT=11900p
+.meas tran c1t_6 FIND v(c1t) AT=13900p
+.meas tran c2t_6 FIND v(c2t) AT=13900p

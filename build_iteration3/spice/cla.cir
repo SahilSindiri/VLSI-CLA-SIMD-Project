@@ -1,0 +1,89 @@
+.subckt dc1 A1 A2 A3 A4 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 nf gnd CMOSN W=1.08u L=0.18u AS=0.486p AD=0.486p PS=3.06u PD=3.06u
+MN2 nf A2 Y gnd CMOSN W=1.08u L=0.18u AS=0.486p AD=0.486p PS=3.06u PD=3.06u
+MN3 Y A3 nm1 gnd CMOSN W=1.08u L=0.18u AS=0.486p AD=0.486p PS=3.06u PD=3.06u
+MN4 nm1 A4 nf gnd CMOSN W=1.08u L=0.18u AS=0.486p AD=0.486p PS=3.06u PD=3.06u
+.ends
+
+.subckt dc2 A1 A2 A3 A4 A5 A6 A7 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 nf gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 nf A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN3 Y A3 nm1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN4 nm1 A4 nf gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN5 nf A5 nm2 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN6 nm2 A6 nm3 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN7 nm3 A7 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt dc3 A1 A2 A3 A4 A5 A6 A7 A8 A9 A10 A11 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 nf gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN2 nf A2 Y gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN3 Y A3 nm1 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN4 nm1 A4 nf gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN5 nf A5 nm2 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN6 nm2 A6 nm3 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN7 nm3 A7 Y gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN8 Y A8 nm4 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN9 nm4 A9 nm5 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN10 nm5 A10 nm6 gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN11 nm6 A11 nf gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+.ends
+
+.subckt dc4 A1 A2 A3 A4 A5 A6 A7 A8 A9 A10 A11 A12 A13 A14 A15 A16 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 nf gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN2 nf A2 Y gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN3 Y A3 nm1 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN4 nm1 A4 nf gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN5 nf A5 nm2 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN6 nm2 A6 nm3 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN7 nm3 A7 Y gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN8 Y A8 nm4 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN9 nm4 A9 nm5 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN10 nm5 A10 nm6 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN11 nm6 A11 nf gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN12 nf A12 nm7 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN13 nm7 A13 nm8 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN14 nm8 A14 nm9 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN15 nm9 A15 nm10 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN16 nm10 A16 Y gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+.ends
+
+.subckt keep A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=0.36u L=0.18u AS=0.162p AD=0.162p PS=1.62u PD=1.62u
+.ends
+
+.subckt invd A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt cla pt0 pt1 pt2 pt3 g0 g1 g2 g3 k0 k1 k2 k3 c0t c0f ck c1t c2t c3t c4t c1f c2f c3f c4f vdd gnd
+Xt1d ck g0 pt0 c0t t1x vdd gnd dc1
+Xt1k c1t t1x vdd gnd keep
+Xt1i t1x c1t vdd gnd invd
+Xf1d ck k0 pt0 c0f f1x vdd gnd dc1
+Xf1k c1f f1x vdd gnd keep
+Xf1i f1x c1f vdd gnd invd
+Xt2d ck g1 pt1 g0 c0t pt0 pt1 t2x vdd gnd dc2
+Xt2k c2t t2x vdd gnd keep
+Xt2i t2x c2t vdd gnd invd
+Xf2d ck k1 pt1 k0 c0f pt0 pt1 f2x vdd gnd dc2
+Xf2k c2f f2x vdd gnd keep
+Xf2i f2x c2f vdd gnd invd
+Xt3d ck g2 pt2 g1 g0 pt1 pt2 pt2 pt1 pt0 c0t t3x vdd gnd dc3
+Xt3k c3t t3x vdd gnd keep
+Xt3i t3x c3t vdd gnd invd
+Xf3d ck k2 pt2 k1 k0 pt1 pt2 pt2 pt1 pt0 c0f f3x vdd gnd dc3
+Xf3k c3f f3x vdd gnd keep
+Xf3i f3x c3f vdd gnd invd
+Xt4d ck g3 pt3 g2 g1 pt2 pt3 pt3 pt2 pt1 g0 c0t pt0 pt1 pt2 pt3 t4x vdd gnd dc4
+Xt4k c4t t4x vdd gnd keep
+Xt4i t4x c4t vdd gnd invd
+Xf4d ck k3 pt3 k2 k1 pt2 pt3 pt3 pt2 pt1 k0 c0f pt0 pt1 pt2 pt3 f4x vdd gnd dc4
+Xf4k c4f f4x vdd gnd keep
+Xf4i f4x c4f vdd gnd invd
+.ends

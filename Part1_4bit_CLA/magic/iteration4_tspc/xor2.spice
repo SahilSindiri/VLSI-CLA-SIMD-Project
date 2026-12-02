@@ -1,0 +1,60 @@
+* NGSPICE file created from xor2.ext - technology: scmos
+
+.subckt xor2 a b y vdd gnd
+M1000 aoi22_0/a_14_84# inv_1/Y y vdd pfet w=2.88u l=0.18u
++  ad=6.7392p pd=16.2u as=2.0736p ps=7.2u
+M1001 aoi22_0/a_6_18# b gnd Gnd nfet w=1.44u l=0.18u
++  ad=1.5552p pd=7.92u as=1.8144p ps=9.36u
+M1002 y a aoi22_0/a_6_18# Gnd nfet w=1.44u l=0.18u
++  ad=2.3328p pd=6.12u as=0p ps=0u
+M1003 y inv_0/Y aoi22_0/a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 gnd inv_1/Y aoi22_0/a_34_18# Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1005 aoi22_0/a_34_18# inv_0/Y y Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 vdd b aoi22_0/a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=4.6656p pd=21.6u as=0p ps=0u
+M1007 aoi22_0/a_14_84# a vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 inv_0/Y a gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1009 inv_0/Y a vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1010 inv_1/Y b gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1011 inv_1/Y b vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+C0 b inv_1/Y 0.48fF
+C1 inv_1/Y aoi22_0/a_14_84# 0.02fF
+C2 inv_1/Y inv_0/Y 0.32fF
+C3 a inv_1/Y 0.09fF
+C4 y b 0.19fF
+C5 aoi22_0/a_6_18# y 0.11fF
+C6 y aoi22_0/a_14_84# 0.36fF
+C7 y inv_0/Y 0.38fF
+C8 y a 0.16fF
+C9 inv_1/Y gnd 0.05fF
+C10 b inv_0/Y 0.11fF
+C11 aoi22_0/a_14_84# inv_0/Y 0.02fF
+C12 a b 0.01fF
+C13 vdd inv_1/Y 0.21fF
+C14 a inv_0/Y 0.40fF
+C15 y vdd 0.14fF
+C16 aoi22_0/a_6_18# gnd 0.41fF
+C17 inv_0/Y gnd 0.05fF
+C18 vdd b 0.13fF
+C19 vdd aoi22_0/a_14_84# 1.14fF
+C20 vdd inv_0/Y 0.26fF
+C21 y inv_1/Y 0.19fF
+C22 a vdd 0.26fF
+C23 vdd Gnd 9.42fF
+C24 inv_1/Y Gnd 0.92fF
+C25 b Gnd 1.30fF
+C26 gnd Gnd 0.91fF
+C27 y Gnd 0.28fF
+C28 inv_0/Y Gnd 0.81fF
+C29 a Gnd 1.07fF
+C30 aoi22_0/a_6_18# Gnd 0.68fF
+C31 aoi22_0/a_14_84# Gnd 0.00fF
+.ends

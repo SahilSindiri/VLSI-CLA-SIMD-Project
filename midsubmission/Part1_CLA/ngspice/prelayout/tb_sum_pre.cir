@@ -1,0 +1,62 @@
+sum_pre test
+.include TSMC_180nm.txt
+.include sum4.cir
+Vdd vdd 0 1.8
+Xs p0 p1 p2 p3 c0 c1 c2 c3 s0 s1 s2 s3 vdd 0 sum4
+Vp0 p0 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 10000p 1.8 10050p 0
++ 12000p 0 12050p 1.8 14000p 1.8 14050p 0)
+Vp1 p1 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 8000p 1.8 8050p 0
++ 10000p 0 10050p 1.8 14000p 1.8 14050p 0)
+Vp2 p2 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 10000p 1.8 10050p 0
++ 14000p 0 14050p 1.8)
+Vp3 p3 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 8000p 1.8 8050p 0
++ 10000p 0 10050p 1.8 12000p 1.8 12050p 0 14000p 0 14050p 1.8)
+Vc0 c0 0 PWL(0p 0 4000p 0 4050p 1.8 8000p 1.8 8050p 0 14000p 0 14050p 1.8)
+Vc1 c1 0 PWL(0p 0 4000p 0 4050p 1.8 14000p 1.8 14050p 0)
+Vc2 c2 0 PWL(0p 0 4000p 0 4050p 1.8 8000p 1.8 8050p 0 12000p 0 12050p 1.8 14000p 1.8
++ 14050p 0)
+Vc3 c3 0 PWL(0p 0 4000p 0 4050p 1.8 12000p 1.8 12050p 0 14000p 0 14050p 1.8)
+Cs0 s0 0 5f
+Cs1 s1 0 5f
+Cs2 s2 0 5f
+Cs3 s3 0 5f
+.tran 1p 16n
+.meas tran s0_0 FIND v(s0) AT=1.9n
+.meas tran s1_0 FIND v(s1) AT=1.9n
+.meas tran s2_0 FIND v(s2) AT=1.9n
+.meas tran s3_0 FIND v(s3) AT=1.9n
+.meas tran s0_1 FIND v(s0) AT=3.9n
+.meas tran s1_1 FIND v(s1) AT=3.9n
+.meas tran s2_1 FIND v(s2) AT=3.9n
+.meas tran s3_1 FIND v(s3) AT=3.9n
+.meas tran s0_2 FIND v(s0) AT=5.9n
+.meas tran s1_2 FIND v(s1) AT=5.9n
+.meas tran s2_2 FIND v(s2) AT=5.9n
+.meas tran s3_2 FIND v(s3) AT=5.9n
+.meas tran s0_3 FIND v(s0) AT=7.9n
+.meas tran s1_3 FIND v(s1) AT=7.9n
+.meas tran s2_3 FIND v(s2) AT=7.9n
+.meas tran s3_3 FIND v(s3) AT=7.9n
+.meas tran s0_4 FIND v(s0) AT=9.9n
+.meas tran s1_4 FIND v(s1) AT=9.9n
+.meas tran s2_4 FIND v(s2) AT=9.9n
+.meas tran s3_4 FIND v(s3) AT=9.9n
+.meas tran s0_5 FIND v(s0) AT=11.9n
+.meas tran s1_5 FIND v(s1) AT=11.9n
+.meas tran s2_5 FIND v(s2) AT=11.9n
+.meas tran s3_5 FIND v(s3) AT=11.9n
+.meas tran s0_6 FIND v(s0) AT=13.9n
+.meas tran s1_6 FIND v(s1) AT=13.9n
+.meas tran s2_6 FIND v(s2) AT=13.9n
+.meas tran s3_6 FIND v(s3) AT=13.9n
+.meas tran s0_7 FIND v(s0) AT=15.9n
+.meas tran s1_7 FIND v(s1) AT=15.9n
+.meas tran s2_7 FIND v(s2) AT=15.9n
+.meas tran s3_7 FIND v(s3) AT=15.9n
+.meas tran tp_p0_s0 TRIG v(p0) VAL=0.9 RISE=1 TARG v(s0) VAL=0.9 RISE=1
+.control
+run
+plot v(p0)+4 v(c0)+2 v(s0) title 'SahilSindiri_2025102065_P1_Q3_SUM_bit0'
+plot v(s3)+6 v(s2)+4 v(s1)+2 v(s0) title 'SahilSindiri_2025102065_P1_Q3_SUM_all'
+.endc
+.end

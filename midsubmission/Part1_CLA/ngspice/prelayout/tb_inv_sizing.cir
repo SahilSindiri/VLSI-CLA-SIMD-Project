@@ -1,0 +1,55 @@
+Unit inverter sizing: Wp/Wn sweep, VTC and FO4 delay
+.include TSMC_180nm.txt
+.subckt inv in out vdd wp=1.44u wn=0.72u
+Mp out in vdd vdd CMOSP W={wp} L=0.18u AS={wp*0.45u} AD={wp*0.45u} PS={2*wp+0.9u} PD={2*wp+0.9u}
+Mn out in 0 0 CMOSN W={wn} L=0.18u AS={wn*0.45u} AD={wn*0.45u} PS={2*wn+0.9u} PD={2*wn+0.9u}
+.ends
+Vdd vdd 0 1.8
+Vin in 0 DC 0 PULSE(0 1.8 0.5n 50p 50p 1.95n 4n)
+X10 in o10 vdd inv wp=0.720u wn=0.72u
+XL10_0 o10 l10_0 vdd inv wp=0.720u wn=0.72u
+XL10_1 o10 l10_1 vdd inv wp=0.720u wn=0.72u
+XL10_2 o10 l10_2 vdd inv wp=0.720u wn=0.72u
+XL10_3 o10 l10_3 vdd inv wp=0.720u wn=0.72u
+X15 in o15 vdd inv wp=1.080u wn=0.72u
+XL15_0 o15 l15_0 vdd inv wp=1.080u wn=0.72u
+XL15_1 o15 l15_1 vdd inv wp=1.080u wn=0.72u
+XL15_2 o15 l15_2 vdd inv wp=1.080u wn=0.72u
+XL15_3 o15 l15_3 vdd inv wp=1.080u wn=0.72u
+X20 in o20 vdd inv wp=1.440u wn=0.72u
+XL20_0 o20 l20_0 vdd inv wp=1.440u wn=0.72u
+XL20_1 o20 l20_1 vdd inv wp=1.440u wn=0.72u
+XL20_2 o20 l20_2 vdd inv wp=1.440u wn=0.72u
+XL20_3 o20 l20_3 vdd inv wp=1.440u wn=0.72u
+X25 in o25 vdd inv wp=1.800u wn=0.72u
+XL25_0 o25 l25_0 vdd inv wp=1.800u wn=0.72u
+XL25_1 o25 l25_1 vdd inv wp=1.800u wn=0.72u
+XL25_2 o25 l25_2 vdd inv wp=1.800u wn=0.72u
+XL25_3 o25 l25_3 vdd inv wp=1.800u wn=0.72u
+X30 in o30 vdd inv wp=2.160u wn=0.72u
+XL30_0 o30 l30_0 vdd inv wp=2.160u wn=0.72u
+XL30_1 o30 l30_1 vdd inv wp=2.160u wn=0.72u
+XL30_2 o30 l30_2 vdd inv wp=2.160u wn=0.72u
+XL30_3 o30 l30_3 vdd inv wp=2.160u wn=0.72u
+.control
+dc Vin 0 1.8 0.002
+meas dc vm_10 when v(o10)=v(in)
+meas dc vm_15 when v(o15)=v(in)
+meas dc vm_20 when v(o20)=v(in)
+meas dc vm_25 when v(o25)=v(in)
+meas dc vm_30 when v(o30)=v(in)
+plot v(o10) v(o15) v(o20) v(o25) v(o30) title 'SahilSindiri_2025102065_P1_Q2_inverter_VTC'
+tran 1p 4.5n
+meas tran tphl_10 trig v(in) val=0.9 rise=1 targ v(o10) val=0.9 fall=1
+meas tran tplh_10 trig v(in) val=0.9 fall=1 targ v(o10) val=0.9 rise=1
+meas tran tphl_15 trig v(in) val=0.9 rise=1 targ v(o15) val=0.9 fall=1
+meas tran tplh_15 trig v(in) val=0.9 fall=1 targ v(o15) val=0.9 rise=1
+meas tran tphl_20 trig v(in) val=0.9 rise=1 targ v(o20) val=0.9 fall=1
+meas tran tplh_20 trig v(in) val=0.9 fall=1 targ v(o20) val=0.9 rise=1
+meas tran tphl_25 trig v(in) val=0.9 rise=1 targ v(o25) val=0.9 fall=1
+meas tran tplh_25 trig v(in) val=0.9 fall=1 targ v(o25) val=0.9 rise=1
+meas tran tphl_30 trig v(in) val=0.9 rise=1 targ v(o30) val=0.9 fall=1
+meas tran tplh_30 trig v(in) val=0.9 fall=1 targ v(o30) val=0.9 rise=1
+plot v(in) v(o10) v(o15) v(o20) v(o25) v(o30) xlimit 0.3n 3.3n title 'SahilSindiri_2025102065_P1_Q2_inverter_FO4'
+.endc
+.end

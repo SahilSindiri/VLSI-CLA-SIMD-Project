@@ -1,0 +1,39 @@
+.subckt dand2 A1 A2 A3 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+MN1 gnd A1 nf gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 nf A2 nm1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN3 nm1 A3 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt dao22 A1 A2 A3 A4 A5 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+MN1 gnd A1 nf gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 nf A2 nm1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN3 nm1 A3 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN4 Y A4 nm2 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN5 nm2 A5 nf gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt keep A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=0.36u L=0.18u AS=0.162p AD=0.162p PS=1.62u PD=1.62u
+.ends
+
+.subckt invd A1 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN1 gnd A1 Y gnd CMOSN W=0.72u L=0.18u AS=0.324p AD=0.324p PS=2.34u PD=2.34u
+.ends
+
+.subckt pgbit at af bt bf ck g k pt pf vdd gnd
+Xgd ck bt at gx vdd gnd dand2
+Xgk g gx vdd gnd keep
+Xgi gx g vdd gnd invd
+Xkd ck bf af kx vdd gnd dand2
+Xkk k kx vdd gnd keep
+Xki kx k vdd gnd invd
+Xtd ck bf at af bt tx vdd gnd dao22
+Xtk pt tx vdd gnd keep
+Xti tx pt vdd gnd invd
+Xfd ck bt at af bf fx vdd gnd dao22
+Xfk pf fx vdd gnd keep
+Xfi fx pf vdd gnd invd
+.ends

@@ -1,0 +1,306 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: cla_pre test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+p0                                           0
+xcla.t10                                   1.8
+c0                                           0
+xcla.xt10.ns1                        0.0381206
+gb0                                        1.8
+c1                                 1.65272e-08
+xcla.xo1.ns1                        8.2636e-09
+p1                                           0
+xcla.t21                                   1.8
+g0                                           0
+xcla.xt21.ns1                        0.0381206
+xcla.t20                                   1.8
+xcla.xt20.ns1                        0.0151194
+xcla.xt20.ns2                        0.0525097
+gb1                                        1.8
+c2                                  2.5257e-08
+xcla.xo2.ns1                         8.419e-09
+xcla.xo2.ns2                        1.6838e-08
+p2                                           0
+xcla.t32                                   1.8
+g1                                           0
+xcla.xt32.ns1                        0.0381206
+xcla.t31                                   1.8
+xcla.xt31.ns1                        0.0151194
+xcla.xt31.ns2                        0.0525097
+xcla.t30                                   1.8
+xcla.xt30.ns1                       0.00970562
+xcla.xt30.ns2                        0.0246879
+xcla.xt30.ns3                         0.061659
+gb2                                        1.8
+c3                                 3.42361e-08
+xcla.xo3.ns1                       8.55902e-09
+xcla.xo3.ns2                        1.7118e-08
+xcla.xo3.ns3                        2.5677e-08
+p3                                           0
+xcla.t43                                   1.8
+g2                                           0
+xcla.xt43.ns1                        0.0381206
+xcla.t42                                   1.8
+xcla.xt42.ns1                        0.0150843
+xcla.xt42.ns2                         0.052261
+xcla.t41                                   1.8
+xcla.xt41.ns1                       0.00967263
+xcla.xt41.ns2                          0.02459
+xcla.xt41.ns3                        0.0612252
+xcla.t40                                   1.8
+xcla.xt40.ns1                       0.00711672
+xcla.xt40.ns2                        0.0166893
+xcla.xt40.ns3                        0.0314847
+xcla.xt40.ns4                        0.0677602
+gb3                                        1.8
+c4                                  4.5389e-08
+xcla.xo4.ns1                       9.07781e-09
+xcla.xo4.ns2                       1.81556e-08
+xcla.xo4.ns3                       2.72334e-08
+xcla.xo4.ns4                       3.63112e-08
+vc0#branch                                   0
+vgb3#branch                                  0
+vgb2#branch                                  0
+vgb1#branch                                  0
+vgb0#branch                                  0
+vg2#branch                                   0
+vg1#branch                                   0
+vg0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -1.83473e-10
+
+ Reference value :  3.64280e-10
+ Reference value :  9.16280e-10
+ Reference value :  1.48128e-09
+ Reference value :  2.03150e-09
+ Reference value :  2.61350e-09
+ Reference value :  3.19050e-09
+ Reference value :  3.76250e-09
+ Reference value :  4.27250e-09
+ Reference value :  4.70050e-09
+ Reference value :  5.23950e-09
+ Reference value :  5.92850e-09
+ Reference value :  6.50950e-09
+ Reference value :  7.20750e-09
+ Reference value :  7.95750e-09
+ Reference value :  8.72250e-09
+ Reference value :  9.42450e-09
+ Reference value :  9.92050e-09
+ Reference value :  1.06345e-08
+ Reference value :  1.13915e-08
+ Reference value :  1.21205e-08
+ Reference value :  1.28345e-08
+ Reference value :  1.35255e-08
+ Reference value :  1.40935e-08
+ Reference value :  1.45225e-08
+ Reference value :  1.52275e-08
+ Reference value :  1.59625e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+c1_0                =  1.652719e-08
+c2_0                =  2.525698e-08
+c3_0                =  3.423608e-08
+c4_0                =  4.538906e-08
+c1_1                =  1.800000e+00
+c2_1                =  1.800000e+00
+c3_1                =  1.800000e+00
+c4_1                =  1.800000e+00
+c1_2                =  1.652720e-08
+c2_2                =  2.525699e-08
+c3_2                =  3.423610e-08
+c4_2                =  4.539098e-08
+c1_3                =  1.799874e+00
+c2_3                =  1.799807e+00
+c3_3                =  1.799740e+00
+c4_3                =  1.799667e+00
+c1_4                =  1.799943e+00
+c2_4                =  1.799577e+00
+c3_4                =  1.799018e+00
+c4_4                =  1.798012e+00
+c1_5                =  1.785589e-08
+c2_5                =  1.799819e+00
+c3_5                =  1.799449e+00
+c4_5                =  1.876913e-06
+c1_6                =  1.800000e+00
+c2_6                =  1.800000e+00
+c3_6                =  4.852231e-06
+c4_6                =  8.165516e-06
+c1_7                =  2.808173e-07
+c2_7                =  4.991207e-07
+c3_7                =  3.879110e-07
+c4_7                =  4.634061e-07
+tp_c0_c4            =  1.596200e-10 targ=  4.184620e-09 trig=  4.025000e-09
+
+binary raw file "tb_cla_pre.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+p0                                           0
+xcla.t10                                   1.8
+c0                                           0
+xcla.xt10.ns1                        0.0381206
+gb0                                        1.8
+c1                                 1.65272e-08
+xcla.xo1.ns1                        8.2636e-09
+p1                                           0
+xcla.t21                                   1.8
+g0                                           0
+xcla.xt21.ns1                        0.0381206
+xcla.t20                                   1.8
+xcla.xt20.ns1                        0.0151194
+xcla.xt20.ns2                        0.0525097
+gb1                                        1.8
+c2                                  2.5257e-08
+xcla.xo2.ns1                         8.419e-09
+xcla.xo2.ns2                        1.6838e-08
+p2                                           0
+xcla.t32                                   1.8
+g1                                           0
+xcla.xt32.ns1                        0.0381206
+xcla.t31                                   1.8
+xcla.xt31.ns1                        0.0151194
+xcla.xt31.ns2                        0.0525097
+xcla.t30                                   1.8
+xcla.xt30.ns1                       0.00970562
+xcla.xt30.ns2                        0.0246879
+xcla.xt30.ns3                         0.061659
+gb2                                        1.8
+c3                                 3.42361e-08
+xcla.xo3.ns1                       8.55902e-09
+xcla.xo3.ns2                        1.7118e-08
+xcla.xo3.ns3                        2.5677e-08
+p3                                           0
+xcla.t43                                   1.8
+g2                                           0
+xcla.xt43.ns1                        0.0381206
+xcla.t42                                   1.8
+xcla.xt42.ns1                        0.0150843
+xcla.xt42.ns2                         0.052261
+xcla.t41                                   1.8
+xcla.xt41.ns1                       0.00967263
+xcla.xt41.ns2                          0.02459
+xcla.xt41.ns3                        0.0612252
+xcla.t40                                   1.8
+xcla.xt40.ns1                       0.00711672
+xcla.xt40.ns2                        0.0166893
+xcla.xt40.ns3                        0.0314847
+xcla.xt40.ns4                        0.0677602
+gb3                                        1.8
+c4                                  4.5389e-08
+xcla.xo4.ns1                       9.07781e-09
+xcla.xo4.ns2                       1.81556e-08
+xcla.xo4.ns3                       2.72334e-08
+xcla.xo4.ns4                       3.63112e-08
+vc0#branch                                   0
+vgb3#branch                                  0
+vgb2#branch                                  0
+vgb1#branch                                  0
+vgb0#branch                                  0
+vg2#branch                                   0
+vg1#branch                                   0
+vg0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -1.83473e-10
+
+ Reference value :  3.64280e-10
+ Reference value :  9.74280e-10
+ Reference value :  1.69228e-09
+ Reference value :  2.46950e-09
+ Reference value :  3.21150e-09
+ Reference value :  3.92450e-09
+ Reference value :  4.56550e-09
+ Reference value :  5.29450e-09
+ Reference value :  6.06650e-09
+ Reference value :  6.82750e-09
+ Reference value :  7.60450e-09
+ Reference value :  8.33650e-09
+ Reference value :  9.11950e-09
+ Reference value :  9.88350e-09
+ Reference value :  1.06425e-08
+ Reference value :  1.12885e-08
+ Reference value :  1.20095e-08
+ Reference value :  1.27525e-08
+ Reference value :  1.34825e-08
+ Reference value :  1.42545e-08
+ Reference value :  1.49825e-08
+ Reference value :  1.57285e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+c1_0                =  1.652719e-08
+c2_0                =  2.525698e-08
+c3_0                =  3.423608e-08
+c4_0                =  4.538906e-08
+c1_1                =  1.800000e+00
+c2_1                =  1.800000e+00
+c3_1                =  1.800000e+00
+c4_1                =  1.800000e+00
+c1_2                =  1.652720e-08
+c2_2                =  2.525699e-08
+c3_2                =  3.423610e-08
+c4_2                =  4.539098e-08
+c1_3                =  1.799874e+00
+c2_3                =  1.799807e+00
+c3_3                =  1.799740e+00
+c4_3                =  1.799667e+00
+c1_4                =  1.799943e+00
+c2_4                =  1.799577e+00
+c3_4                =  1.799018e+00
+c4_4                =  1.798012e+00
+c1_5                =  1.785589e-08
+c2_5                =  1.799819e+00
+c3_5                =  1.799449e+00
+c4_5                =  1.876913e-06
+c1_6                =  1.800000e+00
+c2_6                =  1.800000e+00
+c3_6                =  4.852231e-06
+c4_6                =  8.165516e-06
+c1_7                =  2.808173e-07
+c2_7                =  4.991207e-07
+c3_7                =  3.879110e-07
+c4_7                =  4.634061e-07
+tp_c0_c4            =  1.596200e-10 targ=  4.184620e-09 trig=  4.025000e-09
+
+
+Total analysis time (seconds) = 4.55928
+
+Total elapsed time (seconds) = 4.619 
+
+Total DRAM available = 14898.059 MB.
+DRAM currently available =  664.086 MB.
+Maximum ngspice program size =  104.863 MB.
+Current ngspice program size =   40.051 MB.
+
+Shared ngspice pages =   11.539 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   84.656 MB.
+

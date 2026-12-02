@@ -1,0 +1,173 @@
+timestamp 1796034231
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use inv inv_0 1 0 0 0 1 0
+use inv inv_1 1 0 30 0 1 0
+use inv inv_2 1 0 60 0 1 0
+use inv inv_3 1 0 90 0 1 0
+use inv inv_4 1 0 120 0 1 0
+use inv inv_5 1 0 150 0 1 0
+use inv inv_6 1 0 180 0 1 0
+use nand2c nand2c_0 1 0 210 0 1 0
+use invc invc_0 1 0 0 0 1 170
+use invc invc_1 1 0 50 0 1 170
+use invc invc_2 1 0 100 0 1 170
+use invc invc_3 1 0 150 0 1 170
+use invc invc_4 1 0 200 0 1 170
+port "clk" 1 10 70 10 70 m2
+port "ck" 2 140 240 140 240 m2
+port "gnd" 4 -10 0 -10 0 v1
+port "vdd" 3 -10 130 -10 130 v1
+node "m2_199_69#" 1 282.059 199 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "m2_169_69#" 1 282.059 169 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "m2_139_69#" 1 282.059 139 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "m2_109_69#" 1 282.059 109 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "m2_79_69#" 1 282.059 79 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "m2_49_69#" 1 282.059 49 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "m2_19_69#" 1 282.059 19 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 69 52 0 0 0 0 0 0 0 0
+node "clk" 7 586.442 10 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 695 464 0 0 0 0 0 0
+node "ck" 4 698.108 140 240 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 156 114 345 228 0 0 0 0 0 0
+node "m2_19_239#" 12 2059.18 19 239 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 696 474 675 448 0 0 0 0 0 0
+node "m2_38_228#" 8 1334.32 38 228 v2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 606 414 285 188 0 0 0 0 0 0
+node "gnd" 12 4185.46 -10 0 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3208 1080 605 404 0 0 0 0 0 0 0 0
+node "vdd" 12 2019.34 -10 130 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 3176 1076 605 404 0 0 0 0 0 0 0 0
+node "w_0_78#" 4075 14312.7 0 78 nw 0 0 0 0 14250 614 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_248#" 4075 14312.7 0 248 nw 0 0 0 0 14250 614 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "gnd" "vdd" 192.644
+cap "vdd" "m2_19_239#" 96.1146
+cap "w_0_78#" "m2_19_239#" 555.987
+cap "clk" "m2_19_69#" 4.47429
+cap "m2_19_239#" "ck" 158.537
+cap "m2_199_69#" "clk" 4.47429
+cap "m2_38_228#" "w_0_248#" 981.153
+cap "m2_199_69#" "m2_169_69#" 4.47429
+cap "m2_38_228#" "ck" 22.3714
+cap "gnd" "m2_19_239#" 96.1146
+cap "w_0_248#" "vdd" 977.116
+cap "m2_109_69#" "m2_79_69#" 4.47429
+cap "m2_139_69#" "m2_169_69#" 4.47429
+cap "vdd" "w_0_78#" 988.171
+cap "m2_49_69#" "m2_79_69#" 4.47429
+cap "m2_49_69#" "m2_19_69#" 4.47429
+cap "m2_38_228#" "m2_19_239#" 219.242
+cap "m2_139_69#" "m2_109_69#" 4.47429
+cap "clk" "m2_19_239#" 4.47429
+subcap "m2_79_69#" -180.517
+subcap "clk" -69.8293
+subcap "gnd" -3684.13
+subcap "w_0_78#" -12725.7
+cap "inv_0/Y" "inv_1/Y" -4.47429
+cap "inv_1/Y" "inv_2/Y" -2.23714
+cap "inv_1/Y" "inv_0/A1" 88.3788
+cap "w_0_78#" "inv_1/Y" 7.10543e-15
+cap "inv_0/Y" "inv_0/A1" 83.9045
+cap "inv_0/A1" "inv_2/Y" 26.9406
+cap "w_0_78#" "inv_0/Y" 7.10543e-15
+subcap "m2_169_69#" -15.6318
+cap "inv_2/A1" "inv_2/Y" -2.23714
+cap "inv_5/Y" "clk" 46.7208
+cap "inv_4/Y" "inv_5/Y" -4.47429
+cap "inv_4/Y" "inv_3/Y" -4.47429
+cap "inv_4/Y" "clk" 88.3788
+cap "clk" "inv_3/Y" 88.3788
+cap "inv_2/Y" "inv_3/Y" -4.47429
+cap "inv_2/Y" "clk" 9.5982
+cap "inv_4/Y" "w_0_78#" 7.10543e-15
+cap "w_0_78#" "inv_3/Y" 7.10543e-15
+cap "inv_2/Y" "w_0_78#" 3.55271e-15
+cap "nand2c_0/a_14_18#" "nand2c_0/A2" 2.428
+cap "inv_6/Y" "inv_5/gnd" -7.10543e-15
+cap "nand2c_0/Y" "nand2c_0/vdd" 150.356
+cap "inv_6/Y" "w_0_78#" 7.10543e-15
+cap "inv_6/Y" "nand2c_0/A2" 83.9045
+cap "inv_5/Y" "inv_6/Y" -4.47429
+cap "w_0_78#" "nand2c_0/Y" -85.9824
+cap "nand2c_0/Y" "nand2c_0/A2" -4.47429
+cap "inv_5/Y" "nand2c_0/A2" 41.658
+cap "invc_0/gnd" "inv_0/vdd" 2.84217e-14
+cap "invc_4/Y" "m2_19_239#" 108.837
+cap "inv_5/vdd" "m2_19_239#" 135.122
+cap "invc_3/gnd" "m2_19_239#" -1.42109e-14
+subcap "m2_19_239#" -758.01
+subcap "m2_38_228#" -887.748
+subcap "w_0_248#" -9370.3
+cap "invc_0/A1" "invc_0/vdd" -1.13687e-13
+cap "invc_1/Y" "invc_0/Y" 46.7208
+cap "invc_0/A1" "invc_1/Y" 46.7208
+cap "invc_0/A1" "invc_0/Y" 79.2865
+subcap "ck" -251.538
+cap "invc_1/Y" "invc_3/Y" 231.65
+cap "invc_1/Y" "invc_1/A1" 28.1735
+cap "invc_1/A1" "invc_3/Y" 46.7208
+cap "invc_1/Y" "invc_2/Y" 264.755
+cap "invc_1/Y" "invc_1/vdd" -211.737
+cap "invc_2/Y" "invc_3/Y" 46.7208
+cap "invc_1/A1" "invc_2/Y" 93.4416
+cap "invc_3/vdd" "invc_3/A1" -211.737
+cap "invc_3/vdd" "invc_3/Y" 1.13687e-13
+cap "m2_19_239#" "invc_3/A1" 8.238
+cap "m2_19_239#" "invc_3/Y" 409.113
+cap "invc_3/A1" "invc_3/Y" 489.419
+merge "invc_4/vdd" "invc_3/vdd" -21613.7 0 0 0 0 -21646 -1858 0 0 0 0 0 0 0 0 -2838 -1078 0 0 0 0 0 0 0 0 0 0
+merge "invc_3/vdd" "invc_2/vdd"
+merge "invc_2/vdd" "invc_1/vdd"
+merge "invc_1/vdd" "invc_0/vdd"
+merge "invc_0/vdd" "w_0_248#"
+merge "w_0_248#" "nand2c_0/vdd"
+merge "nand2c_0/vdd" "inv_6/vdd"
+merge "inv_6/vdd" "inv_5/vdd"
+merge "inv_5/vdd" "inv_4/vdd"
+merge "inv_4/vdd" "inv_3/vdd"
+merge "inv_3/vdd" "inv_2/vdd"
+merge "inv_2/vdd" "inv_1/vdd"
+merge "inv_1/vdd" "inv_0/vdd"
+merge "inv_0/vdd" "w_0_78#"
+merge "w_0_78#" "vdd"
+merge "nand2c_0/A2" "inv_0/A1" -441.719 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 -300 -200 0 0 0 0 0 0
+merge "inv_0/A1" "clk"
+merge "invc_4/Y" "invc_3/Y" -427.907 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -42 0 0 0 0 0 0 0 0
+merge "invc_3/Y" "invc_2/Y"
+merge "invc_2/Y" "ck"
+merge "invc_1/A2" "invc_1/A1" -1670.28 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -454 -332 -202 -135 0 0 0 0 0 0
+merge "invc_1/A1" "invc_0/A2"
+merge "invc_0/A2" "invc_0/A1"
+merge "invc_0/A1" "nand2c_0/Y"
+merge "nand2c_0/Y" "m2_19_239#"
+merge "nand2c_0/A1" "inv_6/Y" -149.854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "inv_6/Y" "m2_199_69#"
+merge "invc_4/gnd" "invc_3/gnd" -1948.25 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2748 -1078 0 0 0 0 0 0 0 0 0 0
+merge "invc_3/gnd" "invc_2/gnd"
+merge "invc_2/gnd" "invc_1/gnd"
+merge "invc_1/gnd" "invc_0/gnd"
+merge "invc_0/gnd" "nand2c_0/gnd"
+merge "nand2c_0/gnd" "inv_6/gnd"
+merge "inv_6/gnd" "inv_5/gnd"
+merge "inv_5/gnd" "inv_4/gnd"
+merge "inv_4/gnd" "inv_3/gnd"
+merge "inv_3/gnd" "inv_2/gnd"
+merge "inv_2/gnd" "inv_1/gnd"
+merge "inv_1/gnd" "inv_0/gnd"
+merge "inv_0/gnd" "gnd"
+merge "invc_4/A2" "invc_4/A1" -1006.91 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -107 -123 0 0 0 0 0 0 0 0
+merge "invc_4/A1" "invc_3/A2"
+merge "invc_3/A2" "invc_3/A1"
+merge "invc_3/A1" "invc_2/A2"
+merge "invc_2/A2" "invc_2/A1"
+merge "invc_2/A1" "invc_1/Y"
+merge "invc_1/Y" "invc_0/Y"
+merge "invc_0/Y" "m2_38_228#"
+merge "inv_2/A1" "inv_1/Y" -146.622 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -3 -28 0 0 0 0 0 0 0 0
+merge "inv_1/Y" "m2_49_69#"
+merge "inv_5/A1" "inv_4/Y" -149.854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "inv_4/Y" "m2_139_69#"
+merge "inv_1/A1" "inv_0/Y" -149.854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "inv_0/Y" "m2_19_69#"
+merge "inv_3/A1" "inv_2/Y" -167.36 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -36 -31 0 0 0 0 0 0 0 0
+merge "inv_2/Y" "m2_79_69#"
+merge "inv_6/A1" "inv_5/Y" -149.854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "inv_5/Y" "m2_169_69#"
+merge "inv_4/A1" "inv_3/Y" -149.854 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "inv_3/Y" "m2_109_69#"

@@ -1,0 +1,52 @@
+* NGSPICE file created from dff.ext - technology: scmos
+
+.subckt dff d clk q qb vdd gnd
+M1000 ts3_0/a_14_18# clk gnd Gnd nfet w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=4.0824p ps=20.52u
+M1001 qb ts2_0/Y vdd vdd pfet w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=5.832p ps=27u
+M1002 qb ts2_0/Y ts3_0/a_14_18# Gnd nfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1003 q qb gnd Gnd nfet w=1.44u l=0.18u
++  ad=2.3328p pd=6.12u as=0p ps=0u
+M1004 vdd qb q vdd pfet w=2.52u l=0.18u
++  ad=0p pd=0u as=4.0824p ps=8.28u
+M1005 gnd qb q Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 q qb vdd vdd pfet w=2.52u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 ts1_0/Y d gnd Gnd nfet w=1.08u l=0.18u
++  ad=0.5832p pd=3.24u as=0p ps=0u
+M1008 ts1_0/Y clk ts1_0/a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=1.5552p pd=6.84u as=4.6656p ps=9u
+M1009 ts1_0/a_14_84# d vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 ts2_0/a_14_18# clk gnd Gnd nfet w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1011 ts2_0/Y clk vdd vdd pfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1012 ts2_0/Y ts1_0/Y ts2_0/a_14_18# Gnd nfet w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+C0 qb vdd 0.34fF
+C1 ts1_0/Y d 0.16fF
+C2 vdd clk 0.50fF
+C3 q gnd 0.11fF
+C4 vdd d 0.06fF
+C5 gnd ts1_0/Y 0.08fF
+C6 ts1_0/Y ts2_0/Y 0.35fF
+C7 q qb 0.36fF
+C8 q vdd 0.31fF
+C9 qb ts2_0/Y 0.20fF
+C10 vdd ts2_0/Y 0.16fF
+C11 ts2_0/Y clk 0.28fF
+C12 ts1_0/Y vdd 0.19fF
+C13 ts1_0/Y clk 0.60fF
+C14 vdd Gnd 12.12fF
+C15 ts1_0/Y Gnd 1.05fF
+C16 ts2_0/Y Gnd 0.86fF
+C17 clk Gnd 1.57fF
+C18 d Gnd 0.47fF
+C19 q Gnd 0.24fF
+C20 qb Gnd 1.63fF
+C21 gnd Gnd 1.12fF
+.ends

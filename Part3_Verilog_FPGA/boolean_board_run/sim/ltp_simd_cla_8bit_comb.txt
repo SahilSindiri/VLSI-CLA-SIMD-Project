@@ -1,0 +1,10 @@
+
+3. Executing LTP pass (find longest path).
+
+Longest topological path in simd_cla_8bit_comb (length=5):
+    0: \a [6]
+    1: $abc$21161$lut$aiger21160$63.A [5] (via $abc$21161$lut$aiger21160$50)
+    2: $abc$21161$lut$aiger21160$63.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 (via $abc$21161$lut$aiger21160$63.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1)
+    3: $abc$21161$lut$aiger21160$63.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.f1 (via $abc$21161$lut$aiger21160$63.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.lut1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux7)
+    4: $techmap21174$auto$abc_ops_reintegrate.cc:694:reintegrate$21162.A [4] (via $abc$21161$lut$aiger21160$63.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.genblk1.mux8)
+    5: \cout (via $auto$abc_ops_reintegrate.cc:694:reintegrate$21162)

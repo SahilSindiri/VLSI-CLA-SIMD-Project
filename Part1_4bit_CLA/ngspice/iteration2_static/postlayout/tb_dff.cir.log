@@ -1,0 +1,152 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: dff functional test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+x1.nand2_1/y                               1.8
+x1.nand3_0/y                               1.8
+clk                                          0
+x1.nand2_2/y                               1.8
+x1.nand2_0/y                        1.6536e-08
+d                                            0
+qb                                         1.8
+q                                   1.6536e-08
+vd#branch                                    0
+vclk#branch                                  0
+vdd#branch                        -1.00366e-10
+
+ Reference value :  1.08028e-09
+ Reference value :  2.22350e-09
+ Reference value :  3.33250e-09
+ Reference value :  4.51250e-09
+ Reference value :  5.57750e-09
+ Reference value :  6.79350e-09
+ Reference value :  8.01750e-09
+ Reference value :  9.36250e-09
+ Reference value :  1.08565e-08
+ Reference value :  1.24085e-08
+ Reference value :  1.39305e-08
+ Reference value :  1.54695e-08
+ Reference value :  1.69945e-08
+ Reference value :  1.85195e-08
+ Reference value :  2.00545e-08
+ Reference value :  2.15055e-08
+ Reference value :  2.30645e-08
+ Reference value :  2.46595e-08
+ Reference value :  2.61095e-08
+ Reference value :  2.75865e-08
+ Reference value :  2.91085e-08
+ Reference value :  3.06665e-08
+ Reference value :  3.21575e-08
+ Reference value :  3.36965e-08
+ Reference value :  3.51655e-08
+No. of Data Rows : 36146
+
+  Measurements for Transient Analysis
+
+tcq_lh              =  1.804849e-10 targ=  6.205485e-09 trig=  6.025000e-09
+tcq_hl              =  2.157767e-10 targ=  1.024078e-08 trig=  1.002500e-08
+
+binary raw file "tb_dff.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+x1.nand2_1/y                               1.8
+x1.nand3_0/y                               1.8
+clk                                          0
+x1.nand2_2/y                               1.8
+x1.nand2_0/y                        1.6536e-08
+d                                            0
+qb                                         1.8
+q                                   1.6536e-08
+vd#branch                                    0
+vclk#branch                                  0
+vdd#branch                        -1.00366e-10
+
+ Reference value :  4.33280e-10
+ Reference value :  1.89228e-09
+ Reference value :  3.40150e-09
+ Reference value :  4.91450e-09
+ Reference value :  6.47750e-09
+ Reference value :  7.93050e-09
+ Reference value :  9.39050e-09
+ Reference value :  1.09325e-08
+ Reference value :  1.24415e-08
+ Reference value :  1.40205e-08
+ Reference value :  1.55545e-08
+ Reference value :  1.71165e-08
+ Reference value :  1.86555e-08
+ Reference value :  2.02835e-08
+ Reference value :  2.18575e-08
+ Reference value :  2.34325e-08
+ Reference value :  2.49995e-08
+ Reference value :  2.64325e-08
+ Reference value :  2.73135e-08
+ Reference value :  2.82695e-08
+ Reference value :  2.97165e-08
+ Reference value :  3.12285e-08
+ Reference value :  3.26295e-08
+ Reference value :  3.41665e-08
+ Reference value :  3.56895e-08
+No. of Data Rows : 36146
+
+  Measurements for Transient Analysis
+
+tcq_lh              =  1.804849e-10 targ=  6.205485e-09 trig=  6.025000e-09
+tcq_hl              =  2.157767e-10 targ=  1.024078e-08 trig=  1.002500e-08
+
+
+Total analysis time (seconds) = 5.05167
+
+Total elapsed time (seconds) = 5.091 
+
+Total DRAM available = 14898.059 MB.
+DRAM currently available =  370.496 MB.
+Maximum ngspice program size =   85.402 MB.
+Current ngspice program size =   20.395 MB.
+
+Shared ngspice pages =   11.348 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   65.195 MB.
+
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.

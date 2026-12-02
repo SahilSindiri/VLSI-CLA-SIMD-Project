@@ -1,0 +1,29 @@
+.subckt nand2c A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP2 Y A2 vdd vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN1 gnd A1 ns1 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN2 ns1 A2 Y gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+.ends
+
+.subckt invc A1 A2 Y vdd gnd
+MP1 Y A1 vdd vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MP2 vdd A2 Y vdd CMOSP W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN1 Y A1 gnd gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+MN2 gnd A2 Y gnd CMOSN W=1.8u L=0.18u AS=0.81p AD=0.81p PS=4.5u PD=4.5u
+.ends
+
+.subckt pulse clk ck vdd gnd
+Xd0 clk d0 vdd gnd inv
+Xd1 d0 d1 vdd gnd inv
+Xd2 d1 d2 vdd gnd inv
+Xd3 d2 d3 vdd gnd inv
+Xd4 d3 d4 vdd gnd inv
+Xd5 d4 d5 vdd gnd inv
+Xd6 d5 d6 vdd gnd inv
+Xpn d6 clk pb vdd gnd nand2c
+Xb1 pb pb pbb vdd gnd invc
+Xb0 pb pb pbb vdd gnd invc
+Xb2 pbb pbb ck vdd gnd invc
+Xb3 pbb pbb ck vdd gnd invc
+Xb4 pbb pbb ck vdd gnd invc
+.ends

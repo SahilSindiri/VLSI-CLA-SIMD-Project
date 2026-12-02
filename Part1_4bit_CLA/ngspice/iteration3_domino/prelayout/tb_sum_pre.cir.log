@@ -1,0 +1,354 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: domino sum pre
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+ck                                           0
+xs.x0x                                     1.8
+xs.xx0d.nf                           0.0508114
+pt0                                          0
+xs.xx0d.nm1                            1.45033
+cf0                                        1.8
+ct0                                          0
+xs.xx0d.nm2                          0.0508114
+pf0                                        1.8
+s0                                 1.04364e-08
+xs.x1x                                     1.8
+xs.xx1d.nf                           0.0508115
+pt1                                          0
+xs.xx1d.nm1                            1.45033
+cf1                                        1.8
+ct1                                          0
+xs.xx1d.nm2                          0.0508115
+pf1                                        1.8
+s1                                 1.04364e-08
+xs.x2x                                     1.8
+xs.xx2d.nf                           0.0508115
+pt2                                          0
+xs.xx2d.nm1                            1.45033
+cf2                                        1.8
+ct2                                          0
+xs.xx2d.nm2                          0.0508115
+pf2                                        1.8
+s2                                 1.04364e-08
+xs.x3x                                     1.8
+xs.xx3d.nf                           0.0508115
+pt3                                          0
+xs.xx3d.nm1                            1.45033
+cf3                                        1.8
+ct3                                          0
+xs.xx3d.nm2                          0.0508115
+pf3                                        1.8
+s3                                 5.37595e-09
+vcf3#branch                                  0
+vcf2#branch                                  0
+vcf1#branch                                  0
+vcf0#branch                                  0
+vct3#branch                                  0
+vct2#branch                                  0
+vct1#branch                                  0
+vct0#branch                                  0
+vpf3#branch                                  0
+vpf2#branch                                  0
+vpf1#branch                                  0
+vpf0#branch                                  0
+vpt3#branch                                  0
+vpt2#branch                                  0
+vpt1#branch                                  0
+vpt0#branch                                  0
+vck#branch                                   0
+vdd#branch                        -1.31637e-10
+
+ Reference value :  9.26500e-10
+ Reference value :  2.03450e-09
+ Reference value :  3.15850e-09
+ Reference value :  4.28050e-09
+ Reference value :  5.42250e-09
+ Reference value :  6.48950e-09
+ Reference value :  7.61050e-09
+ Reference value :  8.68250e-09
+ Reference value :  9.84550e-09
+ Reference value :  1.09405e-08
+ Reference value :  1.21135e-08
+ Reference value :  1.34245e-08
+ Reference value :  1.47075e-08
+ Reference value :  1.59765e-08
+No. of Data Rows : 16143
+
+  Measurements for Transient Analysis
+
+s0_0                =  6.347876e-09
+s1_0                =  6.347875e-09
+s2_0                =  6.347878e-09
+s3_0                =  1.370995e-09
+s0_1                =  1.800000e+00
+s1_1                =  1.800000e+00
+s2_1                =  1.800000e+00
+s3_1                =  1.800000e+00
+s0_2                =  1.800000e+00
+s1_2                =  1.800000e+00
+s2_2                =  1.800000e+00
+s3_2                =  1.800000e+00
+s0_3                =  8.890860e-07
+s1_3                =  8.890860e-07
+s2_3                =  8.890860e-07
+s3_3                =  8.612589e-07
+s0_4                =  1.800000e+00
+s1_4                =  1.800000e+00
+s2_4                =  1.800000e+00
+s3_4                =  1.800000e+00
+s0_5                =  8.890859e-07
+s1_5                =  8.890868e-07
+s2_5                =  8.890859e-07
+s3_5                =  8.612597e-07
+s0_6                =  1.800000e+00
+s1_6                =  1.712364e-07
+s2_6                =  1.800000e+00
+s3_6                =  8.751790e-07
+s0_7                =  1.800000e+00
+s1_7                =  9.033234e-07
+s2_7                =  1.800000e+00
+s3_7                =  8.751792e-07
+dl_s0_0             =  2.124276e-09 targ=  2.549276e-09 trig=  4.250000e-10
+dl_s1_0             =  2.124276e-09 targ=  2.549276e-09 trig=  4.250000e-10
+dl_s2_0             =  2.124276e-09 targ=  2.549276e-09 trig=  4.250000e-10
+dl_s3_0             =  2.120478e-09 targ=  2.545478e-09 trig=  4.250000e-10
+dl_s0_1             =  1.242759e-10 targ=  2.549276e-09 trig=  2.425000e-09
+dl_s1_1             =  1.242759e-10 targ=  2.549276e-09 trig=  2.425000e-09
+dl_s2_1             =  1.242759e-10 targ=  2.549276e-09 trig=  2.425000e-09
+dl_s3_1             =  1.204779e-10 targ=  2.545478e-09 trig=  2.425000e-09
+dl_s0_2             =  1.244067e-10 targ=  4.549407e-09 trig=  4.425000e-09
+dl_s1_2             =  1.244067e-10 targ=  4.549407e-09 trig=  4.425000e-09
+dl_s2_2             =  1.244067e-10 targ=  4.549407e-09 trig=  4.425000e-09
+dl_s3_2             =  1.206083e-10 targ=  4.545608e-09 trig=  4.425000e-09
+dl_s0_3             =  2.124239e-09 targ=  8.549239e-09 trig=  6.425000e-09
+dl_s1_3             =  2.124269e-09 targ=  8.549269e-09 trig=  6.425000e-09
+dl_s2_3             =  2.124239e-09 targ=  8.549239e-09 trig=  6.425000e-09
+dl_s3_3             =  2.120471e-09 targ=  8.545471e-09 trig=  6.425000e-09
+dl_s0_4             =  1.242391e-10 targ=  8.549239e-09 trig=  8.425000e-09
+dl_s1_4             =  1.242693e-10 targ=  8.549269e-09 trig=  8.425000e-09
+dl_s2_4             =  1.242391e-10 targ=  8.549239e-09 trig=  8.425000e-09
+dl_s3_4             =  1.204712e-10 targ=  8.545471e-09 trig=  8.425000e-09
+dl_s0_5             =  2.124269e-09 targ=  1.254927e-08 trig=  1.042500e-08
+dl_s2_5             =  2.124239e-09 targ=  1.254924e-08 trig=  1.042500e-08
+dl_s0_6             =  1.242693e-10 targ=  1.254927e-08 trig=  1.242500e-08
+dl_s2_6             =  1.242391e-10 targ=  1.254924e-08 trig=  1.242500e-08
+dl_s0_7             =  1.244068e-10 targ=  1.454941e-08 trig=  1.442500e-08
+dl_s2_7             =  1.257001e-10 targ=  1.455070e-08 trig=  1.442500e-08
+
+binary raw file "tb_sum_pre.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+ck                                           0
+xs.x0x                                     1.8
+xs.xx0d.nf                           0.0508114
+pt0                                          0
+xs.xx0d.nm1                            1.45033
+cf0                                        1.8
+ct0                                          0
+xs.xx0d.nm2                          0.0508114
+pf0                                        1.8
+s0                                 1.04364e-08
+xs.x1x                                     1.8
+xs.xx1d.nf                           0.0508115
+pt1                                          0
+xs.xx1d.nm1                            1.45033
+cf1                                        1.8
+ct1                                          0
+xs.xx1d.nm2                          0.0508115
+pf1                                        1.8
+s1                                 1.04364e-08
+xs.x2x                                     1.8
+xs.xx2d.nf                           0.0508115
+pt2                                          0
+xs.xx2d.nm1                            1.45033
+cf2                                        1.8
+ct2                                          0
+xs.xx2d.nm2                          0.0508115
+pf2                                        1.8
+s2                                 1.04364e-08
+xs.x3x                                     1.8
+xs.xx3d.nf                           0.0508115
+pt3                                          0
+xs.xx3d.nm1                            1.45033
+cf3                                        1.8
+ct3                                          0
+xs.xx3d.nm2                          0.0508115
+pf3                                        1.8
+s3                                 5.37595e-09
+vcf3#branch                                  0
+vcf2#branch                                  0
+vcf1#branch                                  0
+vcf0#branch                                  0
+vct3#branch                                  0
+vct2#branch                                  0
+vct1#branch                                  0
+vct0#branch                                  0
+vpf3#branch                                  0
+vpf2#branch                                  0
+vpf1#branch                                  0
+vpf0#branch                                  0
+vpt3#branch                                  0
+vpt2#branch                                  0
+vpt1#branch                                  0
+vpt0#branch                                  0
+vck#branch                                   0
+vdd#branch                        -1.31637e-10
+
+ Reference value :  1.01650e-09
+ Reference value :  2.35450e-09
+ Reference value :  3.71050e-09
+ Reference value :  5.09750e-09
+ Reference value :  6.43450e-09
+ Reference value :  7.82450e-09
+ Reference value :  9.07250e-09
+ Reference value :  1.04625e-08
+ Reference value :  1.18205e-08
+ Reference value :  1.31115e-08
+ Reference value :  1.43965e-08
+ Reference value :  1.57415e-08
+No. of Data Rows : 16143
+
+  Measurements for Transient Analysis
+
+s0_0                =  6.347876e-09
+s1_0                =  6.347875e-09
+s2_0                =  6.347878e-09
+s3_0                =  1.370995e-09
+s0_1                =  1.800000e+00
+s1_1                =  1.800000e+00
+s2_1                =  1.800000e+00
+s3_1                =  1.800000e+00
+s0_2                =  1.800000e+00
+s1_2                =  1.800000e+00
+s2_2                =  1.800000e+00
+s3_2                =  1.800000e+00
+s0_3                =  8.890860e-07
+s1_3                =  8.890860e-07
+s2_3                =  8.890860e-07
+s3_3                =  8.612589e-07
+s0_4                =  1.800000e+00
+s1_4                =  1.800000e+00
+s2_4                =  1.800000e+00
+s3_4                =  1.800000e+00
+s0_5                =  8.890859e-07
+s1_5                =  8.890868e-07
+s2_5                =  8.890859e-07
+s3_5                =  8.612597e-07
+s0_6                =  1.800000e+00
+s1_6                =  1.712364e-07
+s2_6                =  1.800000e+00
+s3_6                =  8.751790e-07
+s0_7                =  1.800000e+00
+s1_7                =  9.033234e-07
+s2_7                =  1.800000e+00
+s3_7                =  8.751792e-07
+dl_s0_0             =  2.124276e-09 targ=  2.549276e-09 trig=  4.250000e-10
+dl_s1_0             =  2.124276e-09 targ=  2.549276e-09 trig=  4.250000e-10
+dl_s2_0             =  2.124276e-09 targ=  2.549276e-09 trig=  4.250000e-10
+dl_s3_0             =  2.120478e-09 targ=  2.545478e-09 trig=  4.250000e-10
+dl_s0_1             =  1.242759e-10 targ=  2.549276e-09 trig=  2.425000e-09
+dl_s1_1             =  1.242759e-10 targ=  2.549276e-09 trig=  2.425000e-09
+dl_s2_1             =  1.242759e-10 targ=  2.549276e-09 trig=  2.425000e-09
+dl_s3_1             =  1.204779e-10 targ=  2.545478e-09 trig=  2.425000e-09
+dl_s0_2             =  1.244067e-10 targ=  4.549407e-09 trig=  4.425000e-09
+dl_s1_2             =  1.244067e-10 targ=  4.549407e-09 trig=  4.425000e-09
+dl_s2_2             =  1.244067e-10 targ=  4.549407e-09 trig=  4.425000e-09
+dl_s3_2             =  1.206083e-10 targ=  4.545608e-09 trig=  4.425000e-09
+dl_s0_3             =  2.124239e-09 targ=  8.549239e-09 trig=  6.425000e-09
+dl_s1_3             =  2.124269e-09 targ=  8.549269e-09 trig=  6.425000e-09
+dl_s2_3             =  2.124239e-09 targ=  8.549239e-09 trig=  6.425000e-09
+dl_s3_3             =  2.120471e-09 targ=  8.545471e-09 trig=  6.425000e-09
+dl_s0_4             =  1.242391e-10 targ=  8.549239e-09 trig=  8.425000e-09
+dl_s1_4             =  1.242693e-10 targ=  8.549269e-09 trig=  8.425000e-09
+dl_s2_4             =  1.242391e-10 targ=  8.549239e-09 trig=  8.425000e-09
+dl_s3_4             =  1.204712e-10 targ=  8.545471e-09 trig=  8.425000e-09
+dl_s0_5             =  2.124269e-09 targ=  1.254927e-08 trig=  1.042500e-08
+dl_s2_5             =  2.124239e-09 targ=  1.254924e-08 trig=  1.042500e-08
+dl_s0_6             =  1.242693e-10 targ=  1.254927e-08 trig=  1.242500e-08
+dl_s2_6             =  1.242391e-10 targ=  1.254924e-08 trig=  1.242500e-08
+dl_s0_7             =  1.244068e-10 targ=  1.454941e-08 trig=  1.442500e-08
+dl_s2_7             =  1.257001e-10 targ=  1.455070e-08 trig=  1.442500e-08
+
+
+Total analysis time (seconds) = 2.3923
+
+Total elapsed time (seconds) = 2.451 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available =  768.578 MB.
+Maximum ngspice program size =   86.547 MB.
+Current ngspice program size =   21.707 MB.
+
+Shared ngspice pages =   11.391 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   66.340 MB.
+
+
+Error: measure  dl_s1_5  trig(TARG) : out of interval
+ .meas tran dl_s1_5 trig v(ck) val=0.9 rise=1 td=10225p targ v(s1) val=0.9 rise=1 td=10375p failed!
+
+
+Error: measure  dl_s3_5  trig(TARG) : out of interval
+ .meas tran dl_s3_5 trig v(ck) val=0.9 rise=1 td=10225p targ v(s3) val=0.9 rise=1 td=10375p failed!
+
+
+Error: measure  dl_s1_6  trig(TARG) : out of interval
+ .meas tran dl_s1_6 trig v(ck) val=0.9 rise=1 td=12225p targ v(s1) val=0.9 rise=1 td=12375p failed!
+
+
+Error: measure  dl_s3_6  trig(TARG) : out of interval
+ .meas tran dl_s3_6 trig v(ck) val=0.9 rise=1 td=12225p targ v(s3) val=0.9 rise=1 td=12375p failed!
+
+
+Error: measure  dl_s1_7  trig(TARG) : out of interval
+ .meas tran dl_s1_7 trig v(ck) val=0.9 rise=1 td=14225p targ v(s1) val=0.9 rise=1 td=14375p failed!
+
+
+Error: measure  dl_s3_7  trig(TARG) : out of interval
+ .meas tran dl_s3_7 trig v(ck) val=0.9 rise=1 td=14225p targ v(s3) val=0.9 rise=1 td=14375p failed!
+
+
+Error: measure  dl_s1_5  trig(TARG) : out of interval
+ .meas tran dl_s1_5 trig v(ck) val=0.9 rise=1 td=10225p targ v(s1) val=0.9 rise=1 td=10375p failed!
+
+
+Error: measure  dl_s3_5  trig(TARG) : out of interval
+ .meas tran dl_s3_5 trig v(ck) val=0.9 rise=1 td=10225p targ v(s3) val=0.9 rise=1 td=10375p failed!
+
+
+Error: measure  dl_s1_6  trig(TARG) : out of interval
+ .meas tran dl_s1_6 trig v(ck) val=0.9 rise=1 td=12225p targ v(s1) val=0.9 rise=1 td=12375p failed!
+
+
+Error: measure  dl_s3_6  trig(TARG) : out of interval
+ .meas tran dl_s3_6 trig v(ck) val=0.9 rise=1 td=12225p targ v(s3) val=0.9 rise=1 td=12375p failed!
+
+
+Error: measure  dl_s1_7  trig(TARG) : out of interval
+ .meas tran dl_s1_7 trig v(ck) val=0.9 rise=1 td=14225p targ v(s1) val=0.9 rise=1 td=14375p failed!
+
+
+Error: measure  dl_s3_7  trig(TARG) : out of interval
+ .meas tran dl_s3_7 trig v(ck) val=0.9 rise=1 td=14225p targ v(s3) val=0.9 rise=1 td=14375p failed!
+

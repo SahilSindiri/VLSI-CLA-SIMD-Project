@@ -1,0 +1,11 @@
+VCD info: dumpfile board_simd.vcd opened for output.
+SIMD core exhaustive: 262144 vectors, 0 errors
+Board top level (scope mode, sync on PmodB pin 1):
+  mode 0 (photo 2): a=0x06 b=0x11 cin=0 mode=0 -> sum=0x17 cout_low=0 cout=0, latency 2 clock edges (20 ns)
+  mode 1, cin 0 (photo 3): a=0x08 b=0x01 cin=0 mode=1 -> sum=0x09 cout_low=0 cout=0, latency 2 clock edges (20 ns)
+  mode 1, cin 1: a=0x08 b=0x01 cin=1 mode=1 -> sum=0x0a cout_low=0 cout=0, latency 2 clock edges (20 ns)
+  mode 1, cin 1, carry blocked: a=0xff b=0x00 cin=1 mode=1 -> sum=0xf0 cout_low=1 cout=0, latency 2 clock edges (20 ns)
+  mode 0, cin 1, carry through: a=0xff b=0x00 cin=1 mode=0 -> sum=0x00 cout_low=1 cout=1, latency 2 clock edges (20 ns)
+Board top level: 5 checks, 0 errors
+TOTAL: 0 errors
+tb_board_check_simd.v:100: $finish called at 3002896000 (1ps)

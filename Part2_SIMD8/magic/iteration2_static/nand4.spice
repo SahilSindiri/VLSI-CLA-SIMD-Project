@@ -1,0 +1,38 @@
+* NGSPICE file created from nand4.ext - technology: scmos
+
+.subckt nand4 A1 A2 A3 A4 Y vdd gnd
+M1000 vdd A4 Y vdd pfet w=1.44u l=0.18u
++  ad=2.592p pd=12.24u as=2.0736p ps=8.64u
+M1001 a_14_18# A1 gnd Gnd nfet w=2.88u l=0.18u
++  ad=2.0736p pd=7.2u as=1.5552p ps=6.84u
+M1002 Y A3 vdd vdd pfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 Y A4 a_34_18# Gnd nfet w=2.88u l=0.18u
++  ad=1.5552p pd=6.84u as=2.0736p ps=7.2u
+M1004 vdd A2 Y vdd pfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 a_34_18# A3 a_24_18# Gnd nfet w=2.88u l=0.18u
++  ad=0p pd=0u as=2.0736p ps=7.2u
+M1006 Y A1 vdd vdd pfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 a_24_18# A2 a_14_18# Gnd nfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 A2 vdd 0.06fF
+C1 A3 A2 0.13fF
+C2 Y vdd 0.60fF
+C3 vdd A1 0.06fF
+C4 A3 Y 0.15fF
+C5 A3 vdd 0.06fF
+C6 A4 Y 0.32fF
+C7 Y A2 0.15fF
+C8 A2 A1 0.13fF
+C9 A4 vdd 0.06fF
+C10 A3 A4 0.13fF
+C11 gnd Gnd 0.21fF
+C12 Y Gnd 0.21fF
+C13 A4 Gnd 0.29fF
+C14 A3 Gnd 0.29fF
+C15 A2 Gnd 0.29fF
+C16 A1 Gnd 0.29fF
+C17 vdd Gnd 3.28fF
+.ends

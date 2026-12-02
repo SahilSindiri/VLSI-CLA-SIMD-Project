@@ -1,0 +1,379 @@
+$date
+	Wed Dec  2 12:57:11 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_cla_4bit_sync $end
+$var wire 4 ! sum [3:0] $end
+$var wire 1 " cout $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % cin $end
+$var reg 1 & clk $end
+$var reg 1 ' rst $end
+$scope module uut $end
+$var wire 4 ( a [3:0] $end
+$var wire 4 ) b [3:0] $end
+$var wire 1 % cin $end
+$var wire 1 & clk $end
+$var wire 1 ' rst $end
+$var wire 4 * sum_comb [3:0] $end
+$var wire 4 + sum [3:0] $end
+$var wire 1 , cout_comb $end
+$var wire 1 " cout $end
+$var wire 1 - cin_q $end
+$var wire 4 . b_q [3:0] $end
+$var wire 4 / a_q [3:0] $end
+$scope module ff_a $end
+$var wire 1 & clk $end
+$var wire 4 0 d [3:0] $end
+$var wire 1 ' rst $end
+$var reg 4 1 q [3:0] $end
+$upscope $end
+$scope module ff_b $end
+$var wire 1 & clk $end
+$var wire 4 2 d [3:0] $end
+$var wire 1 ' rst $end
+$var reg 4 3 q [3:0] $end
+$upscope $end
+$scope module ff_cin $end
+$var wire 1 & clk $end
+$var wire 1 % d $end
+$var wire 1 ' rst $end
+$var reg 1 - q $end
+$upscope $end
+$scope module ff_cout $end
+$var wire 1 & clk $end
+$var wire 1 ' rst $end
+$var wire 1 , d $end
+$var reg 1 " q $end
+$upscope $end
+$scope module ff_sum $end
+$var wire 1 & clk $end
+$var wire 1 ' rst $end
+$var wire 4 4 d [3:0] $end
+$var reg 4 5 q [3:0] $end
+$upscope $end
+$scope module u_cla_core $end
+$var wire 4 6 a [3:0] $end
+$var wire 4 7 b [3:0] $end
+$var wire 1 - cin $end
+$var wire 4 8 sum_out [3:0] $end
+$var wire 4 9 p [3:0] $end
+$var wire 4 : g [3:0] $end
+$var wire 1 , cout $end
+$var wire 3 ; c [3:1] $end
+$scope module u_cla_gen $end
+$var wire 1 - c0 $end
+$var wire 4 < p [3:0] $end
+$var wire 4 = g [3:0] $end
+$var reg 3 > c [3:1] $end
+$var reg 1 , cout $end
+$upscope $end
+$scope module u_pg $end
+$var wire 4 ? a [3:0] $end
+$var wire 4 @ b [3:0] $end
+$var reg 4 A g [3:0] $end
+$var reg 4 B p [3:0] $end
+$upscope $end
+$scope module u_sum $end
+$var wire 4 C c_in [3:0] $end
+$var wire 4 D p [3:0] $end
+$var reg 4 E sum [3:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx E
+bx D
+bx C
+bx B
+bx A
+bx @
+bx ?
+bx >
+bx =
+bx <
+bx ;
+bx :
+bx 9
+bx 8
+bx 7
+bx 6
+bx 5
+bx 4
+bx 3
+b0 2
+bx 1
+b0 0
+bx /
+bx .
+x-
+x,
+bx +
+bx *
+b0 )
+b0 (
+1'
+0&
+0%
+b0 $
+b0 #
+x"
+bx !
+$end
+#1000
+0,
+b0 ;
+b0 >
+b0 *
+b0 4
+b0 8
+b0 E
+b0 :
+b0 =
+b0 A
+b0 9
+b0 <
+b0 B
+b0 D
+b0 /
+b0 1
+b0 6
+b0 ?
+b0 .
+b0 3
+b0 7
+b0 @
+b0 C
+0-
+b0 !
+b0 +
+b0 5
+0"
+0'
+#5000
+1&
+#7000
+b100 $
+b100 )
+b100 2
+b11 #
+b11 (
+b11 0
+1'
+#10000
+0&
+#15000
+b111 *
+b111 4
+b111 8
+b111 E
+b111 9
+b111 <
+b111 B
+b111 D
+b11 /
+b11 1
+b11 6
+b11 ?
+b100 .
+b100 3
+b100 7
+b100 @
+1%
+b0 $
+b0 )
+b0 2
+b1111 #
+b1111 (
+b1111 0
+1&
+#20000
+0&
+#25000
+b0 *
+b0 4
+b0 8
+b0 E
+1,
+b111 ;
+b111 >
+b1111 9
+b1111 <
+b1111 B
+b1111 D
+b111 !
+b111 +
+b111 5
+b1111 C
+1-
+b0 .
+b0 3
+b0 7
+b0 @
+b1111 /
+b1111 1
+b1111 6
+b1111 ?
+0%
+b1000 $
+b1000 )
+b1000 2
+b111 #
+b111 (
+b111 0
+1&
+#30000
+0&
+#35000
+b1111 *
+b1111 4
+b1111 8
+b1111 E
+0,
+b0 ;
+b0 >
+b111 /
+b111 1
+b111 6
+b111 ?
+b1000 .
+b1000 3
+b1000 7
+b1000 @
+b0 C
+0-
+b0 !
+b0 +
+b0 5
+1"
+b1001 $
+b1001 )
+b1001 2
+b1001 #
+b1001 (
+b1001 0
+1&
+#40000
+0&
+#45000
+1,
+b10 C
+b1 ;
+b1 >
+b10 *
+b10 4
+b10 8
+b10 E
+b1001 :
+b1001 =
+b1001 A
+b0 9
+b0 <
+b0 B
+b0 D
+0"
+b1111 !
+b1111 +
+b1111 5
+b1001 .
+b1001 3
+b1001 7
+b1001 @
+b1001 /
+b1001 1
+b1001 6
+b1001 ?
+1%
+b1111 $
+b1111 )
+b1111 2
+b1111 #
+b1111 (
+b1111 0
+1&
+#50000
+0&
+#55000
+b111 ;
+b111 >
+b1111 :
+b1111 =
+b1111 A
+b1111 *
+b1111 4
+b1111 8
+b1111 E
+b1111 /
+b1111 1
+b1111 6
+b1111 ?
+b1111 .
+b1111 3
+b1111 7
+b1111 @
+b1111 C
+1-
+b10 !
+b10 +
+b10 5
+1"
+0%
+b0 $
+b0 )
+b0 2
+b0 #
+b0 (
+b0 0
+1&
+#60000
+0&
+#65000
+b0 *
+b0 4
+b0 8
+b0 E
+0,
+b0 ;
+b0 >
+b0 :
+b0 =
+b0 A
+b1111 !
+b1111 +
+b1111 5
+b0 C
+0-
+b0 .
+b0 3
+b0 7
+b0 @
+b0 /
+b0 1
+b0 6
+b0 ?
+1&
+#70000
+0&
+#75000
+b0 !
+b0 +
+b0 5
+0"
+1&
+#80000
+0&
+#85000
+1&
+#86000

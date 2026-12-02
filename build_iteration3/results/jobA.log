@@ -1,0 +1,27 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q5_PG_post_bit0.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q5_PG_post_all.png 1400 974
+pg_post {"A": [0, 15, 0, 15, 5, 10, 3, 12, 0], "B": [0, 0, 15, 15, 10, 10, 6, 9, 0], "got": {"g": [0, 0, 0, 15, 0, 10, 2, 8, 0], "k": [15, 0, 0, 0, 0, 5, 8, 2, 15], "pt": [0, 15, 15, 0, 15, 0, 5, 5, 0], "pf": [15, 0, 0, 15, 0, 15, 10, 10, 15]}, "exp": {"g": [0, 0, 0, 15, 0, 10, 2, 8, 0], "k": [15, 0, 0, 0, 0, 5, 8, 2, 15], "pt": [0, 15, 15, 0, 15, 0, 5, 5, 0], "pf": [15, 0, 0, 15, 0, 15, 10, 10, 15]}, "ok
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q5_CLA_post.png 1400 974
+cla_post {"vec": [[0, 0, 15, 0], [15, 0, 0, 1], [15, 0, 0, 0], [14, 1, 0, 0], [0, 15, 0, 0], [4, 2, 9, 0], [11, 0, 4, 1], [0, 0, 15, 1], [6, 9, 0, 1]], "ct": [0, 15, 0, 15, 15, 6, 3, 0, 15], "cf": [15, 0, 15, 0, 0, 9, 12, 15, 0], "exp_t": [0, 15, 0, 15, 15, 6, 3, 0, 15], "exp_f": [15, 0, 15, 0, 0, 9, 12, 15, 0], "ok": true, "tpd_ck": 3.787227e-10, "worst_out": "c4f"}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q5_SUM_post_bit0.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q5_SUM_post_all.png 1400 974
+sum_post {"P": [0, 15, 0, 15, 5, 10, 3, 12], "C": [0, 0, 15, 15, 10, 10, 6, 9], "s": [0, 15, 15, 0, 15, 0, 5, 5], "exp": [0, 15, 15, 0, 15, 0, 5, 5], "ok": true, "tpd_ck": 1.359038e-10, "worst_out": "s1"}
+no window SahilSindiri_2025102065_IT3_P1_Q5_ADDER4_post ['mutter guard window', 'mutter-x11-frames', 'ibus-x11', 'ibus-xim', 'Qt Selection Owner for MathWorksCrashReporter']
+adder_post {"vec": [[0, 0, 0], [1, 1, 0], [15, 1, 0], [5, 10, 1], [7, 8, 0], [15, 15, 1], [9, 6, 1], [3, 12, 0], [15, 0, 1], [6, 9, 0], [11, 13, 1], [8, 8, 0]], "out": [0, 2, 16, 16, 15, 31, 16, 15, 16, 15, 25, 16], "exp": [0, 2, 16, 16, 15, 31, 16, 15, 16, 15, 25, 16], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q9_critical_pre.png 1400 974
+critical_pre {"ck_c4t": 5.22648e-10, "c0_c4t": 8.278757e-10, "ck_s0": 2.97038e-10, "c0_s0": 6.018659e-10, "rst_s0": 3.253723e-10, "ck_s1": 4.404328e-10, "c0_s1": 7.452606e-10, "rst_s1": 3.428745e-10, "ck_s2": 4.994532e-10, "c0_s2": 8.042811e-10, "rst_s2": 3.465494e-10, "ck_s3": 5.665041e-10, "c0_s3": 8.713319e-10, "rst_s3": 3.466179e-10, "rst_c4t": 4.657571e-10, "pre_win": 3.608657e-10, "clk_ck": 5.552277e-10,
+no window SahilSindiri_2025102065_IT3_P1_Q9_critical_post ['mutter guard window', 'mutter-x11-frames', 'ibus-x11', 'ibus-xim', 'Qt Selection Owner for MathWorksCrashReporter', 'MAGIC layout: dand2', 'MAGIC layout: dand2', 'dand2', 'magicexec', '(UNNAMED)']
+Traceback (most recent call last):
+  File "/home/sahil-sindiri/final_vlsi/build_iteration3/tools/it3.py", line 527, in <module>
+    if what == "blocks":
+    
+  File "/home/sahil-sindiri/final_vlsi/build_iteration3/tools/it3.py", line 226, in critical
+    r["tpd_eval"] = max(ev.values())
+                    ~~~^^^^^^^^^^^^^
+ValueError: max() iterable argument is empty
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q6_full_pre.png 1400 974
+func_pre {"Tc": 4e-09, "got": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "exp": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P1_Q6_clk_to_out_pre.png 1400 974
+clk2out_pre {"e2_c4": 1.096681e-09, "e2_ck": 5.537177e-10, "e2_tcq": 1.816564e-10, "e3_s0": 8.609076e-10, "e3_s1": 1.005284e-09, "e3_s2": 1.06486e-09, "e3_s3": 1.134171e-09, "e3_ck": 5.531918e-10, "e3_tcq": 2.678637e-10, "max": 1.134171e-09, "clk_ck": 5.537177e-10}
+no window SahilSindiri_2025102065_IT3_P1_Q8_full_post ['mutter guard window', 'mutter-x11-frames', 'ibus-x11', 'ibus-xim', 'Qt Selection Owner for MathWorksCrashReporter']
+func_post {"Tc": 4e-09, "got": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "exp": [0, 15, 16, 16, 15, 16, 18, 16, 15, 31], "ok": true}

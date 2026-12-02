@@ -1,0 +1,12 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q2_gate_post.png 1400 974
+gate_post {"tplh_t": 9.925426e-11, "tplh_f": 1.168352e-10, "tphl_t": 1.096194e-10, "vmax_t_mode1": 0.004924735, "vmin_f_mode1": 1.795493, "stack": 0.0}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q1_simd8_func_post.png 1400 974
+func_simd8_post {"got": [0, 16, 0, 256, 240, 96, 80, 273, 257, 256, 240, 0], "exp": [0, 16, 0, 256, 240, 96, 80, 273, 257, 256, 240, 0], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q1_base8_func_post.png 1400 974
+func_base8_post {"got": [0, 16, 16, 256, 256, 96, 96, 273, 273, 256, 256, 0], "exp": [0, 16, 16, 256, 256, 96, 96, 273, 273, 256, 256, 0], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q3_simd8_mode0_post.png 1400 974
+tpd_simd8_m0_post {"r1_c8": 1.25561e-09, "r0_s0": 3.722729e-10, "r0_s1": 5.877378e-10, "r0_s2": 6.412181e-10, "r0_s3": 7.323508e-10, "r0_s4": 1.080848e-09, "r0_s5": 1.309659e-09, "r0_s6": 1.319575e-09, "r0_s7": 1.395938e-09, "clk_ck": 7.109211e-10, "tpd_max": 1.395938e-09, "worst": "r0_s7", "tpd_s7": 1.395938e-09, "tpd_c8": 1.25561e-09}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q3_simd8_mode1_post.png 1400 974
+tpd_simd8_m1_post {"r1_s4": 3.625736e-10, "r1_s5": 5.82951e-10, "r1_s6": 6.14256e-10, "r1_s7": 6.811698e-10, "r0_s0": 3.722664e-10, "r0_s1": 5.877165e-10, "r0_s2": 6.412178e-10, "r0_s3": 7.321055e-10, "r0_s4": 3.634706e-10, "r0_s5": 5.838408e-10, "r0_s6": 6.151433e-10, "r0_s7": 6.820463e-10, "clk_ck": 7.109193e-10, "c8max": 0.004321242, "tpd_max": 7.321055e-10, "worst": "r0_s3", "tpd_s7": 6.820463e-10, "tpd_c8": nu
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q4_base8_post.png 1400 974
+tpd_base8_post {"r1_c8": 1.163359e-09, "r0_s0": 3.700858e-10, "r0_s1": 5.897928e-10, "r0_s2": 6.427528e-10, "r0_s3": 7.285512e-10, "r0_s4": 9.44768e-10, "r0_s5": 1.173121e-09, "r0_s6": 1.180539e-09, "r0_s7": 1.250121e-09, "clk_ck": 7.051071e-10, "tpd_max": 1.250121e-09, "worst": "r0_s7", "tpd_s7": 1.250121e-09, "tpd_c8": 1.163359e-09}

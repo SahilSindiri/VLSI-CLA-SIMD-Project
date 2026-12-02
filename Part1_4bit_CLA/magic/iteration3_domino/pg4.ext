@@ -1,0 +1,1101 @@
+timestamp 1796034250
+version 8.3
+tech scmos
+style TSMC0.18um(tsmc18)from:t11b
+scale 1000 1 9
+resistclasses 6700 7500 929000 929000 1 7700 7700 80 80 80 70 70 40
+use dand2 dand2_0 1 0 0 0 1 0
+use keep keep_0 1 0 50 0 1 0
+use invd invd_0 1 0 90 0 1 0
+use dand2 dand2_1 1 0 120 0 1 0
+use keep keep_1 1 0 170 0 1 0
+use invd invd_1 1 0 210 0 1 0
+use dand2 dand2_2 1 0 330 0 1 0
+use keep keep_4 1 0 380 0 1 0
+use invd invd_3 1 0 420 0 1 0
+use dand2 dand2_3 1 0 450 0 1 0
+use keep keep_5 1 0 500 0 1 0
+use invd invd_4 1 0 540 0 1 0
+use dand2 dand2_4 1 0 660 0 1 0
+use keep keep_8 1 0 710 0 1 0
+use invd invd_6 1 0 750 0 1 0
+use dand2 dand2_5 1 0 780 0 1 0
+use keep keep_9 1 0 830 0 1 0
+use invd invd_7 1 0 870 0 1 0
+use dand2 dand2_6 1 0 990 0 1 0
+use keep keep_12 1 0 1040 0 1 0
+use invd invd_9 1 0 1080 0 1 0
+use dand2 dand2_7 1 0 1110 0 1 0
+use keep keep_13 1 0 1160 0 1 0
+use invd invd_10 1 0 1200 0 1 0
+use dao22 dao22_0 1 0 0 0 1 170
+use keep keep_2 1 0 90 0 1 170
+use invdx invdx_0 1 0 130 0 1 170
+use dao22 dao22_1 1 0 180 0 1 170
+use dao22 dao22_2 1 0 330 0 1 170
+use keep keep_6 1 0 420 0 1 170
+use invdx invdx_1 1 0 460 0 1 170
+use dao22 dao22_3 1 0 510 0 1 170
+use dao22 dao22_4 1 0 660 0 1 170
+use keep keep_10 1 0 750 0 1 170
+use invdx invdx_2 1 0 790 0 1 170
+use dao22 dao22_5 1 0 840 0 1 170
+use dao22 dao22_6 1 0 990 0 1 170
+use keep keep_14 1 0 1080 0 1 170
+use invdx invdx_3 1 0 1120 0 1 170
+use dao22 dao22_7 1 0 1170 0 1 170
+use keep keep_3 1 0 0 0 1 340
+use invd invd_2 1 0 40 0 1 340
+use keep keep_7 1 0 330 0 1 340
+use invd invd_5 1 0 370 0 1 340
+use keep keep_11 1 0 660 0 1 340
+use invd invd_8 1 0 700 0 1 340
+use keep keep_15 1 0 990 0 1 340
+use invd invd_11 1 0 1030 0 1 340
+port "k3" 25 1170 70 1170 70 m2
+port "g3" 21 1050 70 1050 70 m2
+port "k2" 24 840 70 840 70 m2
+port "pt3" 29 1090 240 1090 240 m2
+port "bt3" 12 1010 70 1010 70 m2
+port "af3" 8 1140 70 1140 70 m2
+port "at3" 4 1020 70 1020 70 m2
+port "bf3" 16 1130 70 1130 70 m2
+port "pf3" 33 1000 410 1000 410 m2
+port "g2" 20 720 70 720 70 m2
+port "k1" 23 510 70 510 70 m2
+port "pt2" 28 760 240 760 240 m2
+port "bt2" 11 680 70 680 70 m2
+port "af2" 7 810 70 810 70 m2
+port "at2" 3 690 70 690 70 m2
+port "bf2" 15 800 70 800 70 m2
+port "pf2" 32 670 410 670 410 m2
+port "g1" 19 390 70 390 70 m2
+port "k0" 22 180 70 180 70 m2
+port "pt1" 27 430 240 430 240 m2
+port "bt1" 10 350 70 350 70 m2
+port "af1" 6 480 70 480 70 m2
+port "at1" 2 360 70 360 70 m2
+port "bf1" 14 470 70 470 70 m2
+port "pf1" 31 340 410 340 410 m2
+port "g0" 18 60 70 60 70 m2
+port "pt0" 26 100 240 100 240 m2
+port "bt0" 9 20 70 20 70 m2
+port "af0" 5 150 70 150 70 m2
+port "at0" 1 30 70 30 70 m2
+port "bf0" 13 140 70 140 70 m2
+port "ck" 17 10 70 10 70 m2
+port "pf0" 30 10 410 10 410 m2
+port "gnd" 35 -10 0 -10 0 v1
+port "vdd" 34 -10 130 -10 130 v1
+node "k3" 2 454.199 1170 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_1149_69#" 2 554.602 1149 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "g3" 2 454.199 1050 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_1029_69#" 2 554.602 1029 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "k2" 2 454.199 840 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_819_69#" 2 554.602 819 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "pt3" 3 469.757 1090 240 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 245 164 0 0 0 0 0 0
+node "bt3" 12 1939.21 1010 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 645 428 0 0 0 0 0 0
+node "af3" 11 1922.15 1140 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 585 388 0 0 0 0 0 0
+node "at3" 12 1226.49 1020 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 456 314 680 452 215 144 0 0 0 0
+node "bf3" 12 2059.95 1130 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 696 474 705 468 0 0 0 0 0 0
+node "m2_1069_239#" 3 772.636 1069 239 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 309 212 0 0 0 0 0 0 0 0
+node "m2_1019_409#" 11 1810.56 1019 409 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 614 416 665 444 0 0 0 0 0 0
+node "pf3" 2 451.865 1000 410 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "g2" 2 454.199 720 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_699_69#" 2 554.602 699 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "k1" 2 454.199 510 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_489_69#" 2 554.602 489 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "pt2" 3 469.757 760 240 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 245 164 0 0 0 0 0 0
+node "bt2" 12 1933.72 680 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 645 428 0 0 0 0 0 0
+node "af2" 11 1919.82 810 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 585 388 0 0 0 0 0 0
+node "at2" 12 1224.16 690 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 456 314 680 452 215 144 0 0 0 0
+node "bf2" 12 2057.62 800 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 696 474 705 468 0 0 0 0 0 0
+node "m2_739_239#" 3 772.636 739 239 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 309 212 0 0 0 0 0 0 0 0
+node "m2_689_409#" 11 1810.56 689 409 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 614 416 665 444 0 0 0 0 0 0
+node "pf2" 2 451.865 670 410 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "g1" 2 454.199 390 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_369_69#" 2 554.602 369 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "k0" 2 454.199 180 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_159_69#" 2 554.602 159 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "pt1" 3 469.757 430 240 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 245 164 0 0 0 0 0 0
+node "bt1" 12 1933.72 350 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 645 428 0 0 0 0 0 0
+node "af1" 11 1919.82 480 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 585 388 0 0 0 0 0 0
+node "at1" 12 1224.16 360 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 456 314 680 452 215 144 0 0 0 0
+node "bf1" 12 2057.62 470 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 696 474 705 468 0 0 0 0 0 0
+node "m2_409_239#" 3 772.636 409 239 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 309 212 0 0 0 0 0 0 0 0
+node "m2_359_409#" 11 1810.56 359 409 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 614 416 665 444 0 0 0 0 0 0
+node "pf1" 2 451.865 340 410 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "g0" 2 454.199 60 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "m2_39_69#" 2 554.602 39 69 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 249 172 0 0 0 0 0 0 0 0
+node "pt0" 3 469.757 100 240 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 245 164 0 0 0 0 0 0
+node "bt0" 12 1933.72 20 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 645 428 0 0 0 0 0 0
+node "af0" 11 1919.82 150 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 666 454 585 388 0 0 0 0 0 0
+node "at0" 12 1224.16 30 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 456 314 680 452 215 144 0 0 0 0
+node "bf0" 12 2057.62 140 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 696 474 705 468 0 0 0 0 0 0
+node "ck" 74 7240.71 10 70 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2612 1784 5654 3746 0 0 0 0 0 0
+node "m2_79_239#" 3 772.636 79 239 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 309 212 0 0 0 0 0 0 0 0
+node "m2_29_409#" 11 1810.56 29 409 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 614 416 665 444 0 0 0 0 0 0
+node "pf0" 2 451.865 10 410 m2 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 104 76 185 124 0 0 0 0 0 0
+node "gnd" 100 30381 -10 0 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 18198 7132 5049 3350 0 0 0 0 0 0 0 0
+node "vdd" 104 16322.9 -10 130 v1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 14976 5096 4903 3250 2995 1992 0 0 0 0 0 0
+node "w_990_78#" 3912 13740.2 990 78 nw 0 0 0 0 13680 594 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_660_78#" 3912 13740.2 660 78 nw 0 0 0 0 13680 594 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_330_78#" 3912 13740.2 330 78 nw 0 0 0 0 13680 594 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_78#" 3912 13740.2 0 78 nw 0 0 0 0 13680 594 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_990_248#" 4401 15457.7 990 248 nw 0 0 0 0 15390 654 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_660_248#" 4401 15457.7 660 248 nw 0 0 0 0 15390 654 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_330_248#" 4401 15457.7 330 248 nw 0 0 0 0 15390 654 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_248#" 4401 15457.7 0 248 nw 0 0 0 0 15390 654 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_990_418#" 1141 4007.56 990 418 nw 0 0 0 0 3990 254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_660_418#" 1141 4007.56 660 418 nw 0 0 0 0 3990 254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_330_418#" 1141 4007.56 330 418 nw 0 0 0 0 3990 254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_0_418#" 1141 4007.56 0 418 nw 0 0 0 0 3990 254 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+cap "vdd" "bt0" 150.725
+cap "gnd" "af0" 96.1146
+cap "m2_689_409#" "w_660_248#" 555.987
+cap "vdd" "m2_1019_409#" 96.1146
+cap "af1" "bt1" 215.782
+cap "m2_159_69#" "ck" 103.972
+cap "bt0" "at0" 375.052
+cap "pt3" "m2_1069_239#" 13.4229
+cap "m2_489_69#" "k1" 13.4229
+cap "vdd" "bt2" 150.725
+cap "gnd" "af2" 96.1146
+cap "bf2" "w_660_78#" 555.987
+cap "m2_1149_69#" "k3" 13.4229
+cap "bf1" "af1" 564.327
+cap "w_0_78#" "ck" 1270.83
+cap "af1" "ck" 163.831
+cap "m2_489_69#" "af1" 4.47429
+cap "bf2" "af2" 564.327
+cap "pt2" "at2" 104.486
+cap "pf3" "m2_1019_409#" 99.4473
+cap "m2_1029_69#" "at3" 4.47429
+cap "bt3" "ck" 122.858
+cap "at1" "af1" 282.889
+cap "m2_409_239#" "pt1" 13.4229
+cap "af0" "bf0" 564.327
+cap "vdd" "bt1" 150.725
+cap "gnd" "af1" 96.1146
+cap "vdd" "at2" 150.725
+cap "ck" "bf3" 85.8959
+cap "af1" "w_330_78#" 555.987
+cap "w_0_248#" "m2_29_409#" 555.987
+cap "gnd" "bt3" 141.236
+cap "af3" "bt3" 215.782
+cap "vdd" "bf1" 150.725
+cap "w_0_78#" "m2_39_69#" 381.56
+cap "vdd" "ck" 851.244
+cap "at3" "ck" 118.975
+cap "vdd" "w_0_248#" 1066.16
+cap "m2_819_69#" "ck" 103.972
+cap "vdd" "w_660_418#" 275.224
+cap "at0" "ck" 200.173
+cap "w_660_78#" "af2" 555.987
+cap "vdd" "at1" 150.725
+cap "m2_369_69#" "g1" 13.4229
+cap "gnd" "bf3" 96.1146
+cap "af0" "m2_159_69#" 4.47429
+cap "af3" "bf3" 564.327
+cap "bt0" "ck" 450.025
+cap "at2" "bt2" 375.052
+cap "m2_359_409#" "w_330_248#" 555.987
+cap "w_0_78#" "bf0" 555.987
+cap "vdd" "gnd" 2463.38
+cap "w_990_78#" "bt3" 555.987
+cap "vdd" "af3" 96.1146
+cap "gnd" "at3" 202.552
+cap "w_990_248#" "m2_1069_239#" 381.56
+cap "pf0" "m2_29_409#" 99.4473
+cap "vdd" "m2_359_409#" 96.1146
+cap "at3" "af3" 282.889
+cap "w_0_78#" "af0" 555.987
+cap "m2_39_69#" "g0" 13.4229
+cap "vdd" "bf2" 150.725
+cap "gnd" "at0" 202.552
+cap "vdd" "w_660_248#" 1066.16
+cap "vdd" "w_330_78#" 1101.05
+cap "bt2" "ck" 276.47
+cap "m2_819_69#" "k2" 13.4229
+cap "gnd" "bt0" 141.236
+cap "at2" "m2_699_69#" 4.47429
+cap "m2_739_239#" "w_660_248#" 381.56
+cap "w_990_78#" "bf3" 555.987
+cap "m2_1149_69#" "af3" 4.47429
+cap "pt0" "at0" 104.486
+cap "m2_39_69#" "at0" 4.47429
+cap "m2_1029_69#" "ck" 82.3122
+cap "w_990_78#" "vdd" 949.177
+cap "ck" "m2_699_69#" 82.3122
+cap "w_990_78#" "at3" 555.987
+cap "gnd" "bt2" 141.236
+cap "bf1" "bt1" 418.912
+cap "w_0_78#" "m2_159_69#" 381.56
+cap "pt3" "at3" 104.486
+cap "vdd" "m2_689_409#" 96.1146
+cap "vdd" "bf0" 150.725
+cap "bt1" "ck" 276.47
+cap "at2" "ck" 200.173
+cap "bf2" "bt2" 418.912
+cap "vdd" "af0" 150.725
+cap "w_990_78#" "m2_1149_69#" 381.56
+cap "bf0" "at0" 83.286
+cap "at1" "bt1" 375.052
+cap "bf1" "ck" 208.076
+cap "vdd" "w_660_78#" 1101.05
+cap "bt0" "bf0" 418.912
+cap "af0" "at0" 282.889
+cap "m2_489_69#" "ck" 103.972
+cap "af0" "bt0" 215.782
+cap "gnd" "bt1" 141.236
+cap "w_660_78#" "m2_819_69#" 381.56
+cap "vdd" "af2" 150.725
+cap "gnd" "at2" 202.552
+cap "bf1" "at1" 83.286
+cap "at1" "pt1" 104.486
+cap "at1" "ck" 200.173
+cap "af2" "m2_819_69#" 4.47429
+cap "bt1" "w_330_78#" 555.987
+cap "bf2" "at2" 83.286
+cap "gnd" "bf1" 96.1146
+cap "w_990_78#" "m2_1029_69#" 381.56
+cap "gnd" "ck" 757.241
+cap "af3" "ck" 41.6502
+cap "bf1" "w_330_78#" 555.987
+cap "bf2" "ck" 208.076
+cap "m2_79_239#" "w_0_248#" 381.56
+cap "m2_369_69#" "ck" 82.3122
+cap "w_660_78#" "bt2" 555.987
+cap "w_330_78#" "ck" 790.413
+cap "vdd" "w_0_78#" 1164.26
+cap "vdd" "af1" 150.725
+cap "gnd" "at1" 202.552
+cap "pf1" "m2_359_409#" 99.4473
+cap "m2_489_69#" "w_330_78#" 381.56
+cap "bt3" "bf3" 418.912
+cap "m2_39_69#" "ck" 82.3122
+cap "af2" "bt2" 215.782
+cap "m2_409_239#" "w_330_248#" 381.56
+cap "m2_1029_69#" "g3" 13.4229
+cap "ck" "m2_1069_239#" 129.47
+cap "w_0_78#" "at0" 555.987
+cap "m2_369_69#" "at1" 4.47429
+cap "at1" "w_330_78#" 555.987
+cap "vdd" "bt3" 96.1146
+cap "gnd" "af3" 96.1146
+cap "vdd" "w_0_418#" 275.224
+cap "at3" "bt3" 375.052
+cap "m2_699_69#" "g2" 13.4229
+cap "w_0_78#" "bt0" 555.987
+cap "w_990_78#" "ck" 239.706
+cap "w_660_78#" "m2_699_69#" 381.56
+cap "gnd" "bf2" 96.1146
+cap "vdd" "w_990_248#" 1066.16
+cap "pt3" "ck" 194.746
+cap "vdd" "m2_29_409#" 96.1146
+cap "bf0" "ck" 252.819
+cap "w_660_78#" "at2" 555.987
+cap "m2_739_239#" "pt2" 13.4229
+cap "pf2" "m2_689_409#" 99.4473
+cap "m2_79_239#" "pt0" 13.4229
+cap "m2_369_69#" "w_330_78#" 381.56
+cap "vdd" "bf3" 96.1146
+cap "vdd" "w_330_248#" 1066.16
+cap "at3" "bf3" 83.286
+cap "af0" "ck" 163.831
+cap "m2_159_69#" "k0" 13.4229
+cap "at2" "af2" 282.889
+cap "w_990_78#" "af3" 555.987
+cap "vdd" "at3" 96.1146
+cap "w_990_248#" "m2_1019_409#" 555.987
+cap "vdd" "w_990_418#" 275.224
+cap "w_660_78#" "ck" 790.413
+cap "vdd" "at0" 150.725
+cap "gnd" "bf0" 96.1146
+cap "vdd" "w_330_418#" 275.224
+cap "af2" "ck" 163.831
+subcap "g0" -160.515
+subcap "m2_39_69#" -84.0327
+subcap "bt0" -1596.35
+subcap "at0" -886.789
+subcap "ck" -6882.67
+subcap "gnd" -29746.7
+subcap "w_0_78#" -12946.7
+cap "dand2_0/A1" "keep_0/A1" 0.928
+cap "w_0_78#" "dand2_0/A2" -64.7946
+cap "dand2_0/vdd" "dand2_0/A1" 47.7908
+cap "dand2_0/Y" "dand2_0/A2" 152.154
+cap "dand2_0/Y" "keep_0/A1" 11.1994
+cap "w_0_78#" "dand2_0/A3" -21.8034
+cap "w_0_78#" "dand2_0/A1" -93.6903
+cap "dand2_0/Y" "dand2_0/A3" 69.6821
+cap "dand2_0/A1" "dand2_0/Y" 174.442
+cap "dand2_0/A2" "dand2_0/A3" -5.96571
+cap "dand2_0/A1" "dand2_0/A2" -5.96571
+cap "w_0_78#" "dand2_0/Y" -113.775
+subcap "k0" -323.373
+subcap "m2_159_69#" -189.625
+subcap "af0" -1582.45
+subcap "bf0" -1720.25
+cap "dand2_1/A2" "dand2_1/A1" -5.96571
+cap "keep_1/vdd" "dand2_1/A1" -3.24
+cap "w_0_78#" "dand2_1/A1" -44.3645
+cap "dand2_1/Y" "dand2_1/A3" 69.6821
+cap "dand2_1/A2" "dand2_1/Y" 152.154
+cap "dand2_1/A2" "dand2_1/A3" -5.96571
+cap "dand2_1/A1" "invd_0/Y" 46.7208
+cap "dand2_1/Y" "keep_1/A1" 6.46286
+cap "w_0_78#" "keep_0/Y" -16.5834
+cap "w_0_78#" "dand2_1/A3" -21.8034
+cap "dand2_1/A1" "dand2_1/Y" 132.322
+cap "keep_0/Y" "dand2_1/A1" -45.7406
+cap "w_0_78#" "dand2_1/A2" -64.7946
+cap "keep_0/Y" "invd_0/Y" 37.1837
+cap "keep_1/Y" "ck" 67.6594
+cap "keep_1/Y" "keep_1/A1" 44.9031
+cap "ck" "keep_1/A1" 50.4328
+cap "keep_1/Y" "w_0_78#" -130.359
+cap "ck" "w_0_78#" -12.365
+cap "keep_1/vdd" "ck" 30.4536
+subcap "m2_369_69#" -235.54
+subcap "bt1" -1596.35
+subcap "at1" -886.789
+subcap "w_330_78#" -13248
+cap "dand2_2/A1" "dand2_2/Y" 132.322
+cap "dand2_2/A2" "dand2_2/Y" 152.154
+cap "dand2_2/A3" "dand2_2/Y" 69.6821
+cap "dand2_2/A2" "dand2_2/A1" -5.96571
+cap "dand2_2/A2" "w_330_78#" -64.7946
+cap "dand2_2/A1" "w_330_78#" -40.0125
+cap "dand2_2/A2" "dand2_2/A3" -5.96571
+cap "dand2_2/A3" "w_330_78#" -21.8034
+subcap "af1" -1848.65
+subcap "bf1" -1720.25
+cap "dand2_3/A2" "w_330_78#" -64.7946
+cap "dand2_3/A1" "dand2_3/Y" 76.3344
+cap "dand2_2/Y" "keep_4/A1" 48.3831
+cap "dand2_3/Y" "dand2_3/A2" 152.154
+cap "dand2_3/A1" "keep_4/A1" 47.6488
+cap "dand2_3/A2" "dand2_3/A3" -2.98286
+cap "dand2_3/A1" "dand2_2/Y" 67.6594
+cap "dand2_2/Y" "w_330_78#" -130.359
+cap "dand2_3/A1" "dand2_3/A2" -5.96571
+cap "dand2_3/A1" "w_330_78#" -46.7995
+subcap "af1" -1626.37
+subcap "bf1" -2236.44
+cap "dand2_3/Y" "dand2_3/A3" 69.6821
+cap "ck" "w_330_78#" -14.781
+cap "dand2_3/Y" "w_330_78#" -130.359
+cap "dand2_3/A3" "w_330_78#" -21.8034
+cap "ck" "keep_5/vdd" 30.4536
+cap "ck" "keep_5/A1" 50.4328
+cap "dand2_3/Y" "keep_5/A1" 48.3831
+cap "dand2_3/A2" "dand2_3/A3" -2.98286
+cap "ck" "dand2_3/Y" 65.3266
+subcap "bt2" -1862.55
+subcap "w_660_78#" -13549.4
+cap "w_660_78#" "dand2_4/A1" -35.4825
+cap "dand2_4/A2" "dand2_4/A1" -2.98286
+cap "dand2_4/A1" "dand2_4/Y" 26.9406
+cap "dand2_4/A2" "dand2_4/Y" -10.08
+subcap "bt2" -1640.27
+subcap "at2" -886.789
+cap "dand2_4/A3" "w_660_78#" -21.8034
+cap "dand2_4/Y" "keep_8/A1" 48.3831
+cap "dand2_4/A1" "keep_8/A1" 47.6488
+cap "dand2_4/A3" "dand2_4/Y" 69.6821
+cap "w_660_78#" "dand2_4/Y" -130.359
+cap "w_660_78#" "dand2_4/A1" -13.733
+cap "dand2_4/A2" "dand2_4/A3" -5.96571
+cap "dand2_4/A2" "w_660_78#" -64.7946
+cap "dand2_4/A1" "dand2_4/Y" 150.36
+cap "dand2_4/A2" "dand2_4/Y" 152.154
+cap "dand2_4/A2" "dand2_4/A1" -2.98286
+subcap "k2" -145.293
+subcap "m2_819_69#" -5.711
+subcap "af2" -1582.45
+subcap "bf2" -1720.25
+cap "dand2_5/A2" "dand2_5/A3" -5.96571
+cap "dand2_5/A2" "w_660_78#" -64.7946
+cap "w_660_78#" "dand2_5/A1" -48.3275
+cap "dand2_5/Y" "dand2_5/A1" 197.235
+cap "keep_9/vdd" "dand2_5/A1" 30.4536
+cap "dand2_5/A2" "dand2_5/Y" 152.154
+cap "dand2_5/Y" "keep_9/A1" 8.07283
+cap "dand2_5/A2" "dand2_5/A1" -5.96571
+cap "w_660_78#" "dand2_5/A3" -21.8034
+cap "keep_9/A1" "dand2_5/A1" 3.712
+cap "dand2_5/Y" "dand2_5/A3" 69.6821
+cap "dand2_5/Y" "w_660_78#" -130.359
+cap "ck" "w_660_78#" -4.05
+cap "ck" "invd_7/A1" 2.746
+cap "invd_7/A1" "invd_7/Y" -5.04969
+cap "ck" "invd_7/Y" 46.7208
+subcap "g3" -152.736
+subcap "m2_1029_69#" -44.0541
+subcap "bt3" -1601.85
+subcap "at3" -889.123
+subcap "w_990_78#" -12846.3
+cap "dand2_6/A1" "dand2_6/Y" 197.235
+cap "keep_12/A1" "dand2_6/A1" 0.928
+cap "dand2_6/A3" "w_990_78#" -21.8034
+cap "dand2_6/Y" "dand2_6/A2" 152.154
+cap "w_990_78#" "dand2_6/A1" -45.1655
+cap "dand2_6/A3" "dand2_6/A2" -5.96571
+cap "keep_12/A1" "dand2_6/Y" 11.1994
+cap "w_990_78#" "dand2_6/A2" -64.7946
+cap "dand2_6/A3" "dand2_6/Y" 69.6821
+cap "dand2_6/A1" "dand2_6/A2" -5.96571
+cap "w_990_78#" "dand2_6/Y" -130.359
+subcap "k3" -168.294
+subcap "m2_1149_69#" -189.625
+subcap "af3" -1584.79
+subcap "bf3" -1722.59
+cap "dand2_7/A2" "dand2_7/Y" 152.154
+cap "dand2_7/A1" "keep_12/Y" 2.746
+cap "dand2_7/A3" "dand2_7/A2" -5.96571
+cap "dand2_7/A2" "w_990_78#" -64.7946
+cap "invd_9/Y" "keep_12/Y" 37.1837
+cap "dand2_7/A1" "w_990_78#" -37.5255
+cap "keep_13/Y" "dand2_7/Y" 43.0173
+cap "dand2_7/A2" "dand2_7/A1" -5.96571
+cap "dand2_7/A3" "dand2_7/Y" 69.6821
+cap "invd_9/Y" "dand2_7/A1" 46.7208
+cap "keep_13/A1" "dand2_7/Y" 11.1994
+cap "dand2_7/Y" "w_990_78#" -54.5085
+cap "dand2_7/A3" "w_990_78#" -21.8034
+subcap "k3" -307.478
+cap "w_990_78#" "keep_13/Y" -75.8502
+cap "keep_13/A1" "keep_13/Y" 37.1837
+subcap "vdd" -11845.4
+cap "bt0" "dao22_0/A2" 1.392
+cap "at0" "dao22_0/a_14_18#" 62.241
+cap "at0" "dand2_0/vdd" 1.13687e-13
+cap "dand2_0/vdd" "ck" 70.1644
+cap "dao22_0/gnd" "ck" 75.8808
+cap "ck" "dao22_0/A1" 1.392
+cap "bt0" "dao22_0/a_14_18#" 125.509
+cap "bt0" "dand2_0/vdd" -107.478
+cap "bt0" "dand2_0/Y" 212.634
+cap "dand2_0/vdd" "dao22_0/gnd" 2.84217e-14
+cap "dand2_0/A1" "ck" 17.388
+cap "keep_0/vdd" "af0" 8.52651e-14
+cap "invdx_0/A1" "af0" 2.268
+cap "bf0" "dao22_0/gnd" -1.42109e-14
+cap "keep_0/vdd" "ck" 7.212
+cap "keep_0/vdd" "vdd" 112.957
+cap "ck" "keep_1/A1" -2.44
+cap "bf0" "dand2_1/Y" 212.634
+cap "dao22_0/gnd" "af0" -1.42109e-14
+cap "keep_0/vdd" "bf0" -107.478
+cap "keep_1/A1" "ck" 4.306
+cap "dao22_1/a_14_18#" "bt0" 11.565
+cap "ck" "invdx_0/gnd" -1.42109e-14
+cap "keep_1/vdd" "vdd" 5.1408
+cap "ck" "keep_1/vdd" 120.827
+cap "at1" "dand2_2/vdd" 8.52651e-14
+cap "bt1" "dao22_2/a_14_18#" 118.984
+cap "bt1" "dand2_2/vdd" -107.478
+cap "bt1" "dand2_2/Y" 212.634
+cap "bt1" "dao22_2/A2" 1.392
+cap "at1" "dao22_2/a_14_18#" 62.241
+cap "dand2_2/vdd" "bf1" -107.478
+cap "bf1" "dao22_2/gnd" -1.42109e-14
+cap "dao22_2/a_14_18#" "bt1" 6.525
+cap "bf1" "dand2_3/Y" 212.634
+cap "dand2_2/vdd" "vdd" 132.062
+cap "ck" "dand2_3/vdd" 174.479
+cap "invdx_1/gnd" "ck" -1.42109e-14
+cap "ck" "keep_5/A1" 4.306
+cap "invdx_1/A1" "af1" 2.268
+cap "vdd" "dand2_3/vdd" 72.1764
+cap "af1" "dand2_3/vdd" 1.13687e-13
+cap "invdx_1/gnd" "af1" -1.42109e-14
+cap "dao22_3/a_14_18#" "bt1" 11.565
+cap "dao22_4/gnd" "bt2" -33.12
+cap "dand2_4/Y" "bt2" -5.04
+cap "dao22_4/a_14_18#" "bt2" -11.22
+cap "dao22_4/a_14_18#" "at2" 62.241
+cap "dao22_4/A2" "bt2" 1.392
+cap "dand2_4/vdd" "at2" -1.42109e-13
+cap "bt2" "dand2_4/Y" 212.634
+cap "dao22_4/gnd" "bt2" -8.28
+cap "dao22_4/a_14_18#" "bt2" 123.769
+cap "dand2_4/vdd" "bt2" -107.478
+cap "dand2_4/vdd" "vdd" 88.0416
+cap "bf2" "dand2_5/Y" 212.634
+cap "ck" "keep_9/A1" 4.306
+cap "invd_6/vdd" "af2" 8.52651e-14
+cap "invd_6/vdd" "ck" 174.479
+cap "bf2" "keep_10/gnd" -1.42109e-14
+cap "af2" "invdx_2/A1" 2.268
+cap "invd_6/vdd" "bf2" -107.478
+cap "af2" "keep_10/gnd" -1.42109e-14
+cap "dao22_5/a_14_18#" "bt2" 11.565
+cap "ck" "keep_10/gnd" -1.42109e-14
+cap "invd_6/vdd" "vdd" 97.092
+cap "invd_7/vdd" "vdd" -23.0148
+cap "dao22_6/a_14_18#" "bt3" 125.509
+cap "dao22_6/gnd" "dand2_6/vdd" 2.84217e-14
+cap "dand2_6/vdd" "at3" -1.13687e-13
+cap "bt3" "dao22_6/A2" 1.392
+cap "dao22_6/a_14_18#" "at3" 62.241
+cap "dand2_6/vdd" "bt3" -107.478
+cap "dand2_6/Y" "bt3" 212.634
+cap "keep_12/vdd" "bf3" -107.478
+cap "dao22_6/gnd" "af3" -1.42109e-14
+cap "dand2_7/Y" "bf3" 212.634
+cap "keep_12/vdd" "af3" -1.42109e-13
+cap "dao22_6/gnd" "bf3" -1.42109e-14
+cap "invdx_3/A1" "af3" 2.268
+cap "dao22_7/a_14_18#" "bt3" 11.565
+subcap "m2_79_239#" -536.895
+subcap "w_0_248#" -12283.8
+cap "dao22_0/Y" "dao22_0/A2" 57.5988
+cap "dao22_0/A2" "dao22_0/A4" 2.746
+cap "dao22_0/a_24_18#" "dao22_0/A2" 6.216
+cap "dao22_0/A5" "dao22_0/A2" 5.26
+cap "dao22_0/Y" "dao22_0/A4" 7.32
+cap "dao22_0/a_54_18#" "dao22_0/A2" 3.885
+cap "dao22_0/A5" "dao22_0/Y" 57.5988
+cap "dao22_0/A2" "dao22_0/A3" -3.21971
+cap "dao22_0/A1" "dao22_0/gnd" 300.843
+cap "dao22_0/Y" "dao22_0/A3" 161.355
+cap "dao22_0/A5" "dao22_0/A4" -1.16971
+cap "dao22_0/a_54_18#" "dao22_0/A4" 2.73
+cap "dao22_0/A5" "dao22_0/a_24_18#" 6.216
+cap "dao22_0/A3" "dao22_0/A4" 2.05
+cap "dao22_0/A5" "dao22_0/a_54_18#" 25.059
+cap "dao22_0/a_14_18#" "dao22_0/A2" 246.695
+cap "dao22_0/A5" "dao22_0/A3" 4.796
+cap "dao22_0/a_14_18#" "dao22_0/A4" 34.8528
+cap "dao22_0/A2" "dao22_0/A1" -5.96571
+cap "dao22_0/A5" "dao22_0/a_14_18#" 85.7154
+cap "af0" "keep_2/A1" 110.809
+cap "keep_2/A1" "bt0" 83.8944
+cap "dao22_0/Y" "keep_2/A1" 164.198
+cap "at0" "keep_2/A1" 93.4416
+cap "af0" "dao22_0/Y" 25.293
+cap "bf0" "keep_2/A1" 283.771
+cap "dao22_0/Y" "bt0" 4.796
+cap "w_0_248#" "keep_2/A1" 5.68434e-14
+cap "bt0" "invdx_0/gnd" 49.8288
+cap "at0" "dao22_0/Y" 5.492
+cap "bf0" "dao22_0/Y" 4.796
+cap "w_0_248#" "dao22_0/Y" -130.359
+cap "bf0" "invdx_0/gnd" 49.8288
+cap "dao22_1/A4" "dao22_1/Y" 58.8078
+cap "dao22_1/A1" "dao22_1/Y" 46.7208
+cap "dao22_1/A3" "dao22_1/A4" 2.746
+cap "dao22_1/a_14_18#" "dao22_1/A2" 334.083
+cap "dao22_1/A5" "dao22_1/A2" 2.05
+cap "dao22_1/A3" "dao22_1/A1" 23.4638
+cap "dao22_1/gnd" "dao22_1/A2" 23.142
+cap "dao22_1/A4" "dao22_1/a_14_18#" 21.5526
+cap "dao22_1/A5" "dao22_1/a_24_18#" 6.216
+cap "dao22_1/A4" "dao22_1/A5" -3.21971
+cap "dao22_1/A4" "dao22_1/gnd" 20.4606
+cap "dao22_1/A1" "dao22_1/A5" 23.4638
+cap "dao22_1/A1" "dao22_1/gnd" 289.586
+cap "w_0_248#" "dao22_1/Y" -21.8034
+cap "dao22_1/A5" "dao22_1/Y" 57.5988
+cap "dao22_1/A3" "dao22_1/A5" 2.746
+cap "dao22_1/A5" "dao22_1/a_54_18#" 19.107
+cap "dao22_1/A5" "dao22_1/a_14_18#" 31.7346
+cap "dao22_1/gnd" "dao22_1/A5" 30.1806
+cap "dao22_1/A4" "dao22_1/A2" 2.05
+cap "dao22_1/A1" "dao22_1/A2" 17.4981
+cap "dao22_1/A4" "dao22_1/a_24_18#" 4.368
+cap "dao22_1/A4" "dao22_1/A1" 23.4638
+cap "dao22_1/A3" "dao22_1/A2" -3.91571
+subcap "w_330_248#" -13489.1
+cap "dao22_2/a_24_18#" "bt1" 6.216
+cap "dao22_2/A2" "dao22_2/a_24_18#" 6.216
+cap "bt1" "dao22_2/a_14_18#" 30.9156
+cap "dao22_2/A2" "dao22_2/a_14_18#" 198.42
+cap "dao22_2/A1" "dao22_2/A2" -5.96571
+cap "dao22_2/Y" "bt1" 55.2678
+cap "dao22_2/Y" "dao22_2/A3" 161.355
+cap "bt1" "dao22_2/A3" 2.746
+cap "dao22_2/A2" "bt1" 3.21
+cap "dao22_2/A2" "dao22_2/Y" 55.2678
+cap "dao22_2/A2" "dao22_2/A3" -3.21971
+cap "dao22_2/A4" "dao22_2/Y" 3.651
+subcap "pt1" -160.344
+subcap "m2_409_239#" -213.429
+cap "dao22_2/Y" "dao22_2/A4" -3.368
+cap "dao22_2/A4" "invdx_1/Y" 47.3278
+cap "invdx_1/Y" "dao22_2/A5" 35.6196
+cap "at1" "invdx_1/Y" 46.7208
+cap "bf1" "dao22_2/A4" 2.746
+cap "bf1" "dao22_2/A5" 2.05
+cap "dao22_2/a_14_18#" "dao22_2/A4" 34.8528
+cap "dao22_2/a_14_18#" "dao22_2/A5" 54.7998
+cap "bf1" "dao22_2/a_54_18#" 3.885
+cap "dao22_2/Y" "bf1" 0.252
+cap "dao22_2/A4" "dao22_2/A5" -1.16971
+cap "dao22_2/Y" "invdx_1/Y" 74.1564
+cap "at1" "dao22_2/A4" 2.05
+cap "at1" "dao22_2/A5" 2.05
+cap "dao22_2/Y" "keep_6/A1" 8.07283
+cap "keep_6/A1" "invdx_1/Y" 46.7208
+cap "bf1" "invdx_1/Y" 235.496
+cap "dao22_2/A4" "dao22_2/a_54_18#" 2.73
+cap "dao22_2/A5" "dao22_2/a_54_18#" 25.059
+cap "dao22_2/Y" "dao22_2/A4" 3.062
+cap "dao22_2/Y" "dao22_2/A5" 0.252
+cap "dao22_2/a_14_18#" "bf1" 48.2748
+cap "dao22_2/Y" "w_330_248#" -130.359
+cap "dao22_3/A4" "invdx_1/Y" 46.7208
+cap "dao22_3/A3" "dao22_3/A1" 23.4638
+cap "invdx_1/Y" "dao22_3/A2" -2.079
+cap "dao22_3/A1" "dao22_3/gnd" 289.586
+cap "dao22_3/A4" "dao22_3/A5" -3.21971
+cap "dao22_3/A4" "dao22_3/a_24_18#" 4.368
+cap "dao22_3/A5" "dao22_3/a_14_18#" 31.7346
+cap "dao22_3/A5" "dao22_3/a_54_18#" 19.107
+cap "dao22_3/a_14_18#" "dao22_3/A2" 334.083
+cap "dao22_3/A5" "dao22_3/Y" 57.5988
+cap "dao22_3/A4" "dao22_3/A2" 2.05
+cap "invdx_1/A1" "invdx_1/Y" 36.6083
+cap "dao22_3/A3" "dao22_3/A4" 2.746
+cap "dao22_3/A4" "dao22_3/gnd" 20.4606
+cap "dao22_3/A5" "invdx_1/gnd" 49.8288
+cap "invdx_1/gnd" "dao22_3/A2" 49.8288
+cap "invdx_1/A1" "dao22_3/A5" 4.796
+cap "invdx_1/A1" "dao22_3/A2" 4.796
+cap "w_330_248#" "invdx_1/vdd" 7.10543e-15
+cap "dao22_3/A5" "invdx_1/Y" 48.2748
+cap "dao22_3/A4" "dao22_3/A1" 23.4638
+cap "invdx_1/A1" "dao22_3/A3" 5.492
+cap "invdx_1/Y" "dao22_3/A2" 48.2748
+cap "dao22_3/A1" "dao22_3/Y" 46.7208
+cap "dao22_3/A4" "invdx_1/Y" 16.76
+cap "dao22_3/A3" "invdx_1/Y" 46.7208
+cap "dao22_3/A5" "dao22_3/a_24_18#" 6.216
+cap "dao22_3/A5" "dao22_3/A2" 2.05
+cap "dao22_3/A3" "dao22_3/A5" 2.746
+cap "dao22_3/A4" "dao22_3/a_14_18#" 21.5526
+cap "dao22_3/A5" "dao22_3/gnd" 30.1806
+cap "dao22_3/gnd" "dao22_3/A2" 23.142
+cap "dao22_3/A4" "dao22_3/Y" 58.8078
+cap "dao22_3/A3" "dao22_3/A2" -3.91571
+cap "w_330_248#" "invdx_1/A1" -2.84217e-14
+cap "dao22_3/A5" "dao22_3/A1" 23.4638
+cap "invdx_1/A1" "dao22_3/A4" 25.293
+cap "dao22_3/A1" "dao22_3/A2" 17.4981
+subcap "w_660_248#" -14694.4
+cap "dao22_4/A2" "dao22_4/A1" -2.98286
+cap "bt2" "dao22_4/a_14_18#" -6.48
+cap "dao22_4/A2" "dao22_4/a_14_18#" 46.1385
+cap "dao22_3/Y" "w_330_248#" -21.8034
+subcap "pt2" -180.233
+subcap "m2_739_239#" -225.451
+cap "dao22_4/A3" "dao22_4/Y" 161.355
+cap "dao22_4/A4" "dao22_4/a_54_18#" 2.73
+cap "dao22_4/A2" "dao22_4/Y" 57.5988
+cap "dao22_4/a_14_18#" "dao22_4/A5" 85.7154
+cap "dao22_4/a_24_18#" "dao22_4/A5" 6.216
+cap "dao22_4/A4" "dao22_4/Y" 7.32
+cap "dao22_4/A3" "dao22_4/A5" 4.796
+cap "dao22_4/A2" "dao22_4/A1" -2.98286
+cap "dao22_4/A2" "dao22_4/a_14_18#" 153.51
+cap "dao22_4/A2" "dao22_4/A5" 5.26
+cap "dao22_4/A2" "dao22_4/a_24_18#" 6.216
+cap "keep_10/A1" "dao22_4/Y" 11.1994
+cap "dao22_4/A2" "dao22_4/A3" -3.21971
+cap "dao22_4/A4" "dao22_4/a_14_18#" 34.8528
+cap "dao22_4/A4" "dao22_4/A5" -1.16971
+cap "w_660_248#" "dao22_4/Y" -113.775
+cap "dao22_4/A3" "dao22_4/A4" 2.05
+cap "dao22_4/a_54_18#" "dao22_4/A5" 25.059
+cap "dao22_4/A2" "dao22_4/A4" 2.746
+cap "dao22_4/A2" "dao22_4/a_54_18#" 3.885
+cap "dao22_4/Y" "dao22_4/A5" 57.5988
+cap "bf2" "invdx_2/Y" 283.771
+cap "bf2" "dao22_5/Y" 28.4946
+cap "dao22_5/gnd" "dao22_5/A1" 289.586
+cap "dao22_5/A3" "invdx_2/Y" 93.4416
+cap "bf2" "dao22_5/a_14_18#" 31.7346
+cap "bf2" "dao22_5/A1" 2.05
+cap "bf2" "keep_10/Y" 4.796
+cap "dao22_5/A3" "dao22_5/A1" 23.4638
+cap "af2" "dao22_5/gnd" 20.4606
+cap "bf2" "invdx_2/gnd" 49.8288
+cap "invdx_2/vdd" "w_660_248#" 7.10543e-15
+cap "dao22_5/A3" "keep_10/Y" 5.492
+cap "dao22_5/gnd" "dao22_5/A2" 23.142
+cap "bf2" "dao22_5/A2" 2.05
+cap "w_660_248#" "keep_10/Y" -16.5834
+cap "dao22_5/a_24_18#" "af2" 4.368
+cap "af2" "dao22_5/A3" 2.746
+cap "dao22_5/A3" "dao22_5/A2" -3.91571
+cap "keep_10/Y" "invdx_2/Y" 152.998
+cap "dao22_5/Y" "dao22_5/A1" 26.9406
+cap "af2" "invdx_2/Y" 110.809
+cap "af2" "dao22_5/Y" 28.0326
+cap "dao22_5/A2" "invdx_2/Y" 83.8944
+cap "af2" "dao22_5/a_14_18#" 21.5526
+cap "bf2" "dao22_5/gnd" 30.1806
+cap "af2" "dao22_5/A1" 2.05
+cap "dao22_5/a_14_18#" "dao22_5/A2" 334.083
+cap "af2" "keep_10/Y" 25.293
+cap "dao22_5/A2" "dao22_5/A1" 17.4981
+cap "dao22_5/A2" "keep_10/Y" 4.796
+cap "dao22_5/a_24_18#" "bf2" 6.216
+cap "bf2" "dao22_5/A3" 2.746
+cap "invdx_2/gnd" "dao22_5/A2" 49.8288
+cap "af2" "dao22_5/A2" 2.05
+cap "ck" "dao22_5/A5" 21.4138
+cap "dao22_5/A4" "dao22_5/A5" -3.21971
+cap "dao22_5/A5" "dao22_5/Y" -15.0948
+cap "ck" "dao22_5/A4" 21.4138
+cap "ck" "dao22_5/Y" -32.0598
+cap "dao22_5/Y" "w_660_248#" -21.8034
+cap "dao22_5/A4" "dao22_5/Y" -13.4238
+cap "dao22_5/A5" "dao22_5/a_54_18#" 19.107
+subcap "m2_1069_239#" -382.077
+subcap "w_990_248#" -11882.1
+cap "dao22_6/A4" "dao22_6/a_54_18#" 2.73
+cap "dao22_6/A1" "dao22_6/A2" 45.5611
+cap "dao22_6/A3" "dao22_6/A2" -3.21971
+cap "dao22_6/A1" "dao22_6/A4" 51.5268
+cap "dao22_6/a_14_18#" "dao22_6/A2" 246.695
+cap "dao22_6/A4" "dao22_6/A3" 2.05
+cap "dao22_6/A5" "dao22_6/a_54_18#" 25.059
+cap "dao22_6/A4" "dao22_6/a_14_18#" 34.8528
+cap "dao22_6/A4" "dao22_6/A2" 2.746
+cap "dao22_6/A1" "dao22_6/A5" 51.5268
+cap "dao22_6/A5" "dao22_6/A3" 4.796
+cap "dao22_6/a_14_18#" "dao22_6/A5" 85.7154
+cap "dao22_6/A5" "dao22_6/A2" 5.26
+cap "dao22_6/A4" "dao22_6/A5" -1.16971
+cap "dao22_6/A1" "dao22_6/Y" 114.205
+cap "dao22_6/A3" "dao22_6/Y" 161.355
+cap "dao22_6/Y" "dao22_6/A2" 57.5988
+cap "dao22_6/A2" "dao22_6/a_24_18#" 6.216
+cap "dao22_6/A4" "dao22_6/Y" 7.32
+cap "dao22_6/A2" "dao22_6/a_54_18#" 3.885
+cap "dao22_6/A5" "dao22_6/Y" 57.5988
+cap "dao22_6/A5" "dao22_6/a_24_18#" 6.216
+cap "dao22_6/A1" "dao22_6/A3" 51.5268
+cap "bf3" "invdx_3/gnd" 49.8288
+cap "bt3" "dao22_6/Y" 4.796
+cap "keep_14/A1" "at3" 93.4416
+cap "keep_14/A1" "dao22_6/Y" 164.198
+cap "dao22_7/gnd" "af3" 17.2206
+cap "bf3" "dao22_6/Y" 4.796
+cap "w_990_248#" "keep_14/vdd" -2.84217e-14
+cap "dao22_7/A1" "dao22_6/Y" 192.284
+cap "keep_14/A1" "af3" 110.809
+cap "bt3" "dao22_7/gnd" 26.9406
+cap "w_990_248#" "keep_14/A1" 5.68434e-14
+cap "bf3" "dao22_7/gnd" 26.9406
+cap "keep_14/A1" "bt3" 83.8944
+cap "at3" "dao22_6/Y" 5.492
+cap "keep_14/A1" "bf3" 283.771
+cap "dao22_7/A1" "keep_14/A1" 147.467
+cap "af3" "dao22_6/Y" 25.293
+cap "w_990_248#" "dao22_6/Y" -130.359
+cap "bt3" "invdx_3/gnd" 49.8288
+cap "dao22_7/A1" "dao22_7/A2" -1.72829
+cap "dao22_7/A4" "dao22_7/A3" 2.746
+cap "dao22_7/A3" "dao22_7/A5" 2.746
+cap "dao22_7/A5" "dao22_7/a_24_18#" 6.216
+cap "dao22_7/A4" "dao22_7/a_24_18#" 4.368
+cap "dao22_7/Y" "dao22_7/A5" 57.5988
+cap "dao22_7/Y" "dao22_7/A4" 58.8078
+cap "dao22_7/A3" "dao22_7/A1" 2.746
+cap "dao22_7/gnd" "dao22_7/A2" -22.8648
+cap "dao22_7/a_14_18#" "dao22_7/A2" 334.083
+cap "dao22_7/A3" "dao22_7/A2" -3.91571
+cap "dao22_7/A4" "dao22_7/A5" -3.21971
+cap "dao22_7/A4" "dao22_7/A1" 2.746
+cap "dao22_7/A5" "dao22_7/A1" 2.746
+cap "dao22_7/gnd" "dao22_7/A4" -26.5668
+cap "dao22_7/gnd" "dao22_7/A5" -22.8648
+cap "dao22_7/Y" "w_990_248#" -21.8034
+cap "dao22_7/A5" "dao22_7/a_54_18#" 19.107
+cap "dao22_7/a_14_18#" "dao22_7/A4" 21.5526
+cap "dao22_7/a_14_18#" "dao22_7/A5" 31.7346
+cap "dao22_7/A5" "dao22_7/A2" 2.05
+cap "dao22_7/A4" "dao22_7/A2" 2.05
+cap "dao22_0/vdd" "keep_3/gnd" 2.84217e-14
+cap "m2_29_409#" "invdx_0/vdd" -4.26326e-14
+cap "m2_359_409#" "dao22_3/vdd" -4.26326e-14
+cap "dao22_5/vdd" "m2_689_409#" -4.26326e-14
+cap "keep_15/gnd" "dao22_6/vdd" 2.84217e-14
+cap "m2_1019_409#" "dao22_7/vdd" -4.26326e-14
+subcap "m2_29_409#" -1189.72
+cap "keep_3/A1" "keep_3/Y" 62.1689
+cap "keep_3/Y" "keep_3/vdd" -7.10543e-14
+subcap "m2_359_409#" -1453.3
+subcap "pf1" -147.12
+subcap "w_330_418#" -293.641
+cap "keep_7/A1" "keep_7/Y" -3.1266
+cap "invd_5/A1" "invd_5/Y" 19.9355
+subcap "pf2" -170.12
+subcap "w_660_418#" -2009.12
+subcap "m2_689_409#" -1184.6
+subcap "pf2" -384.631
+cap "keep_11/Y" "keep_11/A1" 62.1689
+cap "keep_11/Y" "keep_11/vdd" -1.06581e-14
+subcap "m2_1019_409#" -1189.72
+cap "keep_15/A1" "keep_15/Y" 62.1689
+cap "keep_15/Y" "keep_15/vdd" -7.10543e-14
+merge "dao22_7/A1" "dao22_6/A1" -5533.21 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -1044 -1135 5317 -855 0 0 0 0 0 0
+merge "dao22_6/A1" "dao22_5/A1"
+merge "dao22_5/A1" "dao22_4/A1"
+merge "dao22_4/A1" "dao22_3/A1"
+merge "dao22_3/A1" "dao22_2/A1"
+merge "dao22_2/A1" "dao22_1/A1"
+merge "dao22_1/A1" "dao22_0/A1"
+merge "dao22_0/A1" "dand2_7/A1"
+merge "dand2_7/A1" "dand2_6/A1"
+merge "dand2_6/A1" "dand2_5/A1"
+merge "dand2_5/A1" "dand2_4/A1"
+merge "dand2_4/A1" "dand2_3/A1"
+merge "dand2_3/A1" "dand2_2/A1"
+merge "dand2_2/A1" "dand2_1/A1"
+merge "dand2_1/A1" "dand2_0/A1"
+merge "dand2_0/A1" "ck"
+merge "invdx_1/A2" "invdx_1/A1" -375.416 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -69 -60 0 0 0 0 0 0 0 0
+merge "invdx_1/A1" "keep_6/Y"
+merge "keep_6/Y" "dao22_2/Y"
+merge "dao22_2/Y" "m2_409_239#"
+merge "invd_11/gnd" "keep_15/gnd" -16845.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -13595 -6289 -1616 -1142 0 0 0 0 0 0 0 0
+merge "keep_15/gnd" "invd_8/gnd"
+merge "invd_8/gnd" "keep_11/gnd"
+merge "keep_11/gnd" "invd_5/gnd"
+merge "invd_5/gnd" "keep_7/gnd"
+merge "keep_7/gnd" "invd_2/gnd"
+merge "invd_2/gnd" "keep_3/gnd"
+merge "keep_3/gnd" "dao22_7/gnd"
+merge "dao22_7/gnd" "invdx_3/gnd"
+merge "invdx_3/gnd" "keep_14/gnd"
+merge "keep_14/gnd" "dao22_6/gnd"
+merge "dao22_6/gnd" "dao22_5/gnd"
+merge "dao22_5/gnd" "invdx_2/gnd"
+merge "invdx_2/gnd" "keep_10/gnd"
+merge "keep_10/gnd" "dao22_4/gnd"
+merge "dao22_4/gnd" "dao22_3/gnd"
+merge "dao22_3/gnd" "invdx_1/gnd"
+merge "invdx_1/gnd" "keep_6/gnd"
+merge "keep_6/gnd" "dao22_2/gnd"
+merge "dao22_2/gnd" "dao22_1/gnd"
+merge "dao22_1/gnd" "invdx_0/gnd"
+merge "invdx_0/gnd" "keep_2/gnd"
+merge "keep_2/gnd" "dao22_0/gnd"
+merge "dao22_0/gnd" "invd_10/gnd"
+merge "invd_10/gnd" "keep_13/gnd"
+merge "keep_13/gnd" "dand2_7/gnd"
+merge "dand2_7/gnd" "invd_9/gnd"
+merge "invd_9/gnd" "keep_12/gnd"
+merge "keep_12/gnd" "dand2_6/gnd"
+merge "dand2_6/gnd" "invd_7/gnd"
+merge "invd_7/gnd" "keep_9/gnd"
+merge "keep_9/gnd" "dand2_5/gnd"
+merge "dand2_5/gnd" "invd_6/gnd"
+merge "invd_6/gnd" "keep_8/gnd"
+merge "keep_8/gnd" "dand2_4/gnd"
+merge "dand2_4/gnd" "invd_4/gnd"
+merge "invd_4/gnd" "keep_5/gnd"
+merge "keep_5/gnd" "dand2_3/gnd"
+merge "dand2_3/gnd" "invd_3/gnd"
+merge "invd_3/gnd" "keep_4/gnd"
+merge "keep_4/gnd" "dand2_2/gnd"
+merge "dand2_2/gnd" "invd_1/gnd"
+merge "invd_1/gnd" "keep_1/gnd"
+merge "keep_1/gnd" "dand2_1/gnd"
+merge "dand2_1/gnd" "invd_0/gnd"
+merge "invd_0/gnd" "keep_0/gnd"
+merge "keep_0/gnd" "dand2_0/gnd"
+merge "dand2_0/gnd" "gnd"
+merge "dao22_1/A5" "dao22_0/A2" -1812.22 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -391 -279 -310 -204 0 0 0 0 0 0
+merge "dao22_0/A2" "dand2_1/A2"
+merge "dand2_1/A2" "bf0"
+merge "invdx_2/A2" "invdx_2/A1" -359.294 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -66 -64 0 0 0 0 0 0 0 0
+merge "invdx_2/A1" "keep_10/Y"
+merge "keep_10/Y" "dao22_4/Y"
+merge "dao22_4/Y" "m2_739_239#"
+merge "invd_11/vdd" "keep_15/vdd" -151521 0 0 0 0 -148147 -9460 0 0 0 0 0 0 0 0 -2450 -4946 -333 -984 -2093 -1399 0 0 0 0 0 0
+merge "keep_15/vdd" "w_990_418#"
+merge "w_990_418#" "invd_8/vdd"
+merge "invd_8/vdd" "keep_11/vdd"
+merge "keep_11/vdd" "w_660_418#"
+merge "w_660_418#" "invd_5/vdd"
+merge "invd_5/vdd" "keep_7/vdd"
+merge "keep_7/vdd" "w_330_418#"
+merge "w_330_418#" "invd_2/vdd"
+merge "invd_2/vdd" "keep_3/vdd"
+merge "keep_3/vdd" "w_0_418#"
+merge "w_0_418#" "dao22_7/vdd"
+merge "dao22_7/vdd" "invdx_3/vdd"
+merge "invdx_3/vdd" "keep_14/vdd"
+merge "keep_14/vdd" "dao22_6/vdd"
+merge "dao22_6/vdd" "w_990_248#"
+merge "w_990_248#" "dao22_5/vdd"
+merge "dao22_5/vdd" "invdx_2/vdd"
+merge "invdx_2/vdd" "keep_10/vdd"
+merge "keep_10/vdd" "dao22_4/vdd"
+merge "dao22_4/vdd" "w_660_248#"
+merge "w_660_248#" "dao22_3/vdd"
+merge "dao22_3/vdd" "invdx_1/vdd"
+merge "invdx_1/vdd" "keep_6/vdd"
+merge "keep_6/vdd" "dao22_2/vdd"
+merge "dao22_2/vdd" "w_330_248#"
+merge "w_330_248#" "dao22_1/vdd"
+merge "dao22_1/vdd" "invdx_0/vdd"
+merge "invdx_0/vdd" "keep_2/vdd"
+merge "keep_2/vdd" "dao22_0/vdd"
+merge "dao22_0/vdd" "w_0_248#"
+merge "w_0_248#" "invd_10/vdd"
+merge "invd_10/vdd" "keep_13/vdd"
+merge "keep_13/vdd" "dand2_7/vdd"
+merge "dand2_7/vdd" "invd_9/vdd"
+merge "invd_9/vdd" "keep_12/vdd"
+merge "keep_12/vdd" "dand2_6/vdd"
+merge "dand2_6/vdd" "w_990_78#"
+merge "w_990_78#" "invd_7/vdd"
+merge "invd_7/vdd" "keep_9/vdd"
+merge "keep_9/vdd" "dand2_5/vdd"
+merge "dand2_5/vdd" "invd_6/vdd"
+merge "invd_6/vdd" "keep_8/vdd"
+merge "keep_8/vdd" "dand2_4/vdd"
+merge "dand2_4/vdd" "w_660_78#"
+merge "w_660_78#" "invd_4/vdd"
+merge "invd_4/vdd" "keep_5/vdd"
+merge "keep_5/vdd" "dand2_3/vdd"
+merge "dand2_3/vdd" "invd_3/vdd"
+merge "invd_3/vdd" "keep_4/vdd"
+merge "keep_4/vdd" "dand2_2/vdd"
+merge "dand2_2/vdd" "w_330_78#"
+merge "w_330_78#" "invd_1/vdd"
+merge "invd_1/vdd" "keep_1/vdd"
+merge "keep_1/vdd" "dand2_1/vdd"
+merge "dand2_1/vdd" "invd_0/vdd"
+merge "invd_0/vdd" "keep_0/vdd"
+merge "keep_0/vdd" "dand2_0/vdd"
+merge "dand2_0/vdd" "w_0_78#"
+merge "w_0_78#" "vdd"
+merge "invd_0/Y" "keep_0/A1" -277.799 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_0/A1" "g0"
+merge "invdx_3/A2" "invdx_3/A1" -399.208 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -54 -60 0 0 0 0 0 0 0 0
+merge "invdx_3/A1" "keep_14/Y"
+merge "keep_14/Y" "dao22_6/Y"
+merge "dao22_6/Y" "m2_1069_239#"
+merge "dao22_3/A2" "dao22_2/A5" -1640.04 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -271 -229 11 -119 0 0 0 0 0 0
+merge "dao22_2/A5" "dand2_2/A2"
+merge "dand2_2/A2" "bt1"
+merge "invdx_0/A2" "invdx_0/A1" -416.714 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -66 -63 0 0 0 0 0 0 0 0
+merge "invdx_0/A1" "keep_2/Y"
+merge "keep_2/Y" "dao22_0/Y"
+merge "dao22_0/Y" "m2_79_239#"
+merge "dao22_1/A3" "dao22_0/A3" -1000.27 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -301 -219 -365 -244 -70 -47 0 0 0 0
+merge "dao22_0/A3" "dand2_0/A3"
+merge "dand2_0/A3" "at0"
+merge "dao22_7/A5" "dao22_6/A2" -1808.07 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -391 -279 -310 -204 0 0 0 0 0 0
+merge "dao22_6/A2" "dand2_7/A2"
+merge "dand2_7/A2" "bf3"
+merge "dao22_3/A3" "dao22_2/A3" -959.134 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -301 -219 -263 -244 375 -47 0 0 0 0
+merge "dao22_2/A3" "dand2_2/A3"
+merge "dand2_2/A3" "at1"
+merge "dao22_1/A2" "dao22_0/A5" -1695.54 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -271 -229 -196 -257 0 0 0 0 0 0
+merge "dao22_0/A5" "dand2_0/A2"
+merge "dand2_0/A2" "bt0"
+merge "dao22_1/A4" "dao22_0/A4" -1654.21 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -421 -299 -310 -204 0 0 0 0 0 0
+merge "dao22_0/A4" "dand2_1/A3"
+merge "dand2_1/A3" "af0"
+merge "dao22_3/A5" "dao22_2/A2" -1695.88 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 365 -279 -310 -204 0 0 0 0 0 0
+merge "dao22_2/A2" "dand2_3/A2"
+merge "dand2_3/A2" "bf1"
+merge "dao22_7/A3" "dao22_6/A3" -1000.27 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -301 -219 -365 -244 -70 -47 0 0 0 0
+merge "dao22_6/A3" "dand2_6/A3"
+merge "dand2_6/A3" "at3"
+merge "invd_8/A1" "keep_11/Y" -1349.39 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -324 -251 105 -10 0 0 0 0 0 0
+merge "keep_11/Y" "dao22_5/Y"
+merge "dao22_5/Y" "m2_689_409#"
+merge "dao22_3/A4" "dao22_2/A4" -2029.39 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -336 -350 0 0 0 0 0 0 0 0
+merge "dao22_2/A4" "dand2_3/A3"
+merge "dand2_3/A3" "af1"
+merge "invd_3/A1" "keep_4/Y" -244.058 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 159 -44 0 0 0 0 0 0 0 0
+merge "keep_4/Y" "dand2_2/Y"
+merge "dand2_2/Y" "m2_369_69#"
+merge "invdx_2/Y" "keep_10/A1" -283.811 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_10/A1" "pt2"
+merge "invd_10/A1" "keep_13/Y" -150.098 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 159 -44 0 0 0 0 0 0 0 0
+merge "keep_13/Y" "dand2_7/Y"
+merge "dand2_7/Y" "m2_1149_69#"
+merge "dao22_7/A2" "dao22_6/A5" -1691.64 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -271 -229 -196 -257 0 0 0 0 0 0
+merge "dao22_6/A5" "dand2_6/A2"
+merge "dand2_6/A2" "bt3"
+merge "dao22_7/A4" "dao22_6/A4" -1650.05 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -421 -299 -310 -204 0 0 0 0 0 0
+merge "dao22_6/A4" "dand2_7/A3"
+merge "dand2_7/A3" "af3"
+merge "invd_10/Y" "keep_13/A1" -273.489 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 -28 0 0 0 0 0 0 0 0
+merge "keep_13/A1" "k3"
+merge "invd_9/Y" "keep_12/A1" -277.799 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_12/A1" "g3"
+merge "invdx_0/Y" "keep_2/A1" -279.502 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 -28 0 0 0 0 0 0 0 0
+merge "keep_2/A1" "pt0"
+merge "invd_1/A1" "keep_1/Y" -244.058 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 159 -44 0 0 0 0 0 0 0 0
+merge "keep_1/Y" "dand2_1/Y"
+merge "dand2_1/Y" "m2_159_69#"
+merge "invd_4/A1" "keep_5/Y" -244.058 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 159 -44 0 0 0 0 0 0 0 0
+merge "keep_5/Y" "dand2_3/Y"
+merge "dand2_3/Y" "m2_489_69#"
+merge "invd_7/A1" "keep_9/Y" -239.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 156 -44 0 0 0 0 0 0 0 0
+merge "keep_9/Y" "dand2_5/Y"
+merge "dand2_5/Y" "m2_819_69#"
+merge "invdx_1/Y" "keep_6/A1" -281.732 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_6/A1" "pt1"
+merge "invd_11/A1" "keep_15/Y" -553.997 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -102 -104 36 -5 0 0 0 0 0 0
+merge "keep_15/Y" "dao22_7/Y"
+merge "dao22_7/Y" "m2_1019_409#"
+merge "invd_7/Y" "keep_9/A1" -275.72 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_9/A1" "k2"
+merge "dao22_5/A5" "dao22_4/A2" -1769.65 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -391 -283 -310 -204 0 0 0 0 0 0
+merge "dao22_4/A2" "dand2_5/A2"
+merge "dand2_5/A2" "bf2"
+merge "invdx_3/Y" "keep_14/A1" -283.811 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_14/A1" "pt3"
+merge "invd_0/A1" "keep_0/Y" -204.145 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 147 -48 0 0 0 0 0 0 0 0
+merge "keep_0/Y" "dand2_0/Y"
+merge "dand2_0/Y" "m2_39_69#"
+merge "invd_5/Y" "keep_7/A1" -274.711 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_7/A1" "pf1"
+merge "invd_4/Y" "keep_5/A1" -277.799 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_5/A1" "k1"
+merge "invd_6/Y" "keep_8/A1" -273.489 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 -28 0 0 0 0 0 0 0 0
+merge "keep_8/A1" "g2"
+merge "invd_1/Y" "keep_1/A1" -239.873 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -32 0 0 0 0 0 0 0 0
+merge "keep_1/A1" "k0"
+merge "dao22_5/A3" "dao22_4/A3" -927.502 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -273 -219 -65 -44 -70 -47 0 0 0 0
+merge "dao22_4/A3" "dand2_4/A3"
+merge "dand2_4/A3" "at2"
+merge "invd_3/Y" "keep_4/A1" -277.799 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_4/A1" "g1"
+merge "dao22_5/A2" "dao22_4/A5" -2114.56 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -271 -313 104 -76 0 0 0 0 0 0
+merge "dao22_4/A5" "dand2_4/A2"
+merge "dand2_4/A2" "bt2"
+merge "dao22_5/A4" "dao22_4/A4" -1628.54 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -421 -299 -310 -204 0 0 0 0 0 0
+merge "dao22_4/A4" "dand2_5/A3"
+merge "dand2_5/A3" "af2"
+merge "invd_8/Y" "keep_11/A1" -272.48 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4 -28 0 0 0 0 0 0 0 0
+merge "keep_11/A1" "pf2"
+merge "invd_5/A1" "keep_7/Y" -1327.55 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -327 -252 101 -10 0 0 0 0 0 0
+merge "keep_7/Y" "dao22_3/Y"
+merge "dao22_3/Y" "m2_359_409#"
+merge "invd_2/A1" "keep_3/Y" -543.572 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -102 -104 135 -5 0 0 0 0 0 0
+merge "keep_3/Y" "dao22_1/Y"
+merge "dao22_1/Y" "m2_29_409#"
+merge "invd_2/Y" "keep_3/A1" -276.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_3/A1" "pf0"
+merge "invd_9/A1" "keep_12/Y" -249.445 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 124 -44 0 0 0 0 0 0 0 0
+merge "keep_12/Y" "dand2_6/Y"
+merge "dand2_6/Y" "m2_1029_69#"
+merge "invd_11/Y" "keep_15/A1" -276.79 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -24 -28 0 0 0 0 0 0 0 0
+merge "keep_15/A1" "pf3"
+merge "invd_6/A1" "keep_8/Y" -244.058 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 159 -44 0 0 0 0 0 0 0 0
+merge "keep_8/Y" "dand2_4/Y"
+merge "dand2_4/Y" "m2_699_69#"

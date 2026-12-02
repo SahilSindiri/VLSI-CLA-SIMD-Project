@@ -1,0 +1,46 @@
+* NGSPICE file created from aoi22.ext - technology: scmos
+
+.subckt aoi22 A1 A2 A3 A4 Y vdd gnd
+M1000 a_14_84# A4 Y vdd pfet w=2.88u l=0.18u
++  ad=6.7392p pd=16.2u as=2.0736p ps=7.2u
+M1001 a_6_18# A2 gnd Gnd nfet w=1.44u l=0.18u
++  ad=1.5552p pd=7.92u as=1.0368p ps=4.32u
+M1002 Y A1 a_6_18# Gnd nfet w=1.44u l=0.18u
++  ad=2.3328p pd=6.12u as=0p ps=0u
+M1003 Y A3 a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 gnd A4 a_34_18# Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1005 a_34_18# A3 Y Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 vdd A2 a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=3.1104p pd=13.68u as=0p ps=0u
+M1007 a_14_84# A1 vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+C0 a_6_18# gnd 0.41fF
+C1 A4 Y 0.15fF
+C2 Y vdd 0.14fF
+C3 Y A3 0.15fF
+C4 Y a_14_84# 0.36fF
+C5 A4 vdd 0.06fF
+C6 A4 A3 0.13fF
+C7 vdd A3 0.06fF
+C8 A4 a_14_84# 0.02fF
+C9 Y a_6_18# 0.11fF
+C10 a_14_84# vdd 1.14fF
+C11 a_14_84# A3 0.02fF
+C12 A1 Y 0.16fF
+C13 Y A2 0.15fF
+C14 A1 vdd 0.06fF
+C15 A4 A2 0.13fF
+C16 A2 vdd 0.06fF
+C17 gnd Gnd 0.23fF
+C18 Y Gnd 0.29fF
+C19 A2 Gnd 0.39fF
+C20 A4 Gnd 0.39fF
+C21 A3 Gnd 0.39fF
+C22 A1 Gnd 0.39fF
+C23 vdd Gnd 4.42fF
+C24 a_6_18# Gnd 0.68fF
+C25 a_14_84# Gnd 0.00fF
+.ends

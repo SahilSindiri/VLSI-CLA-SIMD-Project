@@ -1,0 +1,83 @@
+* NGSPICE file created from pgbit.ext - technology: scmos
+
+.subckt pgbit a b p g gb vdd gnd
+M1000 aoi22_0/a_14_84# inv_1/Y p vdd pfet w=2.88u l=0.18u
++  ad=6.7392p pd=16.2u as=2.0736p ps=7.2u
+M1001 aoi22_0/a_6_18# b gnd Gnd nfet w=1.44u l=0.18u
++  ad=1.5552p pd=7.92u as=2.9808p ps=15.84u
+M1002 p a aoi22_0/a_6_18# Gnd nfet w=1.44u l=0.18u
++  ad=2.3328p pd=6.12u as=0p ps=0u
+M1003 p inv_0/Y aoi22_0/a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 gnd inv_1/Y aoi22_0/a_34_18# Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1005 aoi22_0/a_34_18# inv_0/Y p Gnd nfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 vdd b aoi22_0/a_14_84# vdd pfet w=2.88u l=0.18u
++  ad=6.9984p pd=33.48u as=0p ps=0u
+M1007 aoi22_0/a_14_84# a vdd vdd pfet w=2.88u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1008 inv_0/Y a gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1009 inv_0/Y a vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1010 inv_1/Y b gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1011 inv_1/Y b vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1012 g gb gnd Gnd nfet w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1013 g gb vdd vdd pfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1014 nand2_0/a_14_18# a gnd Gnd nfet w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1015 vdd b gb vdd pfet w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1016 gb a vdd vdd pfet w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 gb b nand2_0/a_14_18# Gnd nfet w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+C0 b inv_0/Y 0.20fF
+C1 aoi22_0/a_6_18# gnd 0.41fF
+C2 inv_1/Y b 0.48fF
+C3 vdd b 0.24fF
+C4 aoi22_0/a_6_18# p 0.11fF
+C5 gb vdd 0.36fF
+C6 gnd a 0.04fF
+C7 gnd inv_0/Y 0.05fF
+C8 inv_1/Y gnd 0.05fF
+C9 aoi22_0/a_14_84# p 0.36fF
+C10 aoi22_0/a_14_84# inv_0/Y 0.02fF
+C11 aoi22_0/a_14_84# inv_1/Y 0.02fF
+C12 vdd gnd 0.17fF
+C13 a p 0.16fF
+C14 a inv_0/Y 0.36fF
+C15 p inv_0/Y 0.30fF
+C16 inv_1/Y a 0.18fF
+C17 inv_1/Y p 0.14fF
+C18 aoi22_0/a_14_84# vdd 1.14fF
+C19 inv_1/Y inv_0/Y 0.22fF
+C20 g gb 0.18fF
+C21 vdd a 0.27fF
+C22 vdd p 0.14fF
+C23 vdd inv_0/Y 0.33fF
+C24 b nand2_0/a_14_18# 0.01fF
+C25 inv_1/Y vdd 0.21fF
+C26 gb b 0.35fF
+C27 g gnd 0.05fF
+C28 b gnd 0.01fF
+C29 g vdd 0.15fF
+C30 b a 0.53fF
+C31 b p 0.15fF
+C32 vdd Gnd 17.02fF
+C33 g Gnd 0.28fF
+C34 gb Gnd 1.08fF
+C35 inv_1/Y Gnd 0.91fF
+C36 b Gnd 1.73fF
+C37 inv_0/Y Gnd 0.85fF
+C38 gnd Gnd 1.32fF
+C39 p Gnd 0.35fF
+C40 a Gnd 1.96fF
+C41 aoi22_0/a_6_18# Gnd 0.68fF
+C42 aoi22_0/a_14_84# Gnd 0.00fF
+.ends

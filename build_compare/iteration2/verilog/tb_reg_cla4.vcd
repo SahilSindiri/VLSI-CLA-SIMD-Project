@@ -1,0 +1,205 @@
+$date
+	Mon Nov 16 10:39:13 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_reg_cla4 $end
+$var wire 4 ! sum_q [3:0] $end
+$var wire 1 " cout_q $end
+$var reg 4 # a [3:0] $end
+$var reg 4 $ b [3:0] $end
+$var reg 1 % cin $end
+$var reg 1 & clk $end
+$scope module dut $end
+$var wire 4 ' a [3:0] $end
+$var wire 4 ( b [3:0] $end
+$var wire 1 % cin $end
+$var wire 1 & clk $end
+$var wire 4 ) s [3:0] $end
+$var wire 1 * co $end
+$var reg 4 + a_q [3:0] $end
+$var reg 4 , b_q [3:0] $end
+$var reg 1 - cin_q $end
+$var reg 1 " cout_q $end
+$var reg 4 . sum_q [3:0] $end
+$scope module u_cla $end
+$var wire 4 / a [3:0] $end
+$var wire 4 0 b [3:0] $end
+$var wire 1 - cin $end
+$var wire 4 1 g [3:0] $end
+$var wire 4 2 p [3:0] $end
+$var wire 4 3 sum [3:0] $end
+$var wire 1 * cout $end
+$var wire 5 4 c [4:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx 4
+bx 3
+bx 2
+bx 1
+bx 0
+bx /
+bx .
+x-
+bx ,
+bx +
+x*
+bx )
+b0 (
+b0 '
+0&
+0%
+b0 $
+b0 #
+x"
+bx !
+$end
+#5000
+0*
+b0 )
+b0 3
+b0 2
+b0 1
+b0 4
+0-
+b0 ,
+b0 0
+b0 +
+b0 /
+1&
+#10000
+b1111 #
+b1111 '
+b101 $
+b101 (
+0&
+#15000
+1*
+b11110 4
+b100 )
+b100 3
+b1010 2
+b101 1
+0"
+b0 !
+b0 .
+b101 ,
+b101 0
+b1111 +
+b1111 /
+1&
+#20000
+b110 #
+b110 '
+b1011 $
+b1011 (
+0&
+#25000
+b11100 4
+b1 )
+b1 3
+b1101 2
+b10 1
+1"
+b100 !
+b100 .
+b1011 ,
+b1011 0
+b110 +
+b110 /
+1&
+#30000
+b1111 #
+b1111 '
+b0 $
+b0 (
+1%
+0&
+#35000
+b0 )
+b0 3
+b1111 2
+b0 1
+b1 !
+b1 .
+b11111 4
+1-
+b0 ,
+b0 0
+b1111 +
+b1111 /
+1&
+#40000
+b111 #
+b111 '
+b1000 $
+b1000 (
+0&
+#45000
+b0 !
+b0 .
+b1000 ,
+b1000 0
+b111 +
+b111 /
+1&
+#50000
+b1111 #
+b1111 '
+b1111 $
+b1111 (
+0&
+#55000
+b1111 )
+b1111 3
+b0 2
+b1111 1
+b1111 ,
+b1111 0
+b1111 +
+b1111 /
+1&
+#60000
+b11 #
+b11 '
+b1100 $
+b1100 (
+0%
+0&
+#65000
+0*
+b1111 )
+b1111 3
+b1111 2
+b0 1
+b1111 !
+b1111 .
+b0 4
+0-
+b1100 ,
+b1100 0
+b11 +
+b11 /
+1&
+#70000
+0&
+#75000
+0"
+1&
+#80000
+0&
+#85000
+1&
+#90000
+0&

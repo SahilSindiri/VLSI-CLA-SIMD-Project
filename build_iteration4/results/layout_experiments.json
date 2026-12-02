@@ -1,0 +1,8 @@
+{
+ "note": "Worst-vector delay (ps) of the extracted add4l (adder + output loads) under different layouts / parasitic subsets; measured with scratch/wv.py",
+ "parasitics_it2_layout": {"no parasitic C": 673, "ground C only": 719, "coupling C only": 733, "ground + coupling (full extraction)": 780, "schematic (no layout)": 695},
+ "routing_it2_floorplan": {"iteration 2 router (mostly metal2)": 779.3, "capacitance-aware router (metal3/4 preferred)": 779.6},
+ "floorplan": {"iteration 2 floorplan": 779.3, "column (bit-sliced) floorplan, iteration 4": 772},
+ "add4l_size_lambda": {"iteration 2": [1100, 872], "iteration 4": [1160, 532]},
+ "wire_cap_aF_per_lambda": {"metal1": 2.95, "metal2": 10.9, "metal3": 0.78, "metal4": 0.92}
+}

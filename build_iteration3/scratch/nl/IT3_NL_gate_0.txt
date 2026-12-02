@@ -1,0 +1,29 @@
+.subckt gate c4t c4f mode cin1t cin1f vdd gnd
+Xmi mode modeb vdd gnd inv
+Xgn modeb c4t gtb vdd gnd nand2
+Xgi gtb cin1t vdd gnd inv
+Xgr mode c4f gfb vdd gnd nor2
+Xgj gfb cin1f vdd gnd inv
+.ends
+
+dual-rail carry gating cell
+.include TSMC_180nm.txt
+.include gate.cir
+Vdd vdd 0 1.8
+Xg c4t c4f mode cin1t cin1f vdd 0 gate
+Ccin1t cin1t 0 10f
+Ccin1f cin1f 0 10f
+Vc4t c4t 0 PWL(0p 0 1000p 0 1050p 1.8 2000p 1.8 2050p 0 5000p 0 5050p 1.8 6000p 1.8 6050p 0)
+Vc4f c4f 0 PWL(0p 0 3000p 0 3050p 1.8 4000p 1.8 4050p 0 7000p 0 7050p 1.8)
+Vmode mode 0 PWL(0p 0 4000p 0 4050p 1.8)
+.tran 1p 8n
+.meas tran tplh_t TRIG v(c4t) VAL=0.9 RISE=1 TARG v(cin1t) VAL=0.9 RISE=1
+.meas tran tplh_f TRIG v(c4f) VAL=0.9 RISE=1 TARG v(cin1f) VAL=0.9 RISE=1
+.meas tran tphl_t TRIG v(c4t) VAL=0.9 FALL=1 TARG v(cin1t) VAL=0.9 FALL=1
+.meas tran vmax_t_mode1 MAX v(cin1t) FROM=4.3n TO=8n
+.meas tran vmin_f_mode1 MIN v(cin1f) FROM=4.3n TO=8n
+.control
+run
+write tb_gate.raw
+.endc
+.end

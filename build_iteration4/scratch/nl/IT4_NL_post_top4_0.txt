@@ -1,0 +1,56 @@
+.subckt top4 a0 a1 a2 a3 b0 b1 b2 b3 cin clk sq0 sq1 sq2 sq3 cq4 vdd gnd
+M1000 ts2_2/a_14_18# clk gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=95.3856p ps=478.08u
+M1001 fa1_y clk vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=160.704p ps=751.68u
+M1002 fa1_y fa1_x ts2_2/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1003 nand2_6/a_14_18# ad_p1 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1004 vdd ad_g0 ad_cl_t21 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1005 ad_cl_t21 ad_p1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 ad_cl_t21 ad_g0 nand2_6/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1007 ts2_3/a_14_18# clk gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1008 fa2_y clk vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1009 fa2_y fa2_x ts2_3/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1010 nand2_7/a_14_18# ad_p2 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1011 vdd ad_g1 ad_cl_t32 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1012 ad_cl_t32 ad_p2 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 ad_cl_t32 ad_g1 nand2_7/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1014 ts2_4/a_14_18# clk gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1015 fa3_y clk vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1016 fa3_y fa3_x ts2_4/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1017 nand2_8/a_14_18# ad_p3 gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1018 vdd ad_g2 ad_cl_t43 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1019 ad_cl_t43 ad_p3 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1020 ad_cl_t43 ad_g2 nand2_8/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1021 ts2_5/a_14_18# clk gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1022 fb0_y clk vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1023 fb0_y fb0_x ts2_5/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1024 ts2_6/a_14_18# clk gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=0p ps=0u
+M1025 fb1_y clk vdd vdd CMOSP w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1026 fb1_y fb1_x ts2_6/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=0p ps=0u
+M1027 ts2_7/a_14_18# clk gnd Gnd CMOSN w=2.16u l=0.18u

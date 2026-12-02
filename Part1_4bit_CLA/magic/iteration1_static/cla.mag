@@ -1,0 +1,280 @@
+magic
+tech scmos
+timestamp 1793716911
+<< checkpaint >>
+rect 279 248 430 257
+rect 262 239 688 248
+rect 206 230 688 239
+rect 95 221 698 230
+rect 78 212 698 221
+rect -4 203 708 212
+rect -23 194 708 203
+rect -40 185 718 194
+rect -49 176 718 185
+rect -59 162 739 176
+rect -67 37 739 162
+rect -67 -67 731 37
+<< metal1 >>
+rect 0 87 4 91
+rect 0 1 4 5
+<< metal2 >>
+rect 9 44 12 104
+rect 19 44 22 113
+rect 28 44 31 122
+rect 45 44 48 131
+rect 55 44 58 122
+rect 64 44 67 140
+rect 81 44 84 122
+rect 91 44 94 131
+rect 100 44 103 140
+rect 117 44 120 122
+rect 127 44 130 104
+rect 137 44 140 113
+rect 146 44 149 149
+rect 163 44 166 158
+rect 173 44 176 140
+rect 183 44 186 149
+rect 192 44 195 140
+rect 209 44 212 149
+rect 219 44 222 140
+rect 228 44 231 158
+rect 245 44 248 149
+rect 255 44 258 122
+rect 265 44 268 131
+rect 274 44 277 167
+rect 291 44 294 149
+rect 301 44 304 122
+rect 311 44 314 104
+rect 321 44 324 113
+rect 330 44 333 176
+rect 347 44 350 185
+rect 357 44 360 158
+rect 367 44 370 167
+rect 377 44 380 176
+rect 386 44 389 158
+rect 403 44 406 167
+rect 413 44 416 158
+rect 422 44 425 176
+rect 439 44 442 167
+rect 449 44 452 149
+rect 459 44 462 140
+rect 468 44 471 158
+rect 485 44 488 167
+rect 495 44 498 149
+rect 505 44 508 122
+rect 515 44 518 131
+rect 524 44 527 140
+rect 541 44 544 167
+rect 551 44 554 149
+rect 561 44 564 122
+rect 571 44 574 104
+rect 581 44 584 113
+rect 590 44 593 122
+rect 607 44 610 104
+rect 617 44 620 176
+rect 627 44 630 158
+rect 637 44 640 140
+rect 647 44 650 122
+rect 656 44 659 104
+<< m3contact >>
+rect 346 185 351 190
+rect 329 176 334 181
+rect 273 167 278 172
+rect 162 158 167 163
+rect 227 158 232 163
+rect 145 149 150 154
+rect 63 140 68 145
+rect 99 140 104 145
+rect 44 131 49 136
+rect 27 122 32 127
+rect 18 113 23 118
+rect 8 104 13 109
+rect 54 122 59 127
+rect 90 131 95 136
+rect 80 122 85 127
+rect 116 122 121 127
+rect 136 113 141 118
+rect 126 104 131 109
+rect 182 149 187 154
+rect 208 149 213 154
+rect 172 140 177 145
+rect 191 140 196 145
+rect 218 140 223 145
+rect 244 149 249 154
+rect 264 131 269 136
+rect 254 122 259 127
+rect 290 149 295 154
+rect 300 122 305 127
+rect 320 113 325 118
+rect 310 104 315 109
+rect 376 176 381 181
+rect 421 176 426 181
+rect 616 176 621 181
+rect 366 167 371 172
+rect 356 158 361 163
+rect 402 167 407 172
+rect 385 158 390 163
+rect 412 158 417 163
+rect 438 167 443 172
+rect 484 167 489 172
+rect 540 167 545 172
+rect 467 158 472 163
+rect 448 149 453 154
+rect 458 140 463 145
+rect 494 149 499 154
+rect 523 140 528 145
+rect 514 131 519 136
+rect 504 122 509 127
+rect 550 149 555 154
+rect 560 122 565 127
+rect 589 122 594 127
+rect 580 113 585 118
+rect 570 104 575 109
+rect 606 104 611 109
+rect 626 158 631 163
+rect 636 140 641 145
+rect 646 122 651 127
+rect 655 104 660 109
+<< metal3 >>
+rect 351 185 363 190
+rect 334 176 376 181
+rect 426 176 616 181
+rect 278 167 366 172
+rect 407 167 438 172
+rect 443 167 484 172
+rect 489 167 540 172
+rect 545 167 557 172
+rect 167 158 179 163
+rect 232 158 356 163
+rect 390 158 402 163
+rect 417 158 429 163
+rect 472 158 626 163
+rect 150 149 182 154
+rect 213 149 244 154
+rect 249 149 290 154
+rect 295 149 448 154
+rect 453 149 494 154
+rect 499 149 550 154
+rect 555 149 567 154
+rect 68 140 80 145
+rect 104 140 172 145
+rect 196 140 208 145
+rect 223 140 458 145
+rect 463 140 475 145
+rect 528 140 636 145
+rect 49 131 61 136
+rect 95 131 264 136
+rect 269 131 514 136
+rect 519 131 531 136
+rect 32 122 54 127
+rect 85 122 116 127
+rect 121 122 254 127
+rect 259 122 300 127
+rect 305 122 504 127
+rect 509 122 560 127
+rect 565 122 577 127
+rect 594 122 646 127
+rect 23 113 136 118
+rect 141 113 320 118
+rect 325 113 580 118
+rect 585 113 597 118
+rect 13 104 126 109
+rect 131 104 310 109
+rect 315 104 570 109
+rect 575 104 587 109
+rect 611 104 623 109
+rect 660 104 672 109
+use nand2  nand2_0
+timestamp 1793715276
+transform 1 0 0 0 1 0
+box 0 0 36 95
+use nand2  nand2_1
+timestamp 1793715276
+transform 1 0 36 0 1 0
+box 0 0 36 95
+use nand2  nand2_2
+timestamp 1793715276
+transform 1 0 72 0 1 0
+box 0 0 36 95
+use nand3  nand3_0
+timestamp 1793715276
+transform 1 0 108 0 1 0
+box 0 0 46 95
+use nand3  nand3_1
+timestamp 1793715276
+transform 1 0 154 0 1 0
+box 0 0 46 95
+use nand2  nand2_3
+timestamp 1793715276
+transform 1 0 200 0 1 0
+box 0 0 36 95
+use nand3  nand3_2
+timestamp 1793715276
+transform 1 0 236 0 1 0
+box 0 0 46 95
+use nand4  nand4_0
+timestamp 1793715276
+transform 1 0 282 0 1 0
+box 0 0 56 95
+use nand4  nand4_1
+timestamp 1793715276
+transform 1 0 338 0 1 0
+box 0 0 56 95
+use nand2  nand2_4
+timestamp 1793715276
+transform 1 0 394 0 1 0
+box 0 0 36 95
+use nand3  nand3_3
+timestamp 1793715276
+transform 1 0 430 0 1 0
+box 0 0 46 95
+use nand4  nand4_2
+timestamp 1793715276
+transform 1 0 476 0 1 0
+box 0 0 56 95
+use nand5  nand5_0
+timestamp 1793715276
+transform 1 0 532 0 1 0
+box 0 0 66 95
+use nand5  nand5_1
+timestamp 1793715276
+transform 1 0 598 0 1 0
+box 0 0 66 95
+<< labels >>
+rlabel metal3 581 106 581 106 0 p0
+port 1 nsew
+rlabel metal3 571 124 571 124 0 p1
+port 2 nsew
+rlabel metal3 561 151 561 151 0 p2
+port 3 nsew
+rlabel metal3 551 169 551 169 0 p3
+port 4 nsew
+rlabel metal3 525 133 525 133 0 g0
+port 5 nsew
+rlabel metal3 469 142 469 142 0 g1
+port 6 nsew
+rlabel metal3 423 160 423 160 0 g2
+port 7 nsew
+rlabel metal3 55 133 55 133 0 gb0
+port 8 nsew
+rlabel metal3 173 160 173 160 0 gb1
+port 9 nsew
+rlabel metal3 357 187 357 187 0 gb2
+port 10 nsew
+rlabel metal3 617 106 617 106 0 gb3
+port 11 nsew
+rlabel metal3 591 115 591 115 0 c0
+port 12 nsew
+rlabel metal3 74 142 74 142 0 c1
+port 13 nsew
+rlabel metal3 202 142 202 142 0 c2
+port 14 nsew
+rlabel metal3 396 160 396 160 0 c3
+port 15 nsew
+rlabel metal3 666 106 666 106 0 c4
+port 16 nsew
+rlabel metal1 2 89 2 89 0 vdd
+port 17 nsew
+rlabel metal1 2 3 2 3 0 gnd
+port 18 nsew
+<< end >>

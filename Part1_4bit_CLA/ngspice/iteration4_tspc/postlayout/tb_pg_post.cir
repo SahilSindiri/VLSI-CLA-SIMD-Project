@@ -1,0 +1,98 @@
+pg_post test
+.include TSMC_180nm.txt
+.include pg4_ext.cir
+Vdd vdd 0 1.8
+Xpg a0 a1 a2 a3 b0 b1 b2 b3 p0 p1 p2 p3 g0 g1 g2 g3 gb0 gb1 gb2 gb3 vdd 0 pg4
+Va0 a0 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 10000p 1.8 10050p 0
++ 12000p 0 12050p 1.8 14000p 1.8 14050p 0)
+Va1 a1 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 8000p 1.8 8050p 0
++ 10000p 0 10050p 1.8 14000p 1.8 14050p 0)
+Va2 a2 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 10000p 1.8 10050p 0
++ 14000p 0 14050p 1.8)
+Va3 a3 0 PWL(0p 0 2000p 0 2050p 1.8 4000p 1.8 4050p 0 6000p 0 6050p 1.8 8000p 1.8 8050p 0
++ 10000p 0 10050p 1.8 12000p 1.8 12050p 0 14000p 0 14050p 1.8)
+Vb0 b0 0 PWL(0p 0 4000p 0 4050p 1.8 8000p 1.8 8050p 0 14000p 0 14050p 1.8)
+Vb1 b1 0 PWL(0p 0 4000p 0 4050p 1.8 14000p 1.8 14050p 0)
+Vb2 b2 0 PWL(0p 0 4000p 0 4050p 1.8 8000p 1.8 8050p 0 12000p 0 12050p 1.8 14000p 1.8
++ 14050p 0)
+Vb3 b3 0 PWL(0p 0 4000p 0 4050p 1.8 12000p 1.8 12050p 0 14000p 0 14050p 1.8)
+Cp0 p0 0 5f
+Cp1 p1 0 5f
+Cp2 p2 0 5f
+Cp3 p3 0 5f
+Cg0 g0 0 5f
+Cg1 g1 0 5f
+Cg2 g2 0 5f
+Cg3 g3 0 5f
+.tran 1p 16n
+.meas tran p0_0 FIND v(p0) AT=1.9n
+.meas tran p1_0 FIND v(p1) AT=1.9n
+.meas tran p2_0 FIND v(p2) AT=1.9n
+.meas tran p3_0 FIND v(p3) AT=1.9n
+.meas tran g0_0 FIND v(g0) AT=1.9n
+.meas tran g1_0 FIND v(g1) AT=1.9n
+.meas tran g2_0 FIND v(g2) AT=1.9n
+.meas tran g3_0 FIND v(g3) AT=1.9n
+.meas tran p0_1 FIND v(p0) AT=3.9n
+.meas tran p1_1 FIND v(p1) AT=3.9n
+.meas tran p2_1 FIND v(p2) AT=3.9n
+.meas tran p3_1 FIND v(p3) AT=3.9n
+.meas tran g0_1 FIND v(g0) AT=3.9n
+.meas tran g1_1 FIND v(g1) AT=3.9n
+.meas tran g2_1 FIND v(g2) AT=3.9n
+.meas tran g3_1 FIND v(g3) AT=3.9n
+.meas tran p0_2 FIND v(p0) AT=5.9n
+.meas tran p1_2 FIND v(p1) AT=5.9n
+.meas tran p2_2 FIND v(p2) AT=5.9n
+.meas tran p3_2 FIND v(p3) AT=5.9n
+.meas tran g0_2 FIND v(g0) AT=5.9n
+.meas tran g1_2 FIND v(g1) AT=5.9n
+.meas tran g2_2 FIND v(g2) AT=5.9n
+.meas tran g3_2 FIND v(g3) AT=5.9n
+.meas tran p0_3 FIND v(p0) AT=7.9n
+.meas tran p1_3 FIND v(p1) AT=7.9n
+.meas tran p2_3 FIND v(p2) AT=7.9n
+.meas tran p3_3 FIND v(p3) AT=7.9n
+.meas tran g0_3 FIND v(g0) AT=7.9n
+.meas tran g1_3 FIND v(g1) AT=7.9n
+.meas tran g2_3 FIND v(g2) AT=7.9n
+.meas tran g3_3 FIND v(g3) AT=7.9n
+.meas tran p0_4 FIND v(p0) AT=9.9n
+.meas tran p1_4 FIND v(p1) AT=9.9n
+.meas tran p2_4 FIND v(p2) AT=9.9n
+.meas tran p3_4 FIND v(p3) AT=9.9n
+.meas tran g0_4 FIND v(g0) AT=9.9n
+.meas tran g1_4 FIND v(g1) AT=9.9n
+.meas tran g2_4 FIND v(g2) AT=9.9n
+.meas tran g3_4 FIND v(g3) AT=9.9n
+.meas tran p0_5 FIND v(p0) AT=11.9n
+.meas tran p1_5 FIND v(p1) AT=11.9n
+.meas tran p2_5 FIND v(p2) AT=11.9n
+.meas tran p3_5 FIND v(p3) AT=11.9n
+.meas tran g0_5 FIND v(g0) AT=11.9n
+.meas tran g1_5 FIND v(g1) AT=11.9n
+.meas tran g2_5 FIND v(g2) AT=11.9n
+.meas tran g3_5 FIND v(g3) AT=11.9n
+.meas tran p0_6 FIND v(p0) AT=13.9n
+.meas tran p1_6 FIND v(p1) AT=13.9n
+.meas tran p2_6 FIND v(p2) AT=13.9n
+.meas tran p3_6 FIND v(p3) AT=13.9n
+.meas tran g0_6 FIND v(g0) AT=13.9n
+.meas tran g1_6 FIND v(g1) AT=13.9n
+.meas tran g2_6 FIND v(g2) AT=13.9n
+.meas tran g3_6 FIND v(g3) AT=13.9n
+.meas tran p0_7 FIND v(p0) AT=15.9n
+.meas tran p1_7 FIND v(p1) AT=15.9n
+.meas tran p2_7 FIND v(p2) AT=15.9n
+.meas tran p3_7 FIND v(p3) AT=15.9n
+.meas tran g0_7 FIND v(g0) AT=15.9n
+.meas tran g1_7 FIND v(g1) AT=15.9n
+.meas tran g2_7 FIND v(g2) AT=15.9n
+.meas tran g3_7 FIND v(g3) AT=15.9n
+.meas tran tp_a0_p0 TRIG v(a0) VAL=0.9 RISE=1 TARG v(p0) VAL=0.9 RISE=1
+.meas tran tp_a0_g0 TRIG v(a0) VAL=0.9 RISE=2 TARG v(g0) VAL=0.9 RISE=1
+.control
+run
+write tb_pg_post.raw
+.endc
+.end

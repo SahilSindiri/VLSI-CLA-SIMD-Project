@@ -1,0 +1,94 @@
+.subckt dff d clk q qb vdd gnd
+M1000 nand3_0/a_14_18# nand2_1/Y gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=5.0544p ps=25.2u
+M1001 nand3_0/Y clk vdd vdd CMOSP w=1.44u l=0.18u
++  ad=1.8144p pd=8.28u as=9.5904p ps=47.88u
+M1002 vdd nand2_2/Y nand3_0/Y vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1003 nand3_0/Y clk nand3_0/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=1.1664p pd=5.4u as=1.5552p ps=5.76u
+M1004 nand3_0/Y nand2_1/Y vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1005 nand3_0/a_24_18# nand2_2/Y nand3_0/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 nand2_0/a_14_18# nand2_2/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1007 vdd nand2_1/Y nand2_0/Y vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1008 nand2_0/Y nand2_2/Y vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1009 nand2_0/Y nand2_1/Y nand2_0/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1010 nand2_1/a_14_18# nand2_0/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1011 vdd clk nand2_1/Y vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1012 nand2_1/Y nand2_0/Y vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1013 nand2_1/Y clk nand2_1/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1014 nand2_2/a_14_18# nand3_0/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1015 vdd d nand2_2/Y vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1016 nand2_2/Y nand3_0/Y vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 nand2_2/Y d nand2_2/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1018 nand2_3/a_14_18# qb gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1019 vdd nand2_1/Y q vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1020 q qb vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1021 q nand2_1/Y nand2_3/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1022 nand2_4/a_14_18# q gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1023 vdd nand3_0/Y qb vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1024 qb q vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1025 qb nand3_0/Y nand2_4/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+C0 nand3_0/Y clk 0.33fF
+C1 nand2_1/Y vdd 1.01fF
+C2 vdd qb 0.36fF
+C3 nand3_0/Y nand2_1/Y 0.00fF
+C4 nand3_0/Y qb 0.59fF
+C5 nand2_0/Y vdd 0.36fF
+C6 nand2_2/Y clk 0.29fF
+C7 gnd vdd 0.19fF
+C8 nand2_2/Y nand2_1/Y 0.34fF
+C9 vdd q 0.36fF
+C10 nand3_0/Y gnd 0.10fF
+C11 nand3_0/Y q 0.24fF
+C12 nand2_2/Y nand2_0/Y 0.13fF
+C13 nand3_0/Y vdd 1.17fF
+C14 gnd nand2_2/Y 0.10fF
+C15 clk nand2_1/Y 0.44fF
+C16 nand2_2/Y vdd 1.32fF
+C17 nand3_0/Y nand2_2/Y 0.28fF
+C18 nand2_1/Y qb 0.22fF
+C19 vdd d 0.06fF
+C20 clk nand2_0/Y 0.13fF
+C21 nand3_0/Y d 0.13fF
+C22 nand2_1/Y nand2_3/a_14_18# 0.01fF
+C23 nand2_0/Y nand2_1/Y 0.53fF
+C24 gnd nand2_1/Y 0.10fF
+C25 nand2_1/Y q 0.32fF
+C26 nand3_0/Y nand2_4/a_14_18# 0.01fF
+C27 qb q 0.09fF
+C28 clk vdd 0.13fF
+C29 nand2_2/Y d 0.32fF
+C30 vdd Gnd 21.81fF
+C31 q Gnd 0.85fF
+C32 qb Gnd 1.03fF
+C33 d Gnd 0.45fF
+C34 nand2_1/Y Gnd 2.00fF
+C35 clk Gnd 1.17fF
+C36 nand2_0/Y Gnd 0.88fF
+C37 nand2_2/Y Gnd 1.48fF
+C38 gnd Gnd 1.25fF
+C39 nand3_0/Y Gnd 1.36fF
+.ends

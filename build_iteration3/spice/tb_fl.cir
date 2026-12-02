@@ -1,0 +1,38 @@
+dbg
+.include TSMC_180nm.txt
+.include add4l_fl.cir
+Vdd vdd 0 1.8
+Xa at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t c0f clk s0 s1 s2 s3 c4t c4f vdd 0 add4l
+Vat0 at0 0 1.8
+Vat1 at1 0 1.8
+Vat2 at2 0 1.8
+Vat3 at3 0 1.8
+Vaf0 af0 0 0
+Vaf1 af1 0 0
+Vaf2 af2 0 0
+Vaf3 af3 0 0
+Vbt0 bt0 0 0
+Vbt1 bt1 0 0
+Vbt2 bt2 0 0
+Vbt3 bt3 0 0
+Vbf0 bf0 0 1.8
+Vbf1 bf1 0 1.8
+Vbf2 bf2 0 1.8
+Vbf3 bf3 0 1.8
+Vc0t c0t 0 0
+Vc0f c0f 0 1.8
+Vclk clk 0 PULSE(1.8 0 1n 50p 50p 0.95n 2n)
+.tran 1p 4n
+.meas tran d_ck TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.ck) VAL=0.9 RISE=1
+.meas tran d_pt3 TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.pt3) VAL=0.9 RISE=1
+.meas tran d_pt0 TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.pt0) VAL=0.9 RISE=1
+.meas tran d_k0 TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.k0) VAL=0.9 RISE=1
+.meas tran d_c3f TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.c3f) VAL=0.9 RISE=1
+.meas tran d_c4f TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.c4f) VAL=0.9 RISE=1
+.meas tran d_s3 TRIG v(clk) VAL=0.9 FALL=1 TARG v(s3) VAL=0.9 RISE=1
+.meas tran tr_ck TRIG v(xa.xad.ck) VAL=0.18 RISE=1 TARG v(xa.xad.ck) VAL=1.62 RISE=1
+.meas tran tr_pt0 TRIG v(xa.xad.pt0) VAL=0.18 RISE=1 TARG v(xa.xad.pt0) VAL=1.62 RISE=1
+.meas tran d_x TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.xpg.xb0.tx) VAL=0.9 FALL=1
+.meas tran d_xc3 TRIG v(clk) VAL=0.9 FALL=1 TARG v(xa.xad.xcl.f3x) VAL=0.9 FALL=1
+.meas tran tf_x TRIG v(xa.xad.xpg.xb0.tx) VAL=1.62 FALL=1 TARG v(xa.xad.xpg.xb0.tx) VAL=0.18 FALL=1
+.end

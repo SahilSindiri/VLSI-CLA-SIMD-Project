@@ -1,0 +1,9 @@
+.meas tran dl_s0_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(s0) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_s1_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(s1) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_s2_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(s2) VAL=0.9 RISE=1 TD=14375p
+.meas tran dl_s3_7 TRIG v(ck) VAL=0.9 RISE=1 TD=14225p TARG v(s3) VAL=0.9 RISE=1 TD=14375p
+.control
+run
+write tb_sum_pre.raw
+.endc
+.end

@@ -1,0 +1,12 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q2_gate_pre.png 1400 974
+gate_pre {"tplh_t": 9.235002e-11, "tplh_f": 1.017413e-10, "tphl_t": 1.014661e-10, "vmax_t_mode1": 0.004200411, "vmin_f_mode1": 1.795716, "stack": 0.0}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q1_simd8_func_pre.png 1400 974
+func_simd8_pre {"got": [0, 16, 0, 256, 240, 96, 80, 273, 257, 256, 240, 0], "exp": [0, 16, 0, 256, 240, 96, 80, 273, 257, 256, 240, 0], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q1_base8_func_pre.png 1400 974
+func_base8_pre {"got": [0, 16, 16, 256, 256, 96, 96, 273, 273, 256, 256, 0], "exp": [0, 16, 16, 256, 256, 96, 96, 273, 273, 256, 256, 0], "ok": true}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q3_simd8_mode0_pre.png 1400 974
+tpd_simd8_m0_pre {"r1_c8": 1.007118e-09, "r0_s0": 2.83408e-10, "r0_s1": 4.209276e-10, "r0_s2": 4.737731e-10, "r0_s3": 5.452441e-10, "r0_s4": 8.174352e-10, "r0_s5": 9.777134e-10, "r0_s6": 1.023102e-09, "r0_s7": 1.085376e-09, "clk_ck": 5.573804e-10, "tpd_max": 1.085376e-09, "worst": "r0_s7", "tpd_s7": 1.085376e-09, "tpd_c8": 1.007118e-09}
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q3_simd8_mode1_pre.png 1400 974
+tpd_simd8_m1_pre {"r1_s4": 2.949722e-10, "r1_s5": 4.390826e-10, "r1_s6": 4.924751e-10, "r1_s7": 5.269251e-10, "r0_s0": 2.834082e-10, "r0_s1": 4.209278e-10, "r0_s2": 4.737735e-10, "r0_s3": 5.452443e-10, "r0_s4": 2.957431e-10, "r0_s5": 4.398524e-10, "r0_s6": 4.932444e-10, "r0_s7": 5.276938e-10, "clk_ck": 5.573783e-10, "c8max": 0.004393101, "tpd_max": 5.452443e-10, "worst": "r0_s3", "tpd_s7": 5.276938e-10, "tpd_c8": 
+saved /home/sahil-sindiri/final_vlsi/build_iteration3/shots/IT3_P2_Q4_base8_pre.png 1400 974
+tpd_base8_pre {"r1_c8": 9.353772e-10, "r0_s0": 2.834076e-10, "r0_s1": 4.209278e-10, "r0_s2": 4.737732e-10, "r0_s3": 5.452457e-10, "r0_s4": 7.248379e-10, "r0_s5": 8.856031e-10, "r0_s6": 9.28093e-10, "r0_s7": 9.892304e-10, "clk_ck": 5.573931e-10, "tpd_max": 9.892304e-10, "worst": "r0_s7", "tpd_s7": 9.892304e-10, "tpd_c8": 9.353772e-10}

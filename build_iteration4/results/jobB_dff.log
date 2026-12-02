@@ -1,0 +1,10 @@
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q3_DFF.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q4_DFF_setup_pre.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q4_DFF_hold_pre.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q4_DFF_setup_wave_pre.png 1400 974
+pre tcq(func) {'tcq_lh': 1.108182e-10, 'tcq_hl': 1.299152e-10, 'stack': 0.0} tsetup 7.6e-11 thold 2.4e-11 {'su_r': (1.09331e-10, 6.4e-11), 'su_f': (1.30547e-10, 7.6e-11), 'ho_r': (1.09324e-10, -4.8e-11), 'ho_f': (1.3115199999999997e-10, 2.4e-11)}
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_DFF_post.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_DFF_setup_post.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_DFF_hold_post.png 1400 974
+saved /home/sahil-sindiri/final_vlsi/build_iteration4/shots/IT4_P1_Q5_DFF_setup_wave_post.png 1400 974
+post tcq(func) {'tcq_lh': 1.199178e-10, 'tcq_hl': 1.415953e-10, 'stack': 0.0} tsetup 8.799999999999999e-11 thold 2.4e-11 {'su_r': (1.20117e-10, 7.2e-11), 'su_f': (1.42257e-10, 8.799999999999999e-11), 'ho_r': (1.20106e-10, -5.2e-11), 'ho_f': (1.4275200000000002e-10, 2.4e-11)}

@@ -1,0 +1,233 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: sum_pre test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+c0                                           0
+xs.xx0.an                                  1.8
+p0                                           0
+xs.xx0.bn                                  1.8
+xs.xx0.xx.px                               1.8
+s0                                 2.72266e-08
+xs.xx0.xx.nn1                      1.35553e-08
+xs.xx0.xx.nn2                      1.36133e-08
+c1                                           0
+xs.xx1.an                                  1.8
+p1                                           0
+xs.xx1.bn                                  1.8
+xs.xx1.xx.px                               1.8
+s1                                 2.72266e-08
+xs.xx1.xx.nn1                      1.35553e-08
+xs.xx1.xx.nn2                      1.36133e-08
+c2                                           0
+xs.xx2.an                                  1.8
+p2                                           0
+xs.xx2.bn                                  1.8
+xs.xx2.xx.px                               1.8
+s2                                 2.72266e-08
+xs.xx2.xx.nn1                      1.35553e-08
+xs.xx2.xx.nn2                      1.36133e-08
+c3                                           0
+xs.xx3.an                                  1.8
+p3                                           0
+xs.xx3.bn                                  1.8
+xs.xx3.xx.px                               1.8
+s3                                  2.6578e-08
+xs.xx3.xx.nn1                      1.32078e-08
+xs.xx3.xx.nn2                       1.3289e-08
+vc3#branch                                   0
+vc2#branch                                   0
+vc1#branch                                   0
+vc0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -2.24339e-10
+
+ Reference value :  7.66280e-10
+ Reference value :  1.62628e-09
+ Reference value :  2.50050e-09
+ Reference value :  3.37350e-09
+ Reference value :  4.19950e-09
+ Reference value :  5.09950e-09
+ Reference value :  5.98350e-09
+ Reference value :  6.84850e-09
+ Reference value :  7.80250e-09
+ Reference value :  8.79650e-09
+ Reference value :  9.85650e-09
+ Reference value :  1.09715e-08
+ Reference value :  1.20905e-08
+ Reference value :  1.32455e-08
+ Reference value :  1.43675e-08
+ Reference value :  1.55525e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+s0_0                =  2.722659e-08
+s1_0                =  2.722659e-08
+s2_0                =  2.722659e-08
+s3_0                =  2.657801e-08
+s0_1                =  1.799866e+00
+s1_1                =  1.799866e+00
+s2_1                =  1.799866e+00
+s3_1                =  1.799868e+00
+s0_2                =  1.799870e+00
+s1_2                =  1.799870e+00
+s2_2                =  1.799870e+00
+s3_2                =  1.799872e+00
+s0_3                =  2.864203e-04
+s1_3                =  2.864203e-04
+s2_3                =  2.864203e-04
+s3_3                =  3.082399e-04
+s0_4                =  1.799869e+00
+s1_4                =  1.799863e+00
+s2_4                =  1.799869e+00
+s3_4                =  1.799865e+00
+s0_5                =  -3.415150e-06
+s1_5                =  2.864186e-04
+s2_5                =  -3.415150e-06
+s3_5                =  3.082379e-04
+s0_6                =  1.799866e+00
+s1_6                =  1.235534e-04
+s2_6                =  1.799861e+00
+s3_6                =  -4.287487e-05
+s0_7                =  1.799870e+00
+s1_7                =  -3.947505e-05
+s2_7                =  1.799865e+00
+s3_7                =  2.739370e-04
+tp_p0_s0            =  1.247840e-10 targ=  2.149784e-09 trig=  2.025000e-09
+
+binary raw file "tb_sum_pre.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+c0                                           0
+xs.xx0.an                                  1.8
+p0                                           0
+xs.xx0.bn                                  1.8
+xs.xx0.xx.px                               1.8
+s0                                 2.72266e-08
+xs.xx0.xx.nn1                      1.35553e-08
+xs.xx0.xx.nn2                      1.36133e-08
+c1                                           0
+xs.xx1.an                                  1.8
+p1                                           0
+xs.xx1.bn                                  1.8
+xs.xx1.xx.px                               1.8
+s1                                 2.72266e-08
+xs.xx1.xx.nn1                      1.35553e-08
+xs.xx1.xx.nn2                      1.36133e-08
+c2                                           0
+xs.xx2.an                                  1.8
+p2                                           0
+xs.xx2.bn                                  1.8
+xs.xx2.xx.px                               1.8
+s2                                 2.72266e-08
+xs.xx2.xx.nn1                      1.35553e-08
+xs.xx2.xx.nn2                      1.36133e-08
+c3                                           0
+xs.xx3.an                                  1.8
+p3                                           0
+xs.xx3.bn                                  1.8
+xs.xx3.xx.px                               1.8
+s3                                  2.6578e-08
+xs.xx3.xx.nn1                      1.32078e-08
+xs.xx3.xx.nn2                       1.3289e-08
+vc3#branch                                   0
+vc2#branch                                   0
+vc1#branch                                   0
+vc0#branch                                   0
+vp3#branch                                   0
+vp2#branch                                   0
+vp1#branch                                   0
+vp0#branch                                   0
+vdd#branch                        -2.24339e-10
+
+ Reference value :  5.72280e-10
+ Reference value :  1.67328e-09
+ Reference value :  2.79050e-09
+ Reference value :  3.90550e-09
+ Reference value :  5.03650e-09
+ Reference value :  6.12250e-09
+ Reference value :  6.93850e-09
+ Reference value :  8.05250e-09
+ Reference value :  9.17650e-09
+ Reference value :  1.02815e-08
+ Reference value :  1.14515e-08
+ Reference value :  1.25505e-08
+ Reference value :  1.37165e-08
+ Reference value :  1.47985e-08
+ Reference value :  1.59035e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+s0_0                =  2.722659e-08
+s1_0                =  2.722659e-08
+s2_0                =  2.722659e-08
+s3_0                =  2.657801e-08
+s0_1                =  1.799866e+00
+s1_1                =  1.799866e+00
+s2_1                =  1.799866e+00
+s3_1                =  1.799868e+00
+s0_2                =  1.799870e+00
+s1_2                =  1.799870e+00
+s2_2                =  1.799870e+00
+s3_2                =  1.799872e+00
+s0_3                =  2.864203e-04
+s1_3                =  2.864203e-04
+s2_3                =  2.864203e-04
+s3_3                =  3.082399e-04
+s0_4                =  1.799869e+00
+s1_4                =  1.799863e+00
+s2_4                =  1.799869e+00
+s3_4                =  1.799865e+00
+s0_5                =  -3.415150e-06
+s1_5                =  2.864186e-04
+s2_5                =  -3.415150e-06
+s3_5                =  3.082379e-04
+s0_6                =  1.799866e+00
+s1_6                =  1.235534e-04
+s2_6                =  1.799861e+00
+s3_6                =  -4.287487e-05
+s0_7                =  1.799870e+00
+s1_7                =  -3.947505e-05
+s2_7                =  1.799865e+00
+s3_7                =  2.739370e-04
+tp_p0_s0            =  1.247840e-10 targ=  2.149784e-09 trig=  2.025000e-09
+
+
+Total analysis time (seconds) = 2.78991
+
+Total elapsed time (seconds) = 2.826 
+
+Total DRAM available = 14898.059 MB.
+DRAM currently available =  707.254 MB.
+Maximum ngspice program size =   94.387 MB.
+Current ngspice program size =   29.410 MB.
+
+Shared ngspice pages =   11.375 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   74.180 MB.
+

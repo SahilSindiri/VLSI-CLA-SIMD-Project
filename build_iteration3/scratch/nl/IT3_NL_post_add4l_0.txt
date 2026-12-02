@@ -1,0 +1,56 @@
+.subckt add4l at0 at1 at2 at3 af0 af1 af2 af3 bt0 bt1 bt2 bt3 bf0 bf1 bf2 bf3 c0t
++ c0f clk s0 s1 s2 s3 c4t c4f vdd gnd
+M1000 dao22_3/a_54_18# af1 keep_7/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1001 dao22_3/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=67.2624p ps=320.4u
+M1002 keep_7/Y at1 dao22_3/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1003 dao22_3/a_14_18# bf1 dao22_3/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1004 keep_7/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=97.2p ps=456.12u
+M1005 dao22_3/a_24_18# bt1 dao22_3/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1006 dao22_4/a_54_18# af2 keep_10/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1007 dao22_4/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1008 keep_10/Y at2 dao22_4/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1009 dao22_4/a_14_18# bt2 dao22_4/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1010 keep_10/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1011 dao22_4/a_24_18# bf2 dao22_4/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1012 keep_0/Y invd_0/Y vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1013 dao22_10/a_54_18# invd_14/Y keep_26/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1014 dao22_10/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1015 keep_26/Y invd_15/Y dao22_10/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1016 dao22_10/a_14_18# invd_8/Y dao22_10/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1017 keep_26/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1018 dao22_10/a_24_18# dc4_1/A9 dao22_10/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1019 dao22_5/a_54_18# af2 keep_11/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u
+M1020 dao22_5/a_14_18# ck gnd Gnd CMOSN w=2.16u l=0.18u
++  ad=2.7216p pd=11.16u as=0p ps=0u
+M1021 keep_11/Y at2 dao22_5/a_24_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=1.5552p ps=5.76u
+M1022 dao22_5/a_14_18# bf2 dao22_5/a_54_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1023 keep_11/Y ck vdd vdd CMOSP w=2.16u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1024 dao22_5/a_24_18# bt2 dao22_5/a_14_18# Gnd CMOSN w=2.16u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1025 keep_1/Y invd_1/Y vdd vdd CMOSP w=0.36u l=0.18u
++  ad=1.3608p pd=7.2u as=0p ps=0u
+M1026 dao22_11/a_54_18# invd_16/Y keep_27/Y Gnd CMOSN w=2.16u l=0.18u
++  ad=1.5552p pd=5.76u as=3.4992p ps=7.56u

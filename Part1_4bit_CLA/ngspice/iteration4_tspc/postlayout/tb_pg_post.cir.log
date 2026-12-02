@@ -1,0 +1,333 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: pg_post test
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+g3                                 6.80395e-09
+gb3                                        1.8
+xpg.inv_10/y                               1.8
+b3                                           0
+xpg.inv_1/y                                1.8
+p0                                 2.47182e-08
+b0                                           0
+a0                                           0
+xpg.inv_0/y                                1.8
+xpg.inv_4/y                                1.8
+p1                                 2.47182e-08
+b1                                           0
+a1                                           0
+xpg.inv_3/y                                1.8
+xpg.inv_7/y                                1.8
+p2                                 2.47182e-08
+b2                                           0
+a2                                           0
+xpg.inv_6/y                                1.8
+p3                                 2.47182e-08
+a3                                           0
+xpg.inv_9/y                                1.8
+g0                                 7.42428e-09
+gb0                                        1.8
+g1                                 7.42428e-09
+gb1                                        1.8
+g2                                 7.42428e-09
+gb2                                        1.8
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -2.75709e-10
+
+ Reference value :  6.57280e-10
+ Reference value :  1.49628e-09
+ Reference value :  2.32350e-09
+ Reference value :  3.16850e-09
+ Reference value :  4.02150e-09
+ Reference value :  4.84150e-09
+ Reference value :  5.64150e-09
+ Reference value :  6.41550e-09
+ Reference value :  7.15950e-09
+ Reference value :  7.87150e-09
+ Reference value :  8.56750e-09
+ Reference value :  9.29850e-09
+ Reference value :  1.00205e-08
+ Reference value :  1.07175e-08
+ Reference value :  1.14155e-08
+ Reference value :  1.20955e-08
+ Reference value :  1.27495e-08
+ Reference value :  1.34285e-08
+ Reference value :  1.41185e-08
+ Reference value :  1.48265e-08
+ Reference value :  1.53885e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+p0_0                =  2.471818e-08
+p1_0                =  2.471818e-08
+p2_0                =  2.471818e-08
+p3_0                =  2.471818e-08
+g0_0                =  7.424281e-09
+g1_0                =  7.424281e-09
+g2_0                =  7.424281e-09
+g3_0                =  6.803952e-09
+p0_1                =  1.799817e+00
+p1_1                =  1.799817e+00
+p2_1                =  1.799817e+00
+p3_1                =  1.799826e+00
+g0_1                =  7.424287e-09
+g1_1                =  7.424284e-09
+g2_1                =  7.424284e-09
+g3_1                =  6.803953e-09
+p0_2                =  1.799896e+00
+p1_2                =  1.799896e+00
+p2_2                =  1.799896e+00
+p3_2                =  1.799896e+00
+g0_2                =  9.898108e-08
+g1_2                =  9.978373e-08
+g2_2                =  9.978374e-08
+g3_2                =  9.916226e-08
+p0_3                =  2.771582e-04
+p1_3                =  2.771600e-04
+p2_3                =  2.771600e-04
+p3_3                =  2.771536e-04
+g0_3                =  1.800000e+00
+g1_3                =  1.800000e+00
+g2_3                =  1.800000e+00
+g3_3                =  1.800000e+00
+p0_4                =  1.799822e+00
+p1_4                =  1.799899e+00
+p2_4                =  1.799822e+00
+p3_4                =  1.799899e+00
+g0_4                =  7.424283e-09
+g1_4                =  1.056855e-07
+g2_4                =  7.424289e-09
+g3_4                =  1.050637e-07
+p0_5                =  3.377072e-08
+p1_5                =  2.771601e-04
+p2_5                =  3.377072e-08
+p3_5                =  2.771537e-04
+g0_5                =  1.389515e-08
+g1_5                =  1.800000e+00
+g2_5                =  1.344281e-08
+g3_5                =  1.800000e+00
+p0_6                =  1.799818e+00
+p1_6                =  1.214962e-04
+p2_6                =  1.799897e+00
+p3_6                =  -3.864326e-05
+g0_6                =  7.424287e-09
+g1_6                =  1.800000e+00
+g2_6                =  9.931393e-08
+g3_6                =  4.917052e-08
+p0_7                =  1.799896e+00
+p1_7                =  -3.769585e-05
+p2_7                =  1.799830e+00
+p3_7                =  2.499418e-04
+g0_7                =  9.898106e-08
+g1_7                =  4.979170e-08
+g2_7                =  7.424284e-09
+g3_7                =  1.800000e+00
+tp_a0_p0            =  1.385694e-10 targ=  2.163569e-09 trig=  2.025000e-09
+tp_a0_g0            =  8.669667e-11 targ=  6.111697e-09 trig=  6.025000e-09
+
+binary raw file "tb_pg_post.raw"
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+g3                                 6.80395e-09
+gb3                                        1.8
+xpg.inv_10/y                               1.8
+b3                                           0
+xpg.inv_1/y                                1.8
+p0                                 2.47182e-08
+b0                                           0
+a0                                           0
+xpg.inv_0/y                                1.8
+xpg.inv_4/y                                1.8
+p1                                 2.47182e-08
+b1                                           0
+a1                                           0
+xpg.inv_3/y                                1.8
+xpg.inv_7/y                                1.8
+p2                                 2.47182e-08
+b2                                           0
+a2                                           0
+xpg.inv_6/y                                1.8
+p3                                 2.47182e-08
+a3                                           0
+xpg.inv_9/y                                1.8
+g0                                 7.42428e-09
+gb0                                        1.8
+g1                                 7.42428e-09
+gb1                                        1.8
+g2                                 7.42428e-09
+gb2                                        1.8
+vb3#branch                                   0
+vb2#branch                                   0
+vb1#branch                                   0
+vb0#branch                                   0
+va3#branch                                   0
+va2#branch                                   0
+va1#branch                                   0
+va0#branch                                   0
+vdd#branch                        -2.75709e-10
+
+ Reference value :  0.00000e+00
+ Reference value :  7.19280e-10
+ Reference value :  1.38928e-09
+ Reference value :  2.06150e-09
+ Reference value :  2.67850e-09
+ Reference value :  3.40250e-09
+ Reference value :  4.06050e-09
+ Reference value :  4.78250e-09
+ Reference value :  5.48150e-09
+ Reference value :  6.14450e-09
+ Reference value :  6.87150e-09
+ Reference value :  7.56250e-09
+ Reference value :  8.23650e-09
+ Reference value :  8.96850e-09
+ Reference value :  9.65150e-09
+ Reference value :  1.03555e-08
+ Reference value :  1.10755e-08
+ Reference value :  1.18005e-08
+ Reference value :  1.24645e-08
+ Reference value :  1.30995e-08
+ Reference value :  1.38065e-08
+ Reference value :  1.44855e-08
+ Reference value :  1.51985e-08
+ Reference value :  1.59445e-08
+No. of Data Rows : 16050
+
+  Measurements for Transient Analysis
+
+p0_0                =  2.471818e-08
+p1_0                =  2.471818e-08
+p2_0                =  2.471818e-08
+p3_0                =  2.471818e-08
+g0_0                =  7.424281e-09
+g1_0                =  7.424281e-09
+g2_0                =  7.424281e-09
+g3_0                =  6.803952e-09
+p0_1                =  1.799817e+00
+p1_1                =  1.799817e+00
+p2_1                =  1.799817e+00
+p3_1                =  1.799826e+00
+g0_1                =  7.424287e-09
+g1_1                =  7.424284e-09
+g2_1                =  7.424284e-09
+g3_1                =  6.803953e-09
+p0_2                =  1.799896e+00
+p1_2                =  1.799896e+00
+p2_2                =  1.799896e+00
+p3_2                =  1.799896e+00
+g0_2                =  9.898108e-08
+g1_2                =  9.978373e-08
+g2_2                =  9.978374e-08
+g3_2                =  9.916226e-08
+p0_3                =  2.771582e-04
+p1_3                =  2.771600e-04
+p2_3                =  2.771600e-04
+p3_3                =  2.771536e-04
+g0_3                =  1.800000e+00
+g1_3                =  1.800000e+00
+g2_3                =  1.800000e+00
+g3_3                =  1.800000e+00
+p0_4                =  1.799822e+00
+p1_4                =  1.799899e+00
+p2_4                =  1.799822e+00
+p3_4                =  1.799899e+00
+g0_4                =  7.424283e-09
+g1_4                =  1.056855e-07
+g2_4                =  7.424289e-09
+g3_4                =  1.050637e-07
+p0_5                =  3.377072e-08
+p1_5                =  2.771601e-04
+p2_5                =  3.377072e-08
+p3_5                =  2.771537e-04
+g0_5                =  1.389515e-08
+g1_5                =  1.800000e+00
+g2_5                =  1.344281e-08
+g3_5                =  1.800000e+00
+p0_6                =  1.799818e+00
+p1_6                =  1.214962e-04
+p2_6                =  1.799897e+00
+p3_6                =  -3.864326e-05
+g0_6                =  7.424287e-09
+g1_6                =  1.800000e+00
+g2_6                =  9.931393e-08
+g3_6                =  4.917052e-08
+p0_7                =  1.799896e+00
+p1_7                =  -3.769585e-05
+p2_7                =  1.799830e+00
+p3_7                =  2.499418e-04
+g0_7                =  9.898106e-08
+g1_7                =  4.979170e-08
+g2_7                =  7.424284e-09
+g3_7                =  1.800000e+00
+tp_a0_p0            =  1.385694e-10 targ=  2.163569e-09 trig=  2.025000e-09
+tp_a0_g0            =  8.669667e-11 targ=  6.111697e-09 trig=  6.025000e-09
+
+
+Total analysis time (seconds) = 5.36131
+
+Total elapsed time (seconds) = 5.426 
+
+Total DRAM available = 14898.047 MB.
+DRAM currently available = 3939.383 MB.
+Maximum ngspice program size =   94.781 MB.
+Current ngspice program size =   29.961 MB.
+
+Shared ngspice pages =   11.406 MB.
+Text (code) pages =    6.406 MB.
+Stack = 0 bytes.
+Library pages =   74.574 MB.
+
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosp
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.
+
+Checking parameters for BSIM 3.2 model cmosn
+Warning: Ps = 0 is less than W.

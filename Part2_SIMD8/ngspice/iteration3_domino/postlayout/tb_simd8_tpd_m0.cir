@@ -1,0 +1,40 @@
+simd8 worst carry (domino)
+.include TSMC_180nm.txt
+.include simd8_ext.cir
+Vdd vdd 0 1.8
+X1 a0 a1 a2 a3 a4 a5 a6 a7 b0 b1 b2 b3 b4 b5 b6 b7 c0 mode clk s0 s1 s2 s3 s4 s5 s6 s7 c8 vdd 0 simd8
+Vclk clk 0 PULSE(0 1.8 1500p 50p 50p 1450p 3000p)
+Va0 a0 0 PWL(0p 1.8)
+Va1 a1 0 PWL(0p 1.8)
+Va2 a2 0 PWL(0p 1.8)
+Va3 a3 0 PWL(0p 1.8)
+Va4 a4 0 PWL(0p 1.8)
+Va5 a5 0 PWL(0p 1.8)
+Va6 a6 0 PWL(0p 1.8)
+Va7 a7 0 PWL(0p 1.8)
+Vb0 b0 0 PWL(0p 0)
+Vb1 b1 0 PWL(0p 0)
+Vb2 b2 0 PWL(0p 0)
+Vb3 b3 0 PWL(0p 0)
+Vb4 b4 0 PWL(0p 0)
+Vb5 b5 0 PWL(0p 0)
+Vb6 b6 0 PWL(0p 0)
+Vb7 b7 0 PWL(0p 0)
+Vc0 c0 0 PWL(0p 0 7750p 0 7800p 1.8 10750p 1.8 10800p 0 13750p 0 13800p 1.8)
+Vmode mode 0 0
+.tran 1p 16500p
+.meas tran r1_c8 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=7500p TARG v(c8) VAL=0.9 RISE=1 TD=7500p
+.meas tran r0_s0 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s0) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s1 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s1) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s2 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s2) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s3 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s3) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s4 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s4) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s5 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s5) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s6 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s6) VAL=0.9 RISE=1 TD=10500p
+.meas tran r0_s7 TRIG v(x1.ck_lo) VAL=0.9 RISE=1 TD=10500p TARG v(s7) VAL=0.9 RISE=1 TD=10500p
+.meas tran clk_ck TRIG v(clk) VAL=0.9 RISE=1 TD=7400p TARG v(x1.ck_lo) VAL=0.9 RISE=1 TD=7500p
+.control
+run
+write tb_simd8_tpd_m0.raw
+.endc
+.end

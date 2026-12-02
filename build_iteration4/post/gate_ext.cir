@@ -1,0 +1,36 @@
+.subckt gate c4 mode cin1 vdd gnd
+M1000 inv_0/Y mode gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=1.5552p ps=9u
+M1001 inv_0/Y mode vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=3.1104p ps=15.84u
+M1002 cin1 inv_1/A1 gnd Gnd CMOSN w=0.72u l=0.18u
++  ad=0.3888p pd=2.52u as=0p ps=0u
+M1003 cin1 inv_1/A1 vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+M1004 nand2_0/a_14_18# inv_0/Y gnd Gnd CMOSN w=1.44u l=0.18u
++  ad=1.0368p pd=4.32u as=0p ps=0u
+M1005 vdd c4 inv_1/A1 vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=1.0368p ps=4.32u
+M1006 inv_1/A1 inv_0/Y vdd vdd CMOSP w=1.44u l=0.18u
++  ad=0p pd=0u as=0p ps=0u
+M1007 inv_1/A1 c4 nand2_0/a_14_18# Gnd CMOSN w=1.44u l=0.18u
++  ad=0.7776p pd=3.96u as=0p ps=0u
+C0 vdd inv_1/A1 0.36fF
+C1 inv_0/Y c4 0.13fF
+C2 mode vdd 0.06fF
+C3 inv_0/Y vdd 0.21fF
+C4 gnd inv_0/Y 0.05fF
+C5 cin1 vdd 0.15fF
+C6 inv_0/Y mode 0.18fF
+C7 vdd c4 0.06fF
+C8 cin1 inv_1/A1 0.18fF
+C9 inv_1/A1 c4 0.32fF
+C10 cin1 gnd 0.05fF
+C11 vdd Gnd 7.13fF
+C12 c4 Gnd 0.45fF
+C13 inv_0/Y Gnd 1.04fF
+C14 gnd Gnd 0.86fF
+C15 cin1 Gnd 0.28fF
+C16 inv_1/A1 Gnd 1.08fF
+C17 mode Gnd 0.50fF
+.ends

@@ -1,0 +1,1 @@
+{"cells": 4, "w": 190, "h": 132, "clusters": [["dff", 0, 0, 190, 132]], "nets": 6, "place": [["ts1", "s1", 0, 0], ["ts2", "s2", 50, 0], ["ts3", "s3", 90, 0], ["inv2", "o", 130, 0]], "rows": [[0, 190, 0]], "wire_segments": {"metal1": 0, "metal2": 10, "metal3": 17, "metal4": 0}}

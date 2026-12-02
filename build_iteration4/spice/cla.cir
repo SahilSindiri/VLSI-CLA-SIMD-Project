@@ -1,0 +1,57 @@
+.subckt nand2 A1 A2 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN2 ns1 A2 Y gnd CMOSN W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+.ends
+
+.subckt nand3 A1 A2 A3 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP3 vdd A3 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN2 ns1 A2 ns2 gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+MN3 ns2 A3 Y gnd CMOSN W=2.16u L=0.18u AS=0.972p AD=0.972p PS=5.22u PD=5.22u
+.ends
+
+.subckt nand4 A1 A2 A3 A4 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP3 vdd A3 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP4 Y A4 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN2 ns1 A2 ns2 gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN3 ns2 A3 ns3 gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+MN4 ns3 A4 Y gnd CMOSN W=2.88u L=0.18u AS=1.296p AD=1.296p PS=6.66u PD=6.66u
+.ends
+
+.subckt nand5 A1 A2 A3 A4 A5 Y vdd gnd
+MP1 vdd A1 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP2 Y A2 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP3 vdd A3 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP4 Y A4 vdd vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MP5 vdd A5 Y vdd CMOSP W=1.44u L=0.18u AS=0.648p AD=0.648p PS=3.78u PD=3.78u
+MN1 gnd A1 ns1 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN2 ns1 A2 ns2 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN3 ns2 A3 ns3 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN4 ns3 A4 ns4 gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+MN5 ns4 A5 Y gnd CMOSN W=3.6u L=0.18u AS=1.62p AD=1.62p PS=8.1u PD=8.1u
+.ends
+
+.subckt cla p0 p1 p2 p3 g0 g1 g2 gb0 gb1 gb2 gb3 c0 c1 c2 c3 c4 vdd gnd
+Xt10 p0 c0 t10 vdd gnd nand2
+Xo1 gb0 t10 c1 vdd gnd nand2
+Xt21 p1 g0 t21 vdd gnd nand2
+Xt20 p1 p0 c0 t20 vdd gnd nand3
+Xo2 gb1 t21 t20 c2 vdd gnd nand3
+Xt32 p2 g1 t32 vdd gnd nand2
+Xt31 p2 p1 g0 t31 vdd gnd nand3
+Xt30 p2 p1 p0 c0 t30 vdd gnd nand4
+Xo3 gb2 t32 t31 t30 c3 vdd gnd nand4
+Xt43 p3 g2 t43 vdd gnd nand2
+Xt42 p3 p2 g1 t42 vdd gnd nand3
+Xt41 p3 p2 p1 g0 t41 vdd gnd nand4
+Xt40 p3 p2 p1 p0 c0 t40 vdd gnd nand5
+Xo4 gb3 t43 t42 t41 t40 c4 vdd gnd nand5
+.ends
+
