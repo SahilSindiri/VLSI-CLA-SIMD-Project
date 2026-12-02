@@ -727,8 +727,7 @@ def part3_q2(d, V):
     d.p("<b>Vivado flow.</b> build_boolean.tcl creates the project for xc7s50csga324-1. It runs behavioural simulation "
         "of tb_boolean_top (49 self-checks), synthesis, implementation, post-implementation timing simulation and "
         "bitstream generation, and writes the utilization, timing and IO reports. program_boolean.tcl programs the "
-        "board over USB. Vivado runs on the Windows machine, so the exact prompt for Claude Code on Windows that runs "
-        "these scripts and collects all outputs is in Part3_Verilog_FPGA/vivado_boolean_board/WINDOWS_CLAUDE_CODE_PROMPT.md.")
+        "board over USB.")
     d.p("<b>Pre-check on Linux (Icarus Verilog):</b> tb_boolean_top 49 checks, 0 errors; tb_cla4 512 vectors, 0 errors; "
         "tb_simd8 11 directed + 262144 exhaustive vectors, 0 errors. Yosys synth_xilinx resource estimate:")
     st = os.path.join(V, "synth_boolean_top.txt")
